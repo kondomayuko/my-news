@@ -1,6 +1,196 @@
 {
- "updatedAt": "2026-11-29T03:09:46+00:00",
+ "updatedAt": "2026-11-30T03:11:04+00:00",
  "items": [
+  {
+   "id": "3b336be0d654",
+   "date": "2026-11-30",
+   "category": "world",
+   "title": "金正恩氏が中国を国賓訪問へ、中朝の国営メディアが発表",
+   "summary": "中国と北朝鮮の国営メディアは、金正恩総書記が習近平国家主席の招きで中国を国賓訪問すると伝えた。具体的な日程は発表されておらず、実現すれば6月の習氏訪朝に続く今年2度目の両首脳の会談となる。北朝鮮とロシアの軍事協力が深まる中、中朝間の経済・外交関係を強める動きとして注目される。",
+   "source": "CNA",
+   "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-visit-china-xi-jinping-6591646",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "90b27b6ccb5c",
+   "date": "2026-11-30",
+   "category": "economy",
+   "title": "植田日銀総裁、12月会合含め適切に判断と表明　追加利上げ観測強まる",
+   "summary": "日銀の植田和男総裁は名古屋での講演で、次回会合も含めて適切に政策を判断すると述べ、物価が2%目標を上回るリスクへの注意を強調した。市場では12月17〜18日の会合で政策金利を1.25%から1.5%に引き上げるとの見方が強まった。発言後に円相場と10年国債利回りが上昇し、金融政策正常化の時期が改めて焦点となった。",
+   "source": "Reuters",
+   "url": "https://www.channelnewsasia.com/business/boj-chief-signals-strong-chance-december-rate-hike-6591656",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "de48b0dd7aff",
+   "date": "2026-11-30",
+   "category": "economy",
+   "title": "中国11月製造業PMIは49.4、内需の弱さで縮小圏が続く",
+   "summary": "中国国家統計局が発表した11月の製造業購買担当者景気指数（PMI）は49.4で、10月の49.3から小幅に改善したものの、景況の分岐点の50を下回った。新規受注と新規輸出受注の指数はともに2カ月連続で低下し、非製造業PMIも49.7にとどまった。電子機器などの輸出の強さに対し内需の弱さが残り、景気回復の持続性が問われている。",
+   "source": "Reuters",
+   "url": "https://www.investing.com/news/economy-news/chinas-factory-activity-remains-in-contraction-in-november-5054803",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "853c126f9a34",
+   "date": "2026-11-30",
+   "category": "economy",
+   "title": "日本の10月鉱工業生産は1.6%減、半導体製造装置などが低下",
+   "summary": "経済産業省が発表した10月の鉱工業生産は前月比1.6%減となり、2.1%増という市場予想を下回った。半導体製造装置や航空機関連部品の生産が減少した一方、メーカーは11月に3.9%増、12月に1.1%減を見込んでいる。同時に公表された小売売上高は前年比3.6%増で、在庫調整や物価上昇の影響を踏まえて生産・消費の基調を見極める必要がある。",
+   "source": "Bloomberg",
+   "url": "https://www.japantimes.co.jp/business/2026/11/30/economy/industrial-production-october/",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "79dc651ed256",
+   "date": "2026-11-30",
+   "category": "economy",
+   "title": "アジア株が上昇、日経平均は一時1.2%高　米雇用統計とNVIDIAに注目",
+   "summary": "30日午前のアジア市場では、日経平均が1.2%、韓国の主要株価指数が3.2%上昇し、AI関連株の買い戻しが続いた。米S&P500先物も0.5%上昇した一方、中国の大型株は製造業PMIの弱さを受けて下落した。週後半の米雇用統計とNVIDIA経営陣の議会対応が、AI株の値動きや米追加利上げの見通しを左右する材料となる。",
+   "source": "Reuters",
+   "url": "https://www.channelnewsasia.com/business/asia-shares-build-bounce-nvidia-in-focus-6591621",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "ba2cd182e9e7",
+   "date": "2026-11-30",
+   "category": "economy",
+   "title": "原油は11月に約2割安の見通し、中東の攻撃続くも輸出量が回復",
+   "summary": "30日1時29分（UTC）時点でブレント原油1月物は前営業日比0.52%安の1バレル94.94ドル、WTIは82.96ドルとなった。両指標は11月に約20%下落する見通しで、月間では5カ月ぶりの下落となる。タンカーやサウジ施設への攻撃が続く一方、湾岸主要産油国の9〜10月の輸出が日量約1500万バレルまで回復しており、供給実態が価格を抑えている。",
+   "source": "Reuters",
+   "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "42a581921d34",
+   "date": "2026-11-29",
+   "category": "ai",
+   "title": "Google、許可を巡る問題でベルギーのAIデータセンター建設を停止",
+   "summary": "Googleはベルギー・ファルシエンヌで建設中のAIデータセンターについて、追加の指示を待つため工事を中断した。冷却方式を空冷から近隣河川の水を使う方式に変更する申請が認められなかった後も工事が続き、ワロン地域当局が許可違反を指摘していた。AIインフラ拡大に伴う水・電力需要と地域の環境規制との調整が課題になっている。",
+   "source": "BBC",
+   "url": "https://www.bbc.com/news/articles/c9m2jz4vnmreo",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "e741a1b6c594",
+   "date": "2026-11-29",
+   "category": "ai",
+   "title": "サムスン、初の人型ロボットをCES 2027で披露へと報道",
+   "summary": "ロイターによると、サムスン電子は人型ロボットの試作機を取締役会に実演し、2027年1月のCESで一般公開する計画だ。全身制御に加え、工場作業に必要な腕や指による精密な物体操作に重点を置いている。同社は2030年までの工場のAI化を目指しており、人型ロボットの実用化競争への参入が本格化する。",
+   "source": "Reuters",
+   "url": "https://www.cnbctv18.com/technology/samsung-electronics-humanoid-robot-prototype-unveil-at-ces-2027-20043778.htm",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "e95f712aa716",
+   "date": "2026-11-29",
+   "category": "world",
+   "title": "スペイン総選挙で国民党が勝利、極右Voxとの連立なら過半数に",
+   "summary": "スペイン総選挙で中道右派の国民党が勝利し、サンチェス首相は敗北を認めた。開票率99.7%時点の見通しでは国民党134議席、極右Vox52議席で、合計186議席は過半数の176議席を上回る。両党が連立すれば、フランコ独裁後初めて極右が中央政府に参加することになり、移民・気候政策などの転換が焦点となる。",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "5c59857d2735",
+   "date": "2026-11-29",
+   "category": "world",
+   "title": "イスラエル、ガザへの国際安定化部隊の限定展開を承認",
+   "summary": "イスラエルの暫定政府は、ガザへの国際安定化部隊（ISF）の試験的な初期展開を承認した。任務はハマスの武装解除に限定され、民間人保護や警察育成も含めた国連安保理決議の枠組みより狭い。派遣時期や兵力規模は示されておらず、停滞する停戦・復興計画をどこまで前進させられるかが問われる。",
+   "source": "Reuters",
+   "url": "https://www.investing.com/news/world-news/israel-approves-limited-international-stabilization-force-mission-to-enter-gaza-5054756",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "6a5d6bc36bc8",
+   "date": "2026-11-29",
+   "category": "world",
+   "title": "ゼレンスキー氏、現在の前線での停戦を受け入れる用意を表明",
+   "summary": "ウクライナのゼレンスキー大統領はアルジャジーラのインタビューで、現在の接触線で戦闘を止め、外交交渉につなげる用意があると述べた。大きな妥協になるとしつつ、ロシアとの協議の道を開く姿勢を示した。米国主導の協議が具体的な合意に至らず、ロシアが領土要求を続ける中での発言で、停戦交渉の進展が焦点となる。",
+   "source": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "1166ff0f3c3b",
+   "date": "2026-11-29",
+   "category": "world",
+   "title": "ロシアがハルキウのたばこ工場攻撃を主張、各地で死傷者",
+   "summary": "ロシア国防省は、ウクライナ北東部ハルキウのフィリップモリス工場施設を攻撃したと発表し、弾薬製造に利用されていたと主張した。ウクライナ側は工場についてコメントしておらず、地元検察は市内のミサイル攻撃で子ども2人を含む11人が負傷したと報告した。別の攻撃ではビンニツァ州で2人、ドニプロで1人が死亡し、都市部への攻撃が続いている。",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/russia-says-it-struck-philip-morris-tobacco-factory-kharkiv-2026-11-29/",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "76a69ed642ad",
+   "date": "2026-11-29",
+   "category": "world",
+   "title": "モルドバの親ロ派地域ガガウズ、EU加盟支持を掲げる候補が首長に",
+   "summary": "モルドバ南部ガガウズ自治区の首長選決選投票で、元検事総長のアレクサンドル・ストヤノグロ氏が58.71%を得票して勝利した。親ロシア感情が強い地域で、ロシアとの戦略的連携を訴える対立候補を破った。同氏はサンドゥ大統領が目指す2030年までのEU加盟を支持しており、中央政府と自治区の関係改善につながるかが注目される。",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/moldovas-pro-russian-gagauzia-region-elects-new-leader-2026-11-29/",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "1bf937490d16",
+   "date": "2026-11-29",
+   "category": "world",
+   "title": "サウジ主導連合、イエメン和平案受け入れを要求　アデン防衛を強調",
+   "summary": "サウジアラビア主導連合のマリキ報道官はロイターに対し、フーシ派が国連の支援する和平案を受け入れれば戦争は終結し得ると述べた。一方でイエメン政府の暫定首都アデンを防衛の一線と位置付け、交渉に応じるまで軍事的圧力を続ける方針を示した。紅海の海運やサウジへの投資にも影響する紛争で、政治解決と戦闘継続の両方を示す発言となった。",
+   "source": "Reuters",
+   "url": "https://www.al-monitor.com/originals/2026/11/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "62999298ed0d",
+   "date": "2026-11-29",
+   "category": "tech",
+   "title": "欧州、独自の有人宇宙飛行計画を12月に判断へ　総額100億ユーロ構想",
+   "summary": "欧州各国は12月15日の閣僚会合で、独自の有人宇宙飛行計画を進めるか判断する予定だとガーディアンが報じた。総費用は最終的に100億ユーロを見込み、宇宙船や発着施設を整備して米国への依存を減らす構想だ。承認されれば2億8000万ユーロを使って準備作業に着手し、2028年のESA予算会合で本格的な資金調達を目指す。",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "4ae9a03731cd",
+   "date": "2026-11-29",
+   "category": "tech",
+   "title": "天宮に初滞在した外国人宇宙飛行士、パキスタンのアリ氏が帰還",
+   "summary": "中国の宇宙ステーション天宮を初めて訪れた外国人宇宙飛行士、パキスタンのムハンマド・ジーシャン・アリ氏が神舟23号で地球に帰還した。約5日間の滞在で中パ共同の科学実験4件に参加し、中国人飛行士2人とともに着陸した。天宮での国際協力が実際の有人ミッションに広がる節目となった。",
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "32d807cee0f1",
+   "date": "2026-11-29",
+   "category": "tech",
+   "title": "翼内部の微小振動で乱流を抑える材料、広帯域・広範囲の制御に前進",
+   "summary": "コロラド大学ボルダー校の研究チームは、翼などの表面下に配置した材料の微小振動で乱流の発生を遅らせる手法を発展させた。2件の研究で、幅広い周波数への対応と下流側の広い範囲への効果を計算で示し、従来の技術上の制約を改善した。外形変更や動力を使う装置なしで空気抵抗を減らす可能性があり、航空機の燃費改善に向けて実環境での検証が進められている。",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "ddebd787d8d7",
+   "date": "2026-11-29",
+   "category": "tech",
+   "title": "火星北極の氷は従来推定より清浄、ちり含有量を約3%と再評価",
+   "summary": "ワシントン大学の研究チームは探査機フェニックスと周回機のデータを再解析し、火星北極で露出する古い氷のちり含有量を重量比約3%と推定した。従来の推定は最大25%で、季節ごとに積もるちりの多い霜と、その下の清浄な氷を区別することで評価が変わった。氷の反射率や昇華の理解を改善し、火星の過去の気候を復元する手がかりになる。",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
+  {
+   "id": "43fa36a0466e",
+   "date": "2026-11-29",
+   "category": "economy",
+   "title": "OPECプラス、次期生産水準の判断を2027年6月会合などに持ち越し",
+   "summary": "OPECプラスは閣僚会合で、2027年の生産基準に使う最大持続可能生産能力の評価を確認した一方、一部参加国と独立コンサルタントの追加協議を2027年3月末まで続けると決めた。次の期間の生産水準は6月6日の会合、または市場環境次第でそれ以前に判断する。原油供給政策の具体化が持ち越され、市場は今後の協議と需給動向を見極めることになる。",
+   "source": "OPEC",
+   "url": "https://www.opec.org/pr-detail/628-29-november-2026.html",
+   "addedAt": "2026-11-30T03:11:04+00:00"
+  },
   {
    "id": "e4210e4cd847",
    "date": "2026-11-29",
