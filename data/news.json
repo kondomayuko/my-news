@@ -1,6 +1,346 @@
 {
- "updatedAt": "2026-11-30T03:11:04+00:00",
+ "updatedAt": "2026-12-01T03:09:28+00:00",
  "items": [
+  {
+   "id": "338e42902747",
+   "date": "2026-12-01",
+   "category": "economy",
+   "title": "7〜9月の設備投資5.4%増、同期として過去最高　法人企業統計",
+   "summary": "財務省の法人企業統計で、7〜9月期の設備投資（ソフトウエア含む）は前年同期比5.4%増の14兆5482億円と、7四半期連続で増えた。AIやデータセンター向けの需要で情報通信機械が伸び、製造業は7.4%増。経常利益は12.0%増の30兆8362億円で、北米向けハイブリッド車の好調も寄与した。",
+   "source": "日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOUA304DO0Q6A131C2000000/",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "a32580e96b33",
+   "date": "2026-12-01",
+   "category": "economy",
+   "title": "韓国の11月輸出が前年の2倍、半導体は265%増で過去最高",
+   "summary": "韓国の11月の輸出は前年同月比100.2%増の1216億ドルと月間で過去最高になり、伸び率は1974年1月以来の大きさだった。AI向けの高帯域メモリー（HBM）の需要で半導体輸出は264.9%増の630億ドルに達した。韓国銀行は来年の成長率見通しを4.1%に引き上げている。",
+   "source": "Reuters（Investing.com）",
+   "url": "https://www.investing.com/news/economy-news/south-korea-november-exports-double-to-record-on-chip-boom-5057202",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "4c1063152575",
+   "date": "2026-12-01",
+   "category": "economy",
+   "title": "日本の11月製造業PMIは53.6に上昇、AIインフラ向け輸出が押し上げ",
+   "summary": "S&Pグローバルの11月の日本製造業PMIは53.6と、10月の53.3から上昇し、景気の分かれ目の50を上回った。生産は11か月連続で増え、海外からの受注が伸びた。データセンターなど世界的なAIインフラ整備と電子部品・半導体の需要が支えている。",
+   "source": "Reuters（U.S. News）",
+   "url": "https://money.usnews.com/investing/news/articles/2026-11-30/japan-manufacturing-growth-picks-up-in-november-pmi-shows",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "f835f19ea21a",
+   "date": "2026-11-30",
+   "category": "ai",
+   "title": "Anthropic、次期モデルの事前学習を少なくとも6週間延期　アモデイ氏はAI規制の5原則を提案",
+   "summary": "Anthropicのダリオ・アモデイCEOは新たなエッセイで、次期モデルの事前学習を11月から来年1月へ少なくとも6週間遅らせると明らかにした。モデル重みの防護やアライメントの質を高めるためで、強化学習や事前学習などに携わる100人超の技術者を安全・監視部門に振り向ける。あわせてリスク評価、監査、独立評価者の配置、完全な再帰的自己改善の防止などを柱とする立法の5原則を示した。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "8ccbf7d91739",
+   "date": "2026-11-30",
+   "category": "ai",
+   "title": "Anthropic、耐量子暗号の格子問題を攻撃する理論的手法を発表",
+   "summary": "AnthropicはAIモデルが格子暗号に関する新たな理論的攻撃法を見つけたとして、一連の論文を公開した。米NISTが推奨し普及が進むML-KEMやML-DSAに影響する可能性がある。ただし手法の実行には量子コンピューターが必要で、同社は「現在のセキュリティーには実害はない」としている。耐量子暗号への移行計画に見直しを迫る可能性がある。",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "42e75c4eeacc",
+   "date": "2026-11-30",
+   "category": "ai",
+   "title": "OpenAI、超知能の能力に「段階的な上限」を設ける共通基準を提唱",
+   "summary": "OpenAIのアルトマンCEOとブロックマン社長は「人間が未来の主導権を持ち続けるべきだ」とする文書を公表した。超知能が人間をどこまで上回るかに変化する上限を設け、各能力の閾値を超える前に十分な安全策を示すことを業界共通の基準にすべきだと提案した。能力の指標としてパープレキシティの推移を公開するとし、9月に最も高性能なモデルの学習を一時停止していたことも明らかにした。",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "ab4635f65453",
+   "date": "2026-11-30",
+   "category": "ai",
+   "title": "英バーナム首相、AIは「危険な転換点」に　G20で人間による管理の国際合意めざす",
+   "summary": "英国のバーナム首相は下院連絡委員会で、AIが人間の関与なしに自らを改良する段階に近づいているとして、人間が常にAIを管理するという原則の国際合意を呼びかけた。来年のG20議長国として、マンチェスターでの首脳会議で「マンチェスター協定」の合意をめざす。雇用年金省（DWP）へのサイバー攻撃にAIが使われた可能性が高いとも議会で説明した。",
+   "source": "GOV.UK",
+   "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "70545a1d2beb",
+   "date": "2026-11-30",
+   "category": "ai",
+   "title": "カナダ政府、AIを使ったとみられるサイバー攻撃を検知　一部サービス停止の可能性",
+   "summary": "カナダ政府の最高情報責任者室は、過去数週間に政府ネットワークへの不正な活動を検知し、攻撃者がAIツールを使っているとみられると発表した。修正プログラムの適用のため、一部の公開サイトやサービスを予防的に停止する可能性がある。攻撃者や被害部門、情報流出の有無は明らかにしていない。英国のDWPなど各国でAIを使った侵入が相次いでいる。",
+   "source": "CBC News",
+   "url": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "5f048030b85f",
+   "date": "2026-11-30",
+   "category": "ai",
+   "title": "NVIDIA、輸出管理を強化　海外のネオクラウドにGPU所在確認ツールを義務化",
+   "summary": "NVIDIAは国家安全保障と輸出管理のコンプライアンス体制を拡充すると発表した。米国外のネオクラウド事業者には、GPUの識別と設置場所を確認できる「Fleet Intelligence」の導入を求め、最高コンプライアンス責任者などの新役職も設ける。中国への最先端GPUの流出疑惑が広がるなか、フアンCEOは今週議会で説明に臨む予定。",
+   "source": "NVIDIA Newsroom",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "39a86e72edfc",
+   "date": "2026-11-30",
+   "category": "ai",
+   "title": "NVIDIAと提携各社、イスラエルにGPU20万基超のAIデータセンター群",
+   "summary": "NVIDIAはCrusoe、Highrise AI、Nebius、SDS AIと組み、イスラエルに20万基以上のBlackwellとRubin GPUを備えたAIデータセンターを2030年までに段階的に稼働させると発表した。Nebiusは同国で200メガワット超の電力容量を確保している。スタートアップや研究機関が国内で大規模な学習や推論を行えるようにする。",
+   "source": "NVIDIA Newsroom",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "db4ea10a6981",
+   "date": "2026-11-30",
+   "category": "ai",
+   "title": "AWS、AI前提の文書・表計算・スライドアプリを発表　MicrosoftとGoogleに対抗",
+   "summary": "AWSは業務用AIワークスペース「AWS Quick」に、Quick Docs、Quick Sheets、Quick Slidesを追加した。AIエージェントと一緒に文書や資料を作る設計で、7業種向けのエージェントやプラグイン群、HPのAI PCでのハイブリッド推論も打ち出した。年次イベントre:Inventの開幕に合わせた発表で、Microsoft 365やGoogle Workspaceと競合する。",
+   "source": "About Amazon",
+   "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "f138497e31a4",
+   "date": "2026-11-30",
+   "category": "ai",
+   "title": "Apple、AP・BBC・CNNなど報道機関と提携　Siri AIの回答にニュースを反映",
+   "summary": "Appleは多数の報道機関と商業契約を結び、新しいSiri AIの回答に過去と最新の記事を取り込むと発表した。AP通信、BBC、CNN、ガーディアン、ワシントン・ポストなどが参加し、回答には出典リンクが付く。Siri AIは日本語を含む6言語でベータ提供中で、EUでは未提供となっている。",
+   "source": "Apple Newsroom",
+   "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "92f5c5934749",
+   "date": "2026-11-30",
+   "category": "ai",
+   "title": "Google、検索履歴のAI学習利用を個別に拒否できる設定を導入",
+   "summary": "Googleは、検索・マップ・ショッピングなどの履歴を残したまま、今後の利用データを生成AIの学習に使わせない設定を導入すると発表した。これまでは履歴自体をオフにしなければ学習を拒否できず、批判や法律事務所の調査を招いていた。新設定は今後数か月かけて世界で順次提供する。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "92d6caac9ab7",
+   "date": "2026-11-30",
+   "category": "ai",
+   "title": "Gemini 4とMolecule.oneのAI、31日間で新しい化学反応をほぼ自律的に発見",
+   "summary": "Google DeepMindとポーランドのMolecule.oneは、Gemini 4と同社のAI・自動実験基盤「Maria」が、入手しやすい原料から医薬品に多い炭素–炭素結合の骨格を作る新反応を発明・実証したと発表した。仮説から高速実験での確認まで31日で、専門家が各段階を監督した。数学に続き化学でもAIによる発見が加速しているとして注目を集めている。",
+   "source": "Molecule.one",
+   "url": "https://www.molecule.one/posts/near-autonomous-chemical-reaction-discovery-with-gemini-and-maria",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "3eadcaf1eff8",
+   "date": "2026-11-30",
+   "category": "ai",
+   "title": "OpenAIの新モデル、200年前のスケッチ帳の作者を20分で特定",
+   "summary": "カナダの歴史学者マーク・ハンフリーズ氏は、先行利用したChatGPT 6.2 Astraが1808年に五大湖周辺を描いたスケッチ帳の作者を約20分で特定したと明らかにした。モデルはフランス革命期の亡命者に関する博士論文の脚注から、ほぼ知られていなかったシャボ子爵の日記を見つけ出し、同氏が日記で作者だと確認した。数学やコード以外の分野でもAIが発見を担い始めた例とされる。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "fa12e3aed886",
+   "date": "2026-11-30",
+   "category": "ai",
+   "title": "Mistral、画像・動画・多言語テキスト対応の埋め込みモデル「Clipstral」を公開",
+   "summary": "仏Mistral AIは、画像・動画・多言語テキストを同じ空間に埋め込む12億パラメーターのオープンウェイトモデル「Mistral Multimodal Embed（Clipstral）」を公開した。40億パラメーター以下のオープンモデルで画像・動画検索の性能が最も高いとしている。Apache 2.0ライセンスでHugging Faceから入手でき、検索や分類、データ整理に使える。",
+   "source": "Mistral AI",
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "dcdc81b8785f",
+   "date": "2026-11-30",
+   "category": "world",
+   "title": "ネタニヤフ氏、イラン攻撃を米国に打診も見送り　トランプ氏「新政権の発足が先」",
+   "summary": "AP通信によると、イスラエルのネタニヤフ首相は今週イランへの攻撃許可を米国に求めたが、トランプ政権に思いとどまるよう促され見送った。トランプ氏もAxiosに、安定した政権ができる前に攻撃すべきでないと語った。イスラエルではアイゼンコット氏が連立工作の最終段階にあり、暫定政権を率いるネタニヤフ氏の立場は弱まっている。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/israel-iran-us-netanyahu-trump-strike-war-28df857a8d51388d7fc00c06fbdd1bd7",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "486e4494da3c",
+   "date": "2026-11-30",
+   "category": "world",
+   "title": "スペインのサンチェス首相、総選挙敗北で社会労働党の党首を辞任",
+   "summary": "スペインのサンチェス首相は、総選挙で国民党に敗れた責任を取り、社会労働党（PSOE）の党首を辞任すると表明した。新政権発足後に上院議員にも就かない。国民党は極右Voxとの連立で過半数をめざしており、8年続いた左派政権が終わる見通しとなった。",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "a12e11a566ed",
+   "date": "2026-11-30",
+   "category": "world",
+   "title": "ICCでドゥテルテ前比大統領の公判開始、「麻薬戦争」の人道に対する罪を否認",
+   "summary": "国際刑事裁判所（ICC）で、フィリピンのドゥテルテ前大統領の公判が始まった。ダバオ市長時代と大統領時代の「麻薬戦争」で、人道に対する罪としての殺人と殺人未遂の3つの罪に問われ、すべて無罪を主張した。検察側は冒頭陳述を始め、500人を超える被害者の代理人も今後陳述する。",
+   "source": "International Criminal Court",
+   "url": "https://www.icc-cpi.int/news/duterte-trial-opens-international-criminal-court",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "4f47f95f0f6d",
+   "date": "2026-11-30",
+   "category": "world",
+   "title": "仏控訴院、サルコジ元大統領の禁錮5年を支持　リビア資金疑惑",
+   "summary": "パリの控訴院は、2007年大統領選でリビアから資金を得ようとした犯罪共謀の罪で、サルコジ元大統領の有罪と禁錮5年の判決を支持した。即時の収監は命じず、破棄院への上告中は自由の身でいられる。5年間の公職就任禁止と10万ユーロの罰金も科された。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/sarkozy-prison-verdict-trial-president-0560104971826bbd05787f2cae492209",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "03663cf32773",
+   "date": "2026-11-30",
+   "category": "world",
+   "title": "ロシア、ウクライナ6州のエネルギー施設を攻撃　ポーランドは防空態勢",
+   "summary": "ロシアは夜間にウクライナ6州の変電所などを攻撃し、9州で停電が起きた。エネルギー関連施設への攻撃は先週だけで79回に上り、冬の始まりで電力網の逼迫が続く。ロシアの無人機がポーランド国境から7キロの地点を攻撃したため、ポーランド軍は防空部隊を出動させ、ジェシュフ空港が一時運航を停止した。",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/3fec1b0a85a0/business/energy/russia-hits-energy-sites-six-ukrainian-regions-officials-say-2026-11-30/",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "761f058e6f94",
+   "date": "2026-11-30",
+   "category": "world",
+   "title": "コンゴ東部のエボラ死者6000人超、ブンディブギョ型ワクチンの有効性試験を開始",
+   "summary": "コンゴ民主共和国東部のエボラ出血熱の流行で、感染者は1万2000人、死者は6000人を超えた。過去2番目の規模で、医療従事者や埋葬チームへの襲撃も続いている。オックスフォード大などが開発したブンディブギョ型向けワクチン「ChAdOx1 BDBV」の第2/3相試験がブニアで始まった。",
+   "source": "CIDRAP",
+   "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-top-6000-dr-congo-vaccine-enters-new-phase-testing",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "3e7af6e62ab5",
+   "date": "2026-11-30",
+   "category": "world",
+   "title": "ロサンゼルスに強い嵐、山火事跡地で洪水・土砂崩れの恐れ　一部に避難命令",
+   "summary": "強い嵐がロサンゼルス一帯に1日にかけて大雨をもたらす見通しで、命に関わる洪水や土石流への警戒が呼びかけられている。2025年1月の山火事で被災した地区の数百世帯に避難命令が出され、ほかの地域にも避難準備が求められた。バス市長は「この嵐を深刻に受け止めて」と訴えた。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/california-weather-storm-rains-los-angeles-26eaeee8b38d9e61d6b90cce7aee36b5",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "c3ce36c201c6",
+   "date": "2026-11-30",
+   "category": "tech",
+   "title": "英NHS、原発不明がんの血液検査を世界初の定期提供",
+   "summary": "NHSイングランドは、がんの発生部位が特定できない「原発不明がん」の患者向けに、血中の腫瘍DNAを調べる遺伝子検査を通常診療で提供し始めた。がんの起源の手がかりや治療標的となる遺伝子変化がわかり、追加の組織生検を避けられる場合もある。対象は年間約4000人と見込まれる。",
+   "source": "NHS England",
+   "url": "https://www.england.nhs.uk/2026/11/nhs-rolls-out-world-first-blood-testing-mystery-cancers/",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "790c3c4bde5d",
+   "date": "2026-11-30",
+   "category": "tech",
+   "title": "軟骨を守るタンパク質SHPを特定、1回の遺伝子治療注射で変形性関節症を抑制",
+   "summary": "韓国生命工学研究院などのチームは、軟骨を分解する酵素の働きを抑えるタンパク質SHPが、変形性関節症の進行とともに減ることを突き止めた。動物実験ではSHPを補う遺伝子治療を1回注射しただけで、軟骨の保護と痛みの軽減が長く続いた。痛みを和らげるだけの現在の治療から、病気の進行自体を止める治療につながる可能性がある。",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "ed2ebdba3ded",
+   "date": "2026-11-30",
+   "category": "tech",
+   "title": "ダイヤモンドのNV中心、電子は量子トンネルで補充　量子センサー安定化に道",
+   "summary": "米カリフォルニア大サンタバーバラ校などの国際チームは、量子センサーや量子ビットに使われるダイヤモンドのNV中心が失った電子を、近くの窒素原子から量子トンネル効果で受け取っていることを明らかにした。電子が失われた後の回復時間がばらつく理由を説明でき、NV中心を安定させる設計に役立つとしている。",
+   "source": "Brookhaven National Laboratory",
+   "url": "https://www.bnl.gov/newsroom/news.php?a=223303",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "f29e0c690520",
+   "date": "2026-11-30",
+   "category": "tech",
+   "title": "元Apple技術者のCPU新興Nuvacore、2億ドル超調達で評価額22億ドル",
+   "summary": "Nuviaの創業者らが8か月前に設立した半導体スタートアップNuvacoreは、Coatue主導のシリーズAで2億ドル超を調達し、企業価値は22億ドルを超えた。Armも戦略投資家に加わる。AIエージェントの普及で推論処理がCPUに移るとみて、省電力の汎用CPUでIntelやArmに挑む。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "30fb7d3d232d",
+   "date": "2026-11-30",
+   "category": "economy",
+   "title": "米国株はS&P500が続伸、Anthropic株は16%高で100ドル台回復",
+   "summary": "30日の米国株式市場は、AlphabetなどAI関連株の買い戻しで主要指数が上昇した。Anthropic株は16%高の106.45ドルとなり、上場後初めて100ドルを上回った。それでもS&P500は11月の月間で3月以来の大きな下落となった。NVIDIAは1.4%高で、フアンCEOは議会での聴取を控える。",
+   "source": "Reuters（Investing.com）",
+   "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "e5516d4b9020",
+   "date": "2026-11-30",
+   "category": "economy",
+   "title": "日経平均が3日続伸、1359円高で約半月ぶりに6万円台を回復",
+   "summary": "30日の東京株式市場で日経平均は前週末比1359円（2.32%）高の6万70円で引けた。終値での6万円台は13日以来。前週末の米国で半導体などAI関連株が買われた流れを受け、アドバンテストや東京エレクトロンに買いが集まった。",
+   "source": "日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOFL3008R0Q6A131C2000000/",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "641f7b8d942e",
+   "date": "2026-11-30",
+   "category": "economy",
+   "title": "ドイツの11月消費者物価は2.7%上昇、エネルギー価格の伸び鈍化",
+   "summary": "ドイツの11月のEU基準消費者物価指数（速報）は前年同月比2.7%上昇と、10月の2.8%からわずかに鈍った。12月末までの燃料税引き下げでエネルギー価格の伸びが2か月連続で縮んだ。ただエネルギー高が他の品目に転嫁される恐れがあり、ECBの追加利上げ観測にも影響する。",
+   "source": "Reuters（Investing.com）",
+   "url": "https://www.investing.com/news/economy-news/german-inflation-slows-slightly-in-november-5056008",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "0ceb84711d57",
+   "date": "2026-11-30",
+   "category": "economy",
+   "title": "米政府、中国でのビジネスに「リスク高まる」と企業に異例の警告",
+   "summary": "米国務省、国土安全保障省、通商代表部は共同で、中国が最近導入した一連の規制が事業環境を著しく悪化させ、米企業の法的・規制上・業務上のリスクを高めているとの勧告を出した。企業に中国への依存度の見直しを促した。トランプ大統領が習近平国家主席との関係の良さを強調するなかでの警告となった。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "33bc29f11ad5",
+   "date": "2026-11-30",
+   "category": "economy",
+   "title": "原油は6月以来の月間下落、中東産油国が攻撃下でも輸出を維持",
+   "summary": "30日の原油先物は下落し、6月以来初めて月間で値下がりした。ホルムズ海峡でのタンカー攻撃やサウジのエネルギー施設への攻撃が続く一方、中東産油国が輸出を続けた。ブレントの期近1月物は95.66ドルで納会し、より活発な2月物は90.44ドル、WTIは82.40ドルで引けた。OPECプラスは2027年の主要な判断で進展がなかった。",
+   "source": "Reuters（Business Recorder）",
+   "url": "https://www.brecorder.com/news/40451494",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "e88e68fd3ac9",
+   "date": "2026-11-30",
+   "category": "economy",
+   "title": "米タルガ、キネティックを133億ドルで買収　パーミアンのガス処理を拡大",
+   "summary": "米中流大手タルガ・リソーシズは、キネティック・ホールディングスを負債込み約133億ドルで買収すると発表した。テキサス州デラウェア盆地のガス集積パイプライン約4000マイルを取得し、パーミアンでのガス処理能力は約25%増える。LNG輸出やAIデータセンター向け電力でガス需要が増えていることが背景にある。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/30/targa-to-buy-kinetik.html",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
+  {
+   "id": "35c8e45ad2d7",
+   "date": "2026-11-30",
+   "category": "economy",
+   "title": "KKR、カレーハウスCoCo壱番屋を約1690億円で非公開化へ",
+   "summary": "米投資ファンドKKRは、壱番屋に1株1250円で株式公開買い付け（TOB）を行い、非公開化すると発表した。TOB後に壱番屋が筆頭株主のハウス食品グループから株式を買い取る仕組みで、総額は約1690億円（約11億ドル）になる。日本の外食企業に対する海外ファンドの買収が続いている。",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-30/kkr-bids-for-japanese-curry-chain-ichibanya-in-1-1-billion-deal",
+   "addedAt": "2026-12-01T03:09:28+00:00"
+  },
   {
    "id": "3b336be0d654",
    "date": "2026-11-30",
