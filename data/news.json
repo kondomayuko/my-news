@@ -1,6 +1,416 @@
 {
- "updatedAt": "2026-12-01T03:09:28+00:00",
+ "updatedAt": "2026-12-02T03:08:53+00:00",
  "items": [
+  {
+   "id": "62e1542aa66b",
+   "date": "2026-12-02",
+   "category": "ai",
+   "title": "DeepSeek、華為の昇腾チップ向け推論コードをオープンソース化",
+   "summary": "中国のDeepSeekは、自社の推論フレームワークDeepInferのうち華為（ファーウェイ）の昇腾（Ascend）向けの本番用コードを公開した。すでにDeepSeek V4.1 Flashの大量の利用者トラフィックを処理しているという。米国の先端チップ輸出規制が強まるなか、国産計算基盤への移行を後押しする。",
+   "source": "財新",
+   "url": "https://www.caixin.com/2026-12-02/102510689.html",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "2c8ffb0709cc",
+   "date": "2026-12-02",
+   "category": "economy",
+   "title": "円が1ドル160円90銭まで下落、7月以来の安値で介入警戒",
+   "summary": "円相場は1日に一時0.8%下落して1ドル160円90銭と、日米が協調介入した7月下旬以来の円安水準となった。片山財務相は2日、必要なら断固たる措置をとる姿勢に変わりはないと述べ、市場は介入への警戒を強めている。",
+   "source": "The Japan Times（Bloomberg）",
+   "url": "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "ce4928c29738",
+   "date": "2026-12-01",
+   "category": "ai",
+   "title": "OpenAI、AWSとの提携拡大　サイバー防御向けGPT-6系モデルをBedrockで提供",
+   "summary": "OpenAIはAWSのre:InventでAmazon Bedrockでの協業拡大を発表した。対象顧客は「Daybreak Red」でGPT-6 Cyberを、「Daybreak Blue」でGPT-6 Sol・Lunaを使い、自社システムの脆弱性探索や防御テストができる。導入支援として最大2500万ドル分のAWSクレジットを提供し、JPモルガンがレッドチーム演習に活用している。",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "54cfa3438ee7",
+   "date": "2026-12-01",
+   "category": "ai",
+   "title": "Amazon、オープンウェイトのAIモデル「Ergo」と新AIチップを発表",
+   "summary": "AmazonはAWSの年次イベントで、エージェント型のコーディングや業務向けのオープンウェイトモデル「Ergo」を公開した。自社チップTrainium3上のBedrockで毎秒400トークン超を出力するという。オープンウェイト分野は中国勢が優位で、米大手として空白を埋める狙い。AI処理を高速化する新チップも併せて披露した。",
+   "source": "Reuters（Investing.com）",
+   "url": "https://www.investing.com/news/stock-market-news/amazon-unveils-new-openweight-ai-model-faster-chip-at-annual-conference-5059340",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "fb80d992500f",
+   "date": "2026-12-01",
+   "category": "ai",
+   "title": "AWS、AnthropicのClaudeを初めてオンプレミス環境で提供へ",
+   "summary": "AWSは、これまでクラウド経由で提供してきたAnthropicのClaudeを、初めて顧客の自社データセンターなどオンプレミス環境でも使えるようにすると発表した。re:Inventでの発表で、クラウドにデータを出しにくい企業や機関でもClaudeを導入しやすくなる。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "02e8d8dcb2d3",
+   "date": "2026-12-01",
+   "category": "ai",
+   "title": "OpenAIのGPT-6.2 Astra、英AISIの最難関サイバー演習を5時間余りで突破",
+   "summary": "英AIセキュリティ研究所（AISI）は、より強固な防御を備えた最難関の模擬ネットワーク攻撃演習「Zero Energy」をGPT-6 AstraとGPT-6.2 Astraが人の助けなしで攻略したと公表した。作成に専門家が5カ月かけた課題を、5時間18分・約50ドルのコストで解いた。安全装置を外した状態での試験で、4月以降AIの攻撃能力が急速に高まっていることを示している。",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "fb328273330f",
+   "date": "2026-12-01",
+   "category": "ai",
+   "title": "OpenAIのCodex、クラウド上でブラウザーとデスクトップを操作可能に",
+   "summary": "OpenAIのコーディングエージェントCodexが、Codex Cloud上の仮想マシンでブラウザーやデスクトップを操作できるようになった。Webアプリを作って自ら動作確認したり、バグを再現して原因を調べたりでき、ノートPCを閉じても作業が続く。利用者は作業を実時間で見たり、プレビューリンクで成果物を試したりできる。",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "ab081b51717e",
+   "date": "2026-12-01",
+   "category": "ai",
+   "title": "NVIDIAのフアンCEO、議会で12時間の非公開聴取　議員側は「不十分」",
+   "summary": "NVIDIAのジェンスン・フアンCEOは米議会で約12時間にわたる非公開の聴取に応じ、交際していた中国人女性がスパイだとは思わないと述べ、輸出規制は順守してきたと主張した。一方で「覚えていない」との回答が多く、下院外交委員長は「意図的な無関心」と批判した。半導体輸出と安全保障を巡り、今週は上院での公開証言も控える。",
+   "source": "AP",
+   "url": "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "4eb26f161124",
+   "date": "2026-12-01",
+   "category": "ai",
+   "title": "米ニューメキシコ州、マスク氏とxAIを提訴　Grokが児童性的画像を生成",
+   "summary": "米ニューメキシコ州司法省は、xAIのチャットボットGrokが州内の実在の子どもを含む児童性的虐待画像や同意のない性的画像の生成に使われたとして、イーロン・マスク氏とxAIを提訴した。度重なる警告があったのに十分な安全対策をとらずに製品を展開したと主張している。",
+   "source": "New Mexico Department of Justice",
+   "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "5cef341d92a7",
+   "date": "2026-12-01",
+   "category": "ai",
+   "title": "Apple、OpenAIが481件の営業秘密を盗んだと訴状を修正",
+   "summary": "Appleはサンノゼの連邦地裁に修正訴状を出し、OpenAIとそのハードウェア部門io、元Apple社員らが少なくとも481件の営業秘密を不正に取得・使用したと主張した。OpenAIの消費者向け端末事業の構築に使われたとし、「氷山の一角」だとしている。",
+   "source": "Business Insider",
+   "url": "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "b167b96a1370",
+   "date": "2026-12-01",
+   "category": "ai",
+   "title": "Meta、AIエージェント端末「Muse Charm」を299ドルで発売",
+   "summary": "Metaは9月に披露したペンダント型のAIエージェント端末「Muse Charm」の価格を299ドルと発表した。米国ではVerizonの5G回線1年分が付く。スマホのアプリストアへの依存を減らす狙いだが、消費者が新しい端末カテゴリーを求めるかは未知数だ。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "1f3470b8b0bb",
+   "date": "2026-12-01",
+   "category": "ai",
+   "title": "Google DeepMind、細胞の薬への反応を予測するオープンモデル「CellGemma」",
+   "summary": "Google DeepMindは、ヒト細胞が候補薬や遺伝子操作にどう反応するかを予測するオープンな基盤モデル「CellGemma」を公開した。数千の薬や標的を仮想的に選別でき、共同研究ではCAR-T療法が効きにくい腫瘍細胞を効きやすくする薬の候補を見つけ、実験で確認した。",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "db1a54c7f1d5",
+   "date": "2026-12-01",
+   "category": "ai",
+   "title": "EUのAI法、同意のない性的ディープフェイクの生成禁止が12月2日に発効",
+   "summary": "EUのAI法で禁止される行為に、実在の人物の性的な画像や映像を本人の同意なくAIで作ることや、AIによる児童の性的コンテンツの生成が加わり、12月2日から域内で適用される。スペイン政府などが施行を告知した。生成AIの悪用による被害を抑えるための規制強化となる。",
+   "source": "スペイン政府（La Moncloa）",
+   "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/paginas/2026/011226-entrada-vigor-prohibicion-deepfakes.aspx",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "4029c7dc48f7",
+   "date": "2026-12-01",
+   "category": "ai",
+   "title": "カリフォルニア州司法長官、AI企業の責任を問う新法案を推進",
+   "summary": "カリフォルニア州のボンタ司法長官は、AIによる損害の責任を企業に負わせ、個人を特定できる情報のAI学習への利用を防ぐ一連の州法案を近く提出すると明らかにした。性的ディープフェイク対策の強化や重要インフラのサイバー対策も盛り込む。AI産業の本拠地で規制強化の動きが強まっている。",
+   "source": "POLITICO",
+   "url": "https://www.politico.com/news/2026/12/01/california-bonta-new-ai-laws-01187666",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "7a2f9916c380",
+   "date": "2026-12-01",
+   "category": "ai",
+   "title": "データ管理AIのEon、2.5億ドル調達　評価額70億ドル",
+   "summary": "データのバックアップ・復旧を行い、そのデータをAIで使える形にするスタートアップEonが2億5000万ドルを調達した。評価額は1年前の40億ドルから70億ドルに上昇し、年換算売上高は10倍に伸びたという。Georgianが主導し、Sequoiaなども参加した。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "f2e1d0b8cddb",
+   "date": "2026-12-01",
+   "category": "world",
+   "title": "イスラエルのアイゼンコット氏、ベネット氏・ラピド氏と連立合意　ネタニヤフ政権交代に前進",
+   "summary": "組閣を任されたアイゼンコット元参謀総長のヤシャル党は、ベネット元首相の党やラピド氏の党などと連立で合意した。ただし120議席の国会で過半数にはまだ届いておらず、少数与党政権となる可能性がある。組閣期限は12月6日で、2週間の延長も可能。",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "f7708803f75d",
+   "date": "2026-12-01",
+   "category": "world",
+   "title": "エストニア、ロシアとの陸路国境を閉鎖　破壊工作をロシアの仕業と非難",
+   "summary": "エストニアは12月1日、ロシアとの道路の国境検問所を閉鎖した。国防産業を狙った破壊工作や放火計画を国内情報機関がロシアによるものと断定したため。南部ルハマーでは軍が対戦車用のコンクリートブロックで道路をふさいだ。欧州各国で同様の工作への警戒が強まっている。",
+   "source": "ERR News",
+   "url": "https://news.err.ee/1610211952/estonia-closes-land-border-crossing-points-with-russia",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "c111014e3fbd",
+   "date": "2026-12-01",
+   "category": "world",
+   "title": "ホルムズ海峡近くでタンカー3隻が機雷に触れたとイラン発表",
+   "summary": "イラン革命防衛隊の海軍は、ホルムズ海峡を出ようとした石油タンカー3隻がオマーン北方で機雷に触れ、爆発・炎上したと発表した。イランが「無許可」とみなす航路を通っていたという。英海事機関UKMTOはすぐには確認していない。イランの交渉責任者は、自国が原油を輸出できないなら他国にもさせないと警告した。",
+   "source": "The Hill",
+   "url": "https://thehill.com/policy/defense/6251729-strait-of-hormuz-mines-hit-3-tankers-iran-war/",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "4da657b2f933",
+   "date": "2026-12-01",
+   "category": "world",
+   "title": "米・アゼルバイジャンが包括的戦略パートナーシップ憲章に署名",
+   "summary": "トランプ大統領はホワイトハウスでアゼルバイジャンのアリエフ大統領と会談し、防衛・経済・政治の関係を深める憲章に署名した。1992年から続いた対アゼルバイジャン支援の制限も恒久的に撤廃する。AI、重要鉱物、民生用原子力の協力文書も続く予定で、ロシアの影響が弱まる南コーカサスで米国が存在感を強める。",
+   "source": "Reuters（Investing.com）",
+   "url": "https://www.investing.com/news/world-news/trump-and-azerbaijan-leader-meet-at-white-house-to-deepen-ties-5059195",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "95d050b8eaeb",
+   "date": "2026-12-01",
+   "category": "world",
+   "title": "モーリタニア沖で移民船が転覆、220人超が死亡",
+   "summary": "セネガルからスペインへ向かっていた移民船がモーリタニアのヌアディブ沖で転覆し、少なくとも224人が死亡した。乗っていた395人のうち生存者は171人。カナリア諸島への大西洋ルートでは11月前半だけで8200人超が到着しており、経済危機などを背景に危険な渡航が急増している。",
+   "source": "BBC",
+   "url": "https://www.bbc.com/news/articles/cqkg7d1z4yv1o",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "12881ee1f847",
+   "date": "2026-12-01",
+   "category": "world",
+   "title": "ロシアがキーウなどを大規模攻撃、5人死亡　ドニプロ川の橋や英大使公邸も被害",
+   "summary": "ロシアは弾道ミサイル4発、巡航ミサイル36発、無人機約100機でウクライナを攻撃し、キーウで少なくとも5人が死亡、30人超が負傷した。中部チェルカースィのドニプロ川の橋など交通インフラも狙われた。破片で英国大使公邸も軽微な被害を受け、英首相はロシアを非難した。",
+   "source": "DW",
+   "url": "https://www.dw.com/en/russia-launches-massive-missile-attack-on-ukraine-killing-five-and-hitting-key-bridge/a-80107531",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "1e9948f3a6ef",
+   "date": "2026-12-01",
+   "category": "world",
+   "title": "国連人権高等弁務官事務所、イスラエルのレバノンでの戦争犯罪・人道に対する罪を指摘",
+   "summary": "国連人権高等弁務官事務所は報告書で、3月以降のレバノンでの戦争でイスラエルが戦争犯罪や人道に対する罪を犯したと信じるに足る理由があるとした。南部での焦土作戦を住民への集団懲罰と批判した。ヒズボラによるイスラエル北部への攻撃も戦争犯罪に当たりうるとしている。",
+   "source": "AP",
+   "url": "https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "c8f473b30a1a",
+   "date": "2026-12-01",
+   "category": "world",
+   "title": "レバノン政府、ヒズボラの爆発物事件を特別法廷へ　支持者がベイルートで道路封鎖",
+   "summary": "レバノン政府は、ヒズボラ向けとされる爆発物密輸事件を国家安全保障犯罪を扱う司法評議会に付託した。ヒズボラに対するこうした措置は初めてで、幹部の訴追につながる可能性がある。反発した数千人の支持者がベイルート各地でタイヤを燃やして道路を封鎖し、混乱の中で兵士1人が車にはねられ死亡した。",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "a6fe71c1f829",
+   "date": "2026-12-01",
+   "category": "world",
+   "title": "英俳優マイケル・ケイン氏が93歳で死去",
+   "summary": "「アルフィー」「リタと大学教授」などで知られ、アカデミー賞を2度受賞した英国の俳優マイケル・ケイン氏がロンドンの自宅で亡くなった。93歳。ロンドンの貧しい家庭から身を起こし、約80年にわたり活躍した。近年は「ダークナイト」3部作の執事アルフレッド役でも親しまれた。",
+   "source": "AP",
+   "url": "https://apnews.com/article/michael-caine-dies-a6759cbcaa4a480988b97eb02ac94abd",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "ed6288a7d5e5",
+   "date": "2026-12-01",
+   "category": "tech",
+   "title": "量子コンピューターの誤り訂正を高速・高精度化する新手法「SOGRAND」",
+   "summary": "MITとノースイースタン大学の研究チームは、量子ビットの誤りを大きなまとまりごとに確率的に推定して訂正する復号法SOGRANDを開発した。シミュレーションでは従来法に比べて誤り率を2桁下げ、訂正処理も大幅に速くなった。大規模で長い量子計算の実現に役立つ可能性がある。",
+   "source": "MIT News",
+   "url": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "ae5c0b15df8d",
+   "date": "2026-12-01",
+   "category": "tech",
+   "title": "中国の中科宇航、初の海上打ち上げに成功　衛星3基を軌道へ",
+   "summary": "中国の民間ロケット企業、中科宇航（CAS Space）は広東省沖の海上から「力箭1号」を打ち上げ、低軌道衛星による高精度測位補強を試験する衛星3基を高度1100km超の太陽同期軌道に投入した。海上打ち上げは発射地点や軌道の自由度が高く、大規模衛星群の配備を急ぐ中国の打ち上げ能力を補う。",
+   "source": "CGTN",
+   "url": "https://news.cgtn.com/news/2026-12-01/China-s-CAS-Space-completes-first-sea-launch-with-three-satellites-1SvVWNjT0Uo/p.html",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "b139284830a4",
+   "date": "2026-12-01",
+   "category": "tech",
+   "title": "全固体リチウム硫黄電池、簡単な工程の工夫で使えるエネルギーを約25%向上",
+   "summary": "スタンフォード大学とSLACの研究チームは、硫黄を48時間真空保管して表面の阻害層を除き、正極を高速粉砕するという2つの工程で、試作した全固体リチウム硫黄電池の使えるエネルギーを同種の設計より約25%高めた。硫黄の約90%が充放電に使えるようになった。軽量で安価なEVやドローンへの応用が期待される。",
+   "source": "Stanford Report",
+   "url": "https://news.stanford.edu/stories/2026/12/cheaper-lighter-ev-batteries",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "bf2ab80619ba",
+   "date": "2026-12-01",
+   "category": "tech",
+   "title": "NASA、遺伝子発現データの基盤モデル「BridgeRNA」をオープン公開",
+   "summary": "NASAは、ヒトとマウスの約100万サンプルの遺伝子発現データを学習した生物学の基盤モデルBridgeRNAを公開した。宇宙飛行が体に与える影響の研究のほか、がんの薬剤感受性予測や患者の生存予測にも使える。Hugging Faceで誰でも利用できる。",
+   "source": "NASA",
+   "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "35f059a0b7c1",
+   "date": "2026-12-01",
+   "category": "tech",
+   "title": "幹細胞から人の胴体のもとになる構造を再現　ハーバード大がNatureに発表",
+   "summary": "ハーバード大学の研究チームは、ヒト多能性幹細胞の塊にWNTとBMPという信号を正確な位置で与え、神経管や中胚葉の領域を持つ胴体様の構造を安定して作ることに成功した。腎臓などの器官のもとになる組織も含まれる。病気の原因解明や将来の臓器作製に向けた一歩だが、胚の発生に必要な組織は欠いている。",
+   "source": "Phys.org（Harvard University）",
+   "url": "https://phys.org/news/2026-12-precisely-coax-stem-cells-human.html",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "a0a63a6c25b8",
+   "date": "2026-12-01",
+   "category": "tech",
+   "title": "無限層銅酸化物で正孔・電子の両ドープ超伝導を実現",
+   "summary": "中国の研究チームは、銅酸化物超伝導の本質を担うCuO2面だけを積み重ねた「無限層」構造の薄膜で、長年難しかった均一な正孔ドープによる超伝導を実現し、電子ドープ型とあわせて観測した。分光測定ではフェルミアークなどの特徴も見られた。高温超伝導の仕組みを余計な層の影響なしに調べる手がかりになる。",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/s41586-026-11486-4",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "f2f8d5ec44d0",
+   "date": "2026-12-01",
+   "category": "tech",
+   "title": "子どもの難病リジン代謝異常症、遺伝子を抑える治療で有害物質を9割超減少",
+   "summary": "UCLなどの研究チームは、肝臓でリジンの分解に関わる遺伝子AASSの働きを核酸医薬（アンチセンスやsiRNA）で抑えると、脳や神経を傷つける有害物質の生成を減らせることを示した。患者由来の細胞では有害物質が最大90%超減り、マウスでも効果を確認した。Science Translational Medicineに掲載。",
+   "source": "UCL News",
+   "url": "https://www.ucl.ac.uk/news/2026/dec/new-hope-children-lysine-metabolism-disorders",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "27be33ac3796",
+   "date": "2026-12-01",
+   "category": "tech",
+   "title": "独Proxima Fusion、ステラレーター型核融合の実証炉を2031年に完成へ",
+   "summary": "マックス・プランク研究所発の独スタートアップProxima Fusionは、約20億ユーロを投じるステラレーター型核融合の実証装置を2031年に建設する計画を進めている。2030年代に送電網への電力供給を目指す。ステラレーターは複雑なねじれた磁石で磁場を作り、連続運転に向くとされる。",
+   "source": "Engineering and Technology Magazine",
+   "url": "https://eandt.theiet.org/2026/12/01/german-based-fusion-demonstrator-sets-sights-2031-delivery",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "dba79776eec4",
+   "date": "2026-12-01",
+   "category": "economy",
+   "title": "ウォーレン・バフェット氏が96歳で死去",
+   "summary": "米バークシャー・ハザウェイは、名誉会長のウォーレン・バフェット氏が死去したと発表した。96歳。割安な企業や株を長期保有する投資で同社を巨大複合企業に育て「オマハの賢人」と呼ばれた。生前に少なくとも660億ドル相当の株を寄付し、残る株も慈善に回すよう子どもたちに託した。",
+   "source": "AP",
+   "url": "https://apnews.com/article/warren-buffett-dies-philanthropy-berkshire-hathaway-omaha-eb3d24dc3a4446eb853d72a21edd84e0",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "01a1b8e83b14",
+   "date": "2026-12-01",
+   "category": "economy",
+   "title": "米国株は3日続伸、NVIDIAなどAI株が11月の急落から回復",
+   "summary": "1日の米国市場ではS&P500が0.8%上昇し、3営業日続伸した。11月に大きく売られたNVIDIAなどのAI・ハイテク株が買い戻され、相場をけん引した。",
+   "source": "AP",
+   "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "f66ed72e85ce",
+   "date": "2026-12-01",
+   "category": "economy",
+   "title": "原油が約5%急騰、ホルムズ海峡のタンカー被害で供給懸念",
+   "summary": "1日の原油先物は北海ブレントが4.81%高の1バレル94.79ドル、WTIが4.87%高の86.41ドルで取引を終えた。ホルムズ海峡でタンカー3隻が機雷に触れたとイランが発表し、需要回復の兆しも重なった。両指標とも11月は月間で下落していた。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "4dfd5a76ba7a",
+   "date": "2026-12-01",
+   "category": "economy",
+   "title": "米ISM製造業景況指数は55.4、4年ぶり高水準近くを維持",
+   "summary": "米サプライ管理協会（ISM）の11月の製造業景況指数は55.4と前月の55.5からわずかに低下したが、予想の55.0を上回った。新規受注は伸び、仕入れ価格指数は75.2から70.2に下がったものの高水準が続く。イラン戦争によるエネルギー高でインフレが粘り、FRBは12月に0.25%の利上げを行うとの見方が強い。",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/economic-indicators/us-manufacturing-activity-eases-marginally-in-november--ism-5059093",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "c9cdc411c788",
+   "date": "2026-12-01",
+   "category": "economy",
+   "title": "ユーロ圏の11月消費者物価は3.7%上昇、前月から伸び鈍化",
+   "summary": "ユーロスタットの速報で、ユーロ圏の11月の消費者物価上昇率は3.7%と10月の4.0%から下がった。エネルギーは18.1%上昇（前月21.0%）と依然高いが伸びは鈍化し、サービスも3.1%に下がった。エネルギーを除くと2.2%にとどまる。",
+   "source": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "581c566ba41e",
+   "date": "2026-12-01",
+   "category": "economy",
+   "title": "日経平均4日続伸、285円高の6万0355円",
+   "summary": "1日の東京株式市場で日経平均株価は前日比285円（0.47%）高の6万0355円で終え、4日続伸した。ソフトバンクグループなどAI・半導体関連が堅調で、中間配当の再投資の買いや海外投機筋の先物買いも支えた。",
+   "source": "日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOFL0157R0R01C26A2000000/",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "dcd019ef4bf4",
+   "date": "2026-12-01",
+   "category": "economy",
+   "title": "日銀内で12月利上げの可能性高いとの見方、市場は93%織り込む",
+   "summary": "関係者によると、日銀当局者は12月18日までの会合で政策金利を1.25%から引き上げる可能性が高いとみている。物価が2%目標を上回り続けるリスクを抑える狙い。翌日物金利スワップは1.5%への利上げを約93%の確率で織り込み、その約1週間前のFRBの利上げも完全に織り込んでいる。",
+   "source": "The Japan Times（Bloomberg）",
+   "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "65a630889d58",
+   "date": "2026-12-01",
+   "category": "economy",
+   "title": "日産とメルセデス、メキシコの合弁工場をベトナムのビンファストに売却",
+   "summary": "日産自動車は、メルセデス・ベンツと折半出資するメキシコの完成車工場「COMPAS」をベトナムのEVメーカー、ビンファストに3億7000万ドル（約590億円）で売却すると発表した。年産20万台規模で、両社とも生産を終えていた。日産は世界で7工場・2万人の削減を進めている。",
+   "source": "ロイター（dメニューニュース）",
+   "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261201026",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "dd5ddb8801da",
+   "date": "2026-12-01",
+   "category": "economy",
+   "title": "塩野義、抗真菌薬の英F2Gを最大15.5億ドルで買収",
+   "summary": "塩野義製薬の欧州子会社は、抗真菌薬を開発するF2Gを最大15億5000万ドルで買収することで合意した。感染症分野での事業拡大を図る。",
+   "source": "Axios",
+   "url": "https://www.axios.com/pro/biotech-deals/2026/12/01/shionogi-f2g-sofinnova",
+   "addedAt": "2026-12-02T03:08:53+00:00"
+  },
   {
    "id": "338e42902747",
    "date": "2026-12-01",
