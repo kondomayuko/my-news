@@ -1,6 +1,376 @@
 {
- "updatedAt": "2026-12-02T03:08:53+00:00",
+ "updatedAt": "2026-12-03T03:09:32+00:00",
  "items": [
+  {
+   "id": "073df83ef782",
+   "date": "2026-12-02",
+   "category": "ai",
+   "title": "OpenAI、エージェント「Dots」をChatGPT Plusや法人向けプランに拡大",
+   "summary": "OpenAIは、仮想コンピューターを使って予約や買い物、メール下書きなどを代行するエージェント「Dots」を、ChatGPT Plusや法人向けなどのプランに広げた。実行中タスクの確認・停止機能や1Passwordなどのパスワード管理ツール経由のログインを加え、米国のPlus利用者はWallet機能で購入も任せられる。ChatGPTの週間利用者は12億人、有料会員は1億人超に達した。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "ff87e0951d87",
+   "date": "2026-12-02",
+   "category": "ai",
+   "title": "SalesforceとOpenAI、ChatGPT内でCRMを操作できる「ChatGPTforce」",
+   "summary": "SalesforceとOpenAIは提携を拡大し、ChatGPTの中から商談状況の確認や顧客記録の更新、キャンペーン作成などができる「ChatGPTforce」を発表した。音声入力やDotsへの作業委任にも対応し、Salesforce側の権限や承認ルールがそのまま適用される。企業向けAIエージェントの主導権争いで両社が組む形になる。",
+   "source": "Salesforce",
+   "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "c3f4a4d6dd26",
+   "date": "2026-12-02",
+   "category": "ai",
+   "title": "OpenAI、SpaceX傘下Grok Build（旧Cursor）へのモデル提供停止を撤回",
+   "summary": "OpenAIは、SpaceXが約600億ドルで買収したコーディングツールCursor（現Grok Build）へのモデル提供を打ち切る方針を撤回し、SpaceXと新たな合意を結んだと発表した。モデルと出力の利用に関する保護策を強め、Astraモデルの提供も広げる。両社トップの対立が続くなか、IPOを控えたOpenAIが人気ツールの顧客基盤を優先した形だ。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "aaac71966cd9",
+   "date": "2026-12-02",
+   "category": "ai",
+   "title": "Google、音声AI「Gemini 4 Live」を発表　応答開始は3倍超速く",
+   "summary": "Googleはリアルタイム音声モデル「Gemini 4 Live」と翻訳版「Gemini 4 Live Translate」を発表した。最初の音声が返るまでの時間は前世代の1秒超から0.39秒へと3倍超速くなり、翻訳は70超の言語で開始までの時間をほぼ半減した。開発者向けに2000種超の声も用意し、Google AI StudioとGemini Live APIで提供を始めた。",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "b22a88a47fd8",
+   "date": "2026-12-02",
+   "category": "ai",
+   "title": "ジェフ・ディーン氏の新興Discovery Loop、シードで12億ドル調達",
+   "summary": "Googleの元チーフサイエンティスト、ジェフ・ディーン氏らが8月に創業したDiscovery Loopが、シード段階で12億ドルを調達した。Radical VenturesとKhosla Venturesが主導し、Alphabetやヒントン氏、ルカン氏らも出資した。AIを使って科学技術の研究を加速することを掲げる公益法人で、社員43人ながら1人当たり生産性は他社の10倍以上だとしている。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "4dbdfaaab6ef",
+   "date": "2026-12-02",
+   "category": "ai",
+   "title": "Perplexity、自律型AIによるサイバー攻撃を撃退　詳細な事後報告を公表",
+   "summary": "Perplexityは11月第1週に受けたAI主導のサイバー攻撃の事後報告を公表した。攻撃者はオープンソースの攻撃用ツール「Cairn」を使い、認証情報を集めたうえで権限昇格を繰り返し、Amazon Bedrockのアカウント乗っ取りを狙った。少なくとも他の2社も同様に狙われており、最先端モデルへのアクセス権が攻撃の標的になっている。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "7b0cbf25ac18",
+   "date": "2026-12-02",
+   "category": "ai",
+   "title": "NVIDIAのフアンCEO、チップの中国流出を認めたと米議員が発表",
+   "summary": "米下院の議員らによると、NVIDIAのジェンスン・フアンCEOは11時間超の非公開聴取で、一部のNVIDIA製チップが中国に流出していたことを宣誓のうえ認めた。従来は流出を否定しており、議員側は「立場の転換」と評価した。ルビオ国務長官は、NVIDIAが調査に全面協力すると伝えてきたと述べた。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "e434eadb3685",
+   "date": "2026-12-02",
+   "category": "ai",
+   "title": "ニューサム加州知事、AI安全法を早期施行する大統領令に来週署名へ",
+   "summary": "カリフォルニア州のニューサム知事は、新議会で成立が見込まれるAI安全法を迅速に施行するための行政命令に来週にも署名すると表明した。AIが自ら改良を重ねる「再帰的自己改善」に備え、開発を段階的に減速させる「緊急ブレーキ」の仕組みを想定する。後任のベセラ次期知事も路線を引き継ぐ考えだ。",
+   "source": "NBC Bay Area",
+   "url": "https://www.nbcbayarea.com/news/local/governor-newsom-ai-safety-laws-california/4184730/",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "9480138cb8b8",
+   "date": "2026-12-02",
+   "category": "ai",
+   "title": "NVIDIA、SpaceXと宇宙データセンター向けGPUシステム「Kyber Galaxy」",
+   "summary": "NVIDIAはワシントンでのGTC DCで、SpaceXと共同設計した宇宙用ラック「Kyber Galaxy」を発表した。Rubin GPU72基とVera CPU32基を通常の約3分の1の大きさに収め、2027年にSpaceXのロケットで軌道に打ち上げる予定だ。地上のデータセンター建設が電力や用地で制約されるなか、宇宙での推論処理を狙う。",
+   "source": "The Next Platform",
+   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "eb44272b7a85",
+   "date": "2026-12-02",
+   "category": "ai",
+   "title": "Meta、リアルなAI生成物に表示がない投稿の拡散を制限へ",
+   "summary": "Metaは、本物の写真や動画、音声と見間違えうるAI生成コンテンツについて、FacebookとInstagramでAIラベルの付与を事実上義務化する。ラベルを付けずに投稿したアカウントは表示範囲が絞られ、アプリ内で通知される。これまでの任意の表示ルールから、罰則のある運用に切り替える。",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "67c58abe588d",
+   "date": "2026-12-02",
+   "category": "ai",
+   "title": "Microsoft、Microsoft 365契約なしで使える業務用Copilotを発売",
+   "summary": "Microsoftは、Microsoft 365の契約がなくても導入できる「Microsoft 365 Copilot Business」の単体販売を始めた。年払いで通常は1人月21ドル、12月末までは18ドルの販売促進価格とし、Google Workspaceのドライブやカレンダーとも連携する。Google Workspace利用企業も取り込み、ChatGPTやClaudeの企業版と競う。",
+   "source": "The Register",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "1dbc2172fa4a",
+   "date": "2026-12-02",
+   "category": "ai",
+   "title": "Anthropic、Claude利用者2000人の幸福度調査　意図的な使い方ほど良好",
+   "summary": "AnthropicはClaude利用者約2000人を調べ、うち624人を半年後に追跡した研究を公表した。利用時間や回数と幸福度にはほとんど関係がなく、目的をもって意図的に使う人や、AIで能力が広がったと感じる人ほど幸福度が高かった。一方、自分の能力への自信は半年で小さく低下し、18〜24歳で目立った。",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "155b22f69c97",
+   "date": "2026-12-02",
+   "category": "world",
+   "title": "ロシアがウクライナ各地を攻撃、24人死亡　キーウの独大使館や国立歌劇場も被害",
+   "summary": "ロシアの無人機とミサイルによる攻撃で、首都キーウの10人を含め少なくとも24人が死亡した。北東部ハルキウではバスが被弾して6人が死亡し、キーウではドイツ大使館と歴史ある国立歌劇場も損傷した。ゼレンスキー大統領は「卑劣なテロ」と非難し、ロシア側はウクライナの無人機852機を撃墜したと主張した。",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "6769178569dd",
+   "date": "2026-12-02",
+   "category": "world",
+   "title": "習近平氏と金正恩氏が北京で会談、協力深化で一致",
+   "summary": "北朝鮮の金正恩総書記は初の国賓としての中国訪問2日目に習近平国家主席と夫人同伴で懇談し、両国関係を「新たな歴史的高み」に引き上げたいと表明した。北朝鮮がロシアへの派兵や武器供与で関係を深めるなか、中国は最大の後ろ盾としての影響力を改めて示した形だ。",
+   "source": "AP",
+   "url": "https://apnews.com/article/china-north-korea-kim-xi-visit-beijing-26580317d2bd9f68709ebd09b1634b0a",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "ac1c47d68381",
+   "date": "2026-12-02",
+   "category": "world",
+   "title": "トランプ氏、シリアを米軍事支援の対象国に指定",
+   "summary": "トランプ米大統領は、シリアへの軍事援助や防衛装備の提供が米国の安全保障に資するとする大統領決定を公表した。アサド政権崩壊から約2年で、米国は大使館を再開し、9月には武器輸出規制のリストからシリアを外していた。具体的な支援内容は示されていないが、シリア外務省は「重要な進展」と歓迎した。",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "069a7622337b",
+   "date": "2026-12-02",
+   "category": "world",
+   "title": "トランプ氏「イランとの合意はもう不要」　イランは湾岸の原油輸出阻止を警告",
+   "summary": "トランプ米大統領は、開戦から9か月となるイランとの戦争を終わらせる合意はもはや必要ないと述べた。これに対しイランのガリバフ国会議長は、米国による港湾封鎖が続くなら湾岸諸国の原油輸出も船や港、パイプラインで阻むと警告した。ホルムズ海峡ではタンカーの触雷が相次いでいる。",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "d527462d7d8e",
+   "date": "2026-12-02",
+   "category": "world",
+   "title": "ガザで冬の嵐、テント2万張りが浸水　髄膜炎の流行に懸念",
+   "summary": "パレスチナ自治区ガザを強い冬の嵐が襲い、地元当局によると避難民のテント少なくとも2万張りが浸水した。南部ハンユニスのナセル病院は救急と放射線部門を一時停止した。医師は前回の嵐の後に髄膜炎が急増したとして、ガザ全域での流行を警告している。",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "0cd3fdc8630a",
+   "date": "2026-12-02",
+   "category": "world",
+   "title": "米上院、エプスタイン氏関連記録の公開促進法案を可決",
+   "summary": "米上院は、下院に続き、少女らへの性的虐待で起訴された故ジェフリー・エプスタイン氏に関する黒塗りのない記録の公開を訴訟で求められるようにする法案を可決し、トランプ大統領に送付した。政権側は法案は不要だとの立場を示している。",
+   "source": "AP",
+   "url": "https://apnews.com/article/trump-democrats-congress-epstein-huang-supreme-41df241a65648a3757b325502ce51dba",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "ecf4456512b6",
+   "date": "2026-12-02",
+   "category": "world",
+   "title": "南カリフォルニアに記録的豪雨、洪水と土石流で救助相次ぐ",
+   "summary": "異例の強い嵐が南カリフォルニアに停滞し、ベンチュラ郡のレイク・シャーウッドでは2日間で約250ミリの雨が降った。各地で道路や住宅が浸水して住民の救助が相次ぎ、土砂が流れ込んだ住宅の72歳男性は死亡したとみられる。当局は山火事跡地を中心に土石流への警戒を呼びかけている。",
+   "source": "Los Angeles Times",
+   "url": "https://www.latimes.com/california/story/2026-12-02/socal-superstorm-rain",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "7d73a3a0792c",
+   "date": "2026-12-02",
+   "category": "world",
+   "title": "NATO外相会合、ロシアの領空侵犯への対応を協議",
+   "summary": "NATO外相がブリュッセルで会合を開き、相次ぐロシアの領空侵犯への対応を協議した。ルッテ事務総長は前日、ロシアに「我々の結束は崩せない」と警告した。ポーランドはNATO領空に入る前にウクライナ上空でロシアの無人機やミサイルを撃墜する支援を求めているが、ルビオ米国務長官は戦争拡大の危険を指摘し慎重な姿勢を示した。",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/02/rutte-talks-tough-on-russia-amid-allies-struggle-for-shared-stance",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "cdabbef1043c",
+   "date": "2026-12-02",
+   "category": "tech",
+   "title": "ESAのガイア、28億天体の天の川地図を公開　休眠ブラックホールや惑星候補",
+   "summary": "欧州宇宙機関（ESA）は、2014〜2020年に1.5兆回の観測をした宇宙望遠鏡ガイアのデータから、天の川銀河の28億個の星などの位置と動きをまとめた史上最も詳細な地図を公開した。初期解析だけで、他の恒星を回る数千の惑星候補や、これまで見つけにくかった数十個の「休眠」ブラックホールが見つかった。",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/d41586-026-03929-9",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "8e5e9312cd1e",
+   "date": "2026-12-02",
+   "category": "tech",
+   "title": "CRISPRで体内の細胞に正確な遺伝子挿入　血友病Bマウスで効果",
+   "summary": "研究チームは、分裂しない成熟細胞では難しかった相同組換え修復（HDR）を後押しする仕組みを開発し、Natureに発表した。修復を促すタンパク質を切断部位に呼び込み、妨げるタンパク質を抑える。マウスの肝細胞の約30%でヒト血液凝固第IX因子が作られ、血友病Bのモデルマウスでも効果を確認した。",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/s41586-026-11360-3",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "9c4ba6beaef2",
+   "date": "2026-12-02",
+   "category": "tech",
+   "title": "Quantinuum、GPUによるリアルタイム誤り訂正で誤り耐性量子計算を実証",
+   "summary": "米Quantinuumは、量子コンピューター「Helios」をNVIDIAのGPUと接続し、誤り訂正の判断をリアルタイムで行いながら、誤り耐性のある論理量子ビットで汎用的な計算を実行したと発表した。業界初だとしている。2029年に予定する完全な誤り耐性量子コンピューター「Apollo」への重要な一歩と位置づける。",
+   "source": "Quantinuum",
+   "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "d2161dd1390c",
+   "date": "2026-12-02",
+   "category": "tech",
+   "title": "欧州委員会、初の核融合戦略　商用化で世界の先頭を目指す",
+   "summary": "欧州委員会は初の「EU核融合戦略」を発表し、研究段階からEU全体での商用化へ軸足を移す方針を示した。磁場閉じ込め方式のパイロットプラントとレーザー核融合の施設という2つの戦略的インフラを、関心のある加盟国が建設・資金負担する構想を盛り込んだ。米国や中国との開発競争が激しくなっている。",
+   "source": "European Commission",
+   "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/first-eu-fusion-strategy-seeks-deliver-moonshot-ambition-europe-be-first-commercialise-fusion-energy-2026-12-02_en",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "88a00006bacc",
+   "date": "2026-12-02",
+   "category": "tech",
+   "title": "米Zap Energy、核融合プラズマで米エネルギー省の2つの目標を達成",
+   "summary": "米核融合新興企業Zap Energyは、実験装置FuZE-Qで超音速の流れによるプラズマ安定化、FuZE-3で極めて高い圧力を実現し、米エネルギー省のマイルストーン型開発支援プログラムの2つの目標を満たしたと認められた。磁石を使わずに電流でプラズマを圧縮する「Zピンチ」方式で、装置を小型・安価にできる可能性がある。",
+   "source": "Zap Energy",
+   "url": "https://www.zapenergy.com/updates/2026/12/zap-energy-clears-two-milestones-for-fusion-plasma-performance",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "62f20b038054",
+   "date": "2026-12-02",
+   "category": "tech",
+   "title": "クマムシの乾燥耐性、細胞内部がガラスのような状態になる可能性",
+   "summary": "何年も完全に乾燥しても生き返るクマムシの細胞を、原子に近い解像度で観察した研究がNatureで紹介された。一部の細胞は構造物や細胞小器官がぎっしり詰まっており、乾くとさらに密になってガラスに似た性質を示すという。長年の謎だった極限環境での生存の仕組みの解明や、医薬品の保存技術への応用が期待される。",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/d41586-026-03916-0",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "d170881bae89",
+   "date": "2026-12-02",
+   "category": "tech",
+   "title": "1800年以降の泥炭地の排水、人為的温暖化の約3%を占める",
+   "summary": "Natureに掲載された研究によると、1800年以降に農地化などで泥炭地を排水して放出された二酸化炭素の温暖化効果は、メタン排出が減った冷却効果を上回り、現在の人為的な温暖化の約3%を説明する。今の排水状態が続けば、この温暖化効果は2100年までにほぼ倍増する可能性がある。",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/d41586-026-03868-5",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "0efe9a024b23",
+   "date": "2026-12-02",
+   "category": "economy",
+   "title": "米国株はダウが7日続伸、NVIDIA安でナスダックは反落",
+   "summary": "2日の米国市場ではダウ平均が300ドル超上がり7営業日続伸した一方、NVIDIAの下落が重荷となりナスダック総合指数は4日ぶりに反落し、S&P500はほぼ横ばいだった。フアンCEOの議会聴取が続くNVIDIAが売られ、AI株からほかの銘柄に資金を移す動きも見られた。",
+   "source": "AP",
+   "url": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "12c1722b95e8",
+   "date": "2026-12-02",
+   "category": "economy",
+   "title": "日経平均5日続伸、276円高の6万0632円",
+   "summary": "2日の東京株式市場で日経平均株価は前日比276円（0.46%）高の6万0632円で終え、5日続伸した。米半導体株指数が4.7%上がった流れを受けてAI・半導体株が買われ、上げ幅は一時1400円を超えて約2週ぶりに6万1000円台を回復したが、その後は伸び悩んだ。",
+   "source": "日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOFL0261R0S6A201C2000000/",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "09560c3ea0aa",
+   "date": "2026-12-02",
+   "category": "economy",
+   "title": "北海ブレント原油が96ドル台、ホルムズ海峡でタンカー触雷が続く",
+   "summary": "2日の原油先物は北海ブレントが1.5%高の1バレル96.20ドル、WTIが1.8%高の87.96ドルまで上昇した。イラン革命防衛隊がホルムズ海峡でさらに2隻のタンカーが機雷に触れたと発表し、フーシ派によるサウジのガス施設への攻撃も重なった。中東からの原油輸送量は先週、日量900万バレル余りに落ち込んだ。",
+   "source": "OilPrice.com",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "12fad4706542",
+   "date": "2026-12-02",
+   "category": "economy",
+   "title": "米ADP雇用統計、11月の民間雇用は7万6000人増",
+   "summary": "米給与計算大手ADPによると、11月の民間雇用者数は前月比7万6000人増で、市場予想をわずかに上回り、10月の6万7000人増（下方修正）から伸びが加速した。教育・医療が4万人増と全体をけん引し、娯楽・接客や金融も増えた。週末に発表される政府の雇用統計の手がかりとして注目される。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "095cab4cb211",
+   "date": "2026-12-02",
+   "category": "economy",
+   "title": "FRBは12月と来年1〜3月に利上げへ、ロイター調査",
+   "summary": "ロイターのエコノミスト調査で、FRBが12月9日の会合と2027年1〜3月期に政策金利を引き上げるとの見方が多数を占めた。インフレ率は目標の2%のほぼ2倍で、関税とイラン戦争によるエネルギー高が物価を押し上げている。市場は2027年半ばまでに0.25%ずつ3回の利上げを織り込んでいる。",
+   "source": "Reuters（U.S. News）",
+   "url": "https://money.usnews.com/investing/news/articles/2026-12-02/fed-to-raise-interest-rates-this-month-and-again-early-next-year-reuters-poll",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "0731f39a5e47",
+   "date": "2026-12-02",
+   "category": "economy",
+   "title": "円が4カ月ぶりに1ドル161円台、強い米経済でドル買い",
+   "summary": "外国為替市場で円が対ドルで161円台まで下がり、日米当局が協調介入した7月末以来4カ月ぶりの安値となった。1日夕方の159円70銭台から1円以上円安が進んだ。米景気の強さとFRBの利上げ観測でドル買いが続き、円高を見込む向きが薄れている。",
+   "source": "日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOUB020XE0S6A201C2000000/",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "40aa5fb6f5bc",
+   "date": "2026-12-02",
+   "category": "economy",
+   "title": "米Salesforce、8〜10月期は予想上回る　通期の利益見通しを引き上げ",
+   "summary": "米Salesforceの2026年8〜10月期決算は、1株利益が4.14ドルと市場予想の3.45ドルを上回り、売上高も116億ドルと予想を超えた。2027年1月期の1株利益見通しは17.31〜17.33ドルと予想を上回った。株価は過去3か月で約26%下がっており、AIエージェント事業の成長が問われている。",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/earnings/salesforce-inc-earnings-beat-by-069-revenue-topped-estimates-5062555",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "5e353cb19790",
+   "date": "2026-12-02",
+   "category": "economy",
+   "title": "豪州の7〜9月期GDPは前年比1.9%増、1年余りで最も低い伸び",
+   "summary": "オーストラリア統計局によると、7〜9月期の実質GDPは前年同期比1.9%増と予想の2.1%を下回り、1年余りで最も低い伸びだった。前期比では0.3%増。住宅やデータセンターへの投資は伸びたが、輸入増と個人消費の弱さが響いた。追加利上げを示唆してきた豪中銀の判断を難しくする。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "bec1b42b7cc7",
+   "date": "2026-12-02",
+   "category": "economy",
+   "title": "米USTR、日本など14カ国・地域に「過剰生産」理由の追加関税を提案",
+   "summary": "米通商代表部（USTR）は、製造業の構造的な過剰生産能力が米国の通商を妨げているとして、通商法301条に基づき日本、中国、EU、韓国、台湾、インドなど14の国・地域に最大40%の追加関税を課す案を示した。税率は相手や通商上の約束によって異なり、一部製品の除外も提案した。2027年1月25日から公聴会を開く。",
+   "source": "KPMG",
+   "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/ustr-section-301-structural-excess-capacity-tariffs.html",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
+  {
+   "id": "1a6163746ebf",
+   "date": "2026-12-02",
+   "category": "economy",
+   "title": "米国とメキシコ、暫定通商合意へ詰め　G20での署名目指す",
+   "summary": "米国のラトニック商務長官とグリア通商代表は、メキシコ側と暫定通商合意の詳細を協議した。関係者によると、今月下旬にフロリダで開かれるG20首脳会議での発表を目指している。鉄鋼・アルミや自動車などメキシコ製品への米関税引き下げが焦点で、北米の自動車サプライチェーンにも影響する。",
+   "source": "Politico",
+   "url": "https://www.politico.com/news/2026/12/02/u-s-and-mexico-closing-in-on-interim-trade-deal-01188080",
+   "addedAt": "2026-12-03T03:09:32+00:00"
+  },
   {
    "id": "62e1542aa66b",
    "date": "2026-12-02",
@@ -20,6 +390,16 @@
    "source": "The Japan Times（Bloomberg）",
    "url": "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/",
    "addedAt": "2026-12-02T03:08:53+00:00"
+  },
+  {
+   "id": "a111f44b4f1e",
+   "date": "2026-12-01",
+   "category": "tech",
+   "title": "中国の商業ロケット「力箭1号」、初の海上打ち上げに成功",
+   "summary": "中国科学院系のCAS Spaceは、固体燃料ロケット「力箭1号（Kinetica-1）」を広東省陽江沖の発射船から初めて打ち上げ、衛星3基を軌道に投入した。陸上の発射場に縛られずに打ち上げ方向や頻度を柔軟にでき、中国の商業宇宙開発の拡大を後押しする。",
+   "source": "Aviation Week",
+   "url": "https://aviationweek.com/space/satellites/cas-spaces-kinetica-1-makes-first-sea-launch",
+   "addedAt": "2026-12-03T03:09:32+00:00"
   },
   {
    "id": "ce4928c29738",
