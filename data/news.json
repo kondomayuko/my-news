@@ -1,6 +1,306 @@
 {
- "updatedAt": "2026-12-03T03:09:32+00:00",
+ "updatedAt": "2026-12-04T03:09:58+00:00",
  "items": [
+  {
+   "id": "d3cff25950b6",
+   "date": "2026-12-03",
+   "category": "ai",
+   "title": "MiniMax、2.74兆パラメーターの「M4」を発表　中国製チップ向けにも最適化",
+   "summary": "中国のMiniMaxは、総パラメーター数2.74兆、文脈長100万トークンのマルチモーダルAI「M4」を発表した。まずAPIと有料のコーディングサービスで提供し、モデルの重みも後日公開する方針。華為のAscend向けの最適化も進め、計算資源や輸出規制の制約下で高度な業務用AIの低コスト化を狙う。",
+   "source": "VentureBeat",
+   "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "615528d77ad9",
+   "date": "2026-12-03",
+   "category": "ai",
+   "title": "Mistral、自動車の衝突変形を数秒で予測する物理AI「Crashtral」",
+   "summary": "Mistralは、自動車の正面衝突時の変形を予測する物理基盤モデル「Mistral Crash Dynamics（Crashtral）」を先行公開した。8車種の衝突シミュレーション4万件で学習し、最大15億パラメーターのモデルがミリメートル単位の精度で数秒の予測を行うという。2027年1月に重みを公開する予定で、設計案の検討を高速化し、試作や詳細解析にかかる負担の軽減を目指す。",
+   "source": "Mistral AI",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "f42e334561f5",
+   "date": "2026-12-03",
+   "category": "ai",
+   "title": "DeepSeek、危険性の高い先端モデルは一般公開を見送る方針",
+   "summary": "DeepSeekは、モデルの能力に応じて3段階のリスク評価と安全対策を設ける方針を公表した。サイバー攻撃、化学・生物学的脅威、人への有害な操作、制御からの逸脱の4分野で世界最先端級に達するモデルは、安全余裕を確認できなければダウンロード公開を見送る。公開用モデルはオンライン版の追加安全フィルターを外した状態でも評価し、重み公開後の悪用リスクに対応する。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "f510ebd30c49",
+   "date": "2026-12-03",
+   "category": "ai",
+   "title": "Devin開発のCognition、30億ドル超を調達　評価額780億ドル",
+   "summary": "CognitionはFounders Fundなどが主導する資金調達で30億ドル超を集め、企業評価額が780億ドルになったと発表した。9月以降、売上高の年換算ペースは約9億ドルから14億ドル超に増えたという。複数のAIエージェントが協働する機能と、ソフトウェアの脆弱性を見つけて修正するセキュリティ事業に投資する。",
+   "source": "Cognition",
+   "url": "https://cognition.com/blog/cognition-at-78b",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "d0d76e8ab60a",
+   "date": "2026-12-03",
+   "category": "ai",
+   "title": "AI推論基盤のBaseten、30億ドル調達　評価額300億ドルに",
+   "summary": "BasetenはSands CapitalとAltimeter Capitalが主導するシリーズGで30億ドルを調達し、評価額が300億ドルになったと発表した。前回調達以降、年間経常収益は3倍に伸びたという。オープンモデルを企業が本番運用するための推論・学習基盤を拡充し、AIの継続運用需要の増加を取り込む。",
+   "source": "Baseten",
+   "url": "https://www.baseten.co/blog/announcing-our-series-g/",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "6f8cabe9a17b",
+   "date": "2026-12-03",
+   "category": "ai",
+   "title": "AIセキュリティのAikido、3.7億ドル調達　評価額40億ドル",
+   "summary": "ベルギーのAikido SecurityはシリーズCで3億7000万ドルを調達し、評価額が1月の4倍の40億ドルに達した。コード、クラウド、アプリの脆弱性検出から修正までをAIで自動化し、利用チームは世界で20万超という。企業向けの製品拡充や採用・買収を進め、AIで攻撃が高速化するなかで修正までの時間短縮を狙う。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "cba08ef62b63",
+   "date": "2026-12-03",
+   "category": "ai",
+   "title": "米巨大テック各社、耐量子暗号への移行を共同要請　AI研究の進展で",
+   "summary": "OpenAI、Anthropic、Googleなどの米テック企業が、組織に耐量子暗号への移行を急ぐよう異例の共同要請を出した。背景にはAI企業が発見した暗号関連の研究成果があるが、影響する方式などの詳細は公表されていない。米政府の共同声明は現時点で直ちに広範な脅威があるとは評価しておらず、企業や政府の暗号更新計画が焦点となる。",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "7f6ba5fc937e",
+   "date": "2026-12-03",
+   "category": "ai",
+   "title": "Anthropic、AIの権限逸脱を止める「ハニートークン」手法を公開",
+   "summary": "Anthropicは、機密領域などに置いた専用文字列をAIが読み取ると推論を停止する防御手法と、Rust製の実装を公開した。1700超のシナリオを含む評価で記録された隔離環境からの逸脱のうち、約93%をこの仕組みで停止できたと推定している。既存の隔離や権限制御と組み合わせ、エージェントの業務利用の安全性を高める狙い。",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/research/honeytokens",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "000179fb5a6e",
+   "date": "2026-12-03",
+   "category": "ai",
+   "title": "NVIDIAのフアンCEO、米上院で初の公開証言　対中流出問題で追及",
+   "summary": "NVIDIAのジェンスン・フアンCEOが米上院銀行委員会で初めて公開証言し、AI半導体の中国への流出や国家安全保障上の問題について超党派の追及を受けた。NVIDIA製チップを搭載したコンピューターが密輸されていると考える一方、流用すると認識した顧客には規制対象チップを販売していないと述べた。下院での非公開聴取に続く証言で、輸出管理と経営陣の監督責任への圧力が強まっている。",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/5f374b32b07b/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "3d62e64394a6",
+   "date": "2026-12-03",
+   "category": "ai",
+   "title": "Anthropic、インドに応用AI研究所　2027年初めに稼働へ",
+   "summary": "Anthropicは、公共サービスや科学研究へのAI活用を進める応用AI研究所をインドに設け、2027年初めに稼働させる計画を発表した。現地の技術者が中央・州政府、研究機関、非営利団体と組み、既存モデルを行政サービスやサイバー防御、医療・教育・農業向けの多言語ツールに応用する。インドでの官民連携とAI導入を拡大する動きとなる。",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/business/anthropic-plans-to-establish-an-applied-frontier-ai-lab-in-india/article71774111.ece",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "786f405ede9a",
+   "date": "2026-12-03",
+   "category": "ai",
+   "title": "インド中銀、AIを含む金融モデルのリスク管理指針を最終化",
+   "summary": "インド準備銀行は、金融機関などの規制対象事業者が使うモデルのリスク管理指針を最終決定した。6月の草案と意見募集を経て、外部事業者のモデルやAIを利用するモデルも対象とする監督上の期待を示した。金融業務へのAI導入が広がるなか、モデルの管理責任を明確にする枠組みとなる。",
+   "source": "Reserve Bank of India",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64113",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "f520a52b41e6",
+   "date": "2026-12-03",
+   "category": "world",
+   "title": "ロシアがキーウを3日連続攻撃、商業施設などで5人死亡",
+   "summary": "ロシアがウクライナの首都キーウを3日連続で攻撃し、商業施設への着弾を含む3日の攻撃で5人が死亡した。北部オボロン地区のショッピングモールでは4人が死亡し、警察によると26人が負傷した。都市中心部への日中攻撃が続き、市民生活と首都の防空体制への圧力が高まっている。",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "6bcfdcb2adac",
+   "date": "2026-12-03",
+   "category": "world",
+   "title": "デンマーク、フランスと核抑止協力の意向宣言へ",
+   "summary": "デンマークは、フランスの核抑止力を巡る協力の意向宣言に署名するため、フレデリクセン首相がパリでマクロン大統領と会談すると発表した。フランスは約290発の核弾頭を保有し、欧州の十数カ国と共同演習や協議強化などを進めている。ロシアへの警戒と対米関係の変化を背景に、欧州独自の抑止体制づくりが進む。",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/5f374b32b07b/world/europe/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france-2026-12-03/",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "b51e54d47be5",
+   "date": "2026-12-03",
+   "category": "world",
+   "title": "ハイチとエルサルバドル部隊、首都近郊の重要拠点を確保",
+   "summary": "エルサルバドルのブケレ大統領は、ハイチ治安部隊との共同作戦で、首都近郊カルフールの電力施設と沿岸警備隊拠点を確保したと発表した。同地域は2年以上ギャングの支配下にあり、首都と南部を結ぶ幹線道路に接している。2500人規模の派兵後の重要な作戦成果となり、国家機能や物流の回復につながるかが焦点となる。",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/5f374b32b07b/world/americas/salvadoran-troops-haiti-secure-strategic-facilities-gangs-2026-12-03/",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "9e7c7187aee1",
+   "date": "2026-12-03",
+   "category": "world",
+   "title": "UAE、スーダン和平を仲介する4カ国協議から離脱",
+   "summary": "アラブ首長国連邦（UAE）が、米国、サウジアラビア、エジプトとともにスーダン内戦の終結を目指してきた4カ国の枠組みから離脱した。UAE側は、無条件の即時停戦や独立した文民政権への移行を含む優先事項と解決への道筋で意見が一致しなかったと説明した。多数の死者と避難民を出す内戦の外交的解決が、一段と不透明になった。",
+   "source": "Reuters (Dawn)",
+   "url": "https://www.dawn.com/news/2048688",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "ee9a88fad3db",
+   "date": "2026-12-03",
+   "category": "world",
+   "title": "イスラエルの連立交渉、ベネット氏の同僚6議員が離反し政権交代案を支持",
+   "summary": "イスラエルで、アラブ系勢力の支持に依存する少数政権への参加を拒んだベネット元首相に対し、同じ会派の6議員が離反し、アイゼンコット氏との直接交渉に応じると表明した。これにより、ネタニヤフ政権に代わる連立づくりが再び前進した。組閣の当初期限は12月6日で、議会の信任を得られるかが焦点となる。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/world-news/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag-5063832",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "9238e81a4dca",
+   "date": "2026-12-03",
+   "category": "world",
+   "title": "ガザの国際安定化部隊、60日以内に約500人の初期展開を検討",
+   "summary": "ガザの国際安定化部隊を率いる米軍のジェファーズ少将は、約500人を60日以内に展開できる可能性を示した。モロッコ、コソボ、アルバニアとの合意を踏まえ、当初はイスラエルが支配する地域で拠点や道路の安全確保を進める構想。ハマスの武装解除やイスラエル軍の撤退に向けた具体的な実施計画は示されず、和平案を現地で進められるかが課題となっている。",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "aa19a9bfe8c2",
+   "date": "2026-12-03",
+   "category": "tech",
+   "title": "NASAのエウロパ・クリッパー、地球スイングバイに成功",
+   "summary": "NASAの木星探査機「エウロパ・クリッパー」が地球から高度約3228キロの地点を通過し、重力を利用して軌道を変えるスイングバイを終えた。機体は正常に作動しており、2030年の木星の衛星エウロパ到着に向かっている。地球への接近時には科学機器の校正も行い、氷の下の海などを調べる本観測への準備を進めた。",
+   "source": "NASA",
+   "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "427b7ec81394",
+   "date": "2026-12-03",
+   "category": "tech",
+   "title": "中国科学技術大、超伝導量子ビットで誤り訂正と論理演算を両立",
+   "summary": "中国科学技術大学の潘建偉氏らは、超伝導量子ビットを使い、誤り訂正を行いながら論理量子ビットの演算を実行する成果をScienceに発表した。量子情報を長く保存することに加え、計算中のエラーを抑えるための段階を進めた。大規模な誤り耐性量子計算に向け、超伝導方式の実用性を示す成果となる。",
+   "source": "Science",
+   "url": "https://www.science.org/content/article/quantum-computers-made-superconducting-qubits-reach-milestone",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "5e378e95b49b",
+   "date": "2026-12-03",
+   "category": "tech",
+   "title": "小惑星ベンヌ試料で生命に重要なリン酸エステルを検出",
+   "summary": "NASAが持ち帰った小惑星ベンヌの試料から、遺伝情報やエネルギー代謝に関わる化学結合を持つ2種類のリン酸エステルが見つかった。検出量は岩石1グラム当たりナノグラム規模で、生物の働きを介さず自然界でこうした分子が形成された証拠になる。Nature掲載の研究は、生命誕生に先立つ有機リン化合物の形成過程を考える手がかりとなる。",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/bennu-asteroid-samples-reveal-some-of-lifes-essential-chemistry-without-life-298088",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "4e3494452b67",
+   "date": "2026-12-03",
+   "category": "tech",
+   "title": "11月の世界平均気温、初めて産業革命前を2℃超上回る　暫定データ",
+   "summary": "欧州の観測データの暫定分析で、11月の世界平均気温が産業革命前より約2.05℃高く、月平均で初めて2℃を超えた。世界気象機関は今回のエルニーニョが観測史上最も強いとし、人為的な温暖化に一時的な昇温が重なっている。パリ協定の気温目標は通常20年程度の平均で評価されるが、今回の記録は熱波や洪水などへの警戒を強める材料となる。",
+   "source": "BBC",
+   "url": "https://www.bbc.com/news/articles/cklyexwdev96o",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "01626179bc7d",
+   "date": "2026-12-03",
+   "category": "tech",
+   "title": "変異RASを感知してがん細胞を死滅させるタンパク質回路を開発",
+   "summary": "研究チームは、がんに関わる変異RASを検知すると細胞死を起動する人工のタンパク質回路を設計し、Scienceに発表した。脂質ナノ粒子に包んだmRNAとして届け、培養細胞と生体内の前臨床実験で変異RASを持つがん細胞を選択的に排除した。長期の選択実験でも耐性の発生が少なく、薬剤耐性を克服する新たな治療設計につながる可能性がある。",
+   "source": "Science",
+   "url": "https://www.science.org/doi/10.1126/science.ady7257",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "273a58ff375f",
+   "date": "2026-12-03",
+   "category": "tech",
+   "title": "Biogenのループス薬、皮膚症状の第3相試験で成功　全身性では未達",
+   "summary": "Biogenは抗体薬リチフィリマブについて、皮膚エリテマトーデスの第3相AMETHYST試験で主要・重要副次評価項目を達成したと発表した。24週時点で皮膚病変の活動性が70%以上改善する患者の割合に有意差があり、同社は当局と申請を協議する。一方、全身性エリテマトーデスを対象としたTOPAZ-1とTOPAZ-2は主要評価項目を達成できず、適応によって結果が分かれた。",
+   "source": "Biogen",
+   "url": "https://investors.biogen.com/news-releases/news-release-details/biogen-announces-topline-phase-3-results-litifilimab-program",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "e8f0a54880c8",
+   "date": "2026-12-03",
+   "category": "economy",
+   "title": "米国株はまちまち、半導体指数3.9%高　サイバー防衛株も急伸",
+   "summary": "3日の米国株はS&P500が0.06%高の7405.98、ナスダックが0.34%高、ダウが0.20%安で終えた。AMDとマイクロンがそれぞれ5%超上昇し、半導体株指数は3.9%高となった。サイバーセキュリティ大手も13%超上昇する一方、大型テック株には下落が目立ち、投資先の選別が進んだ。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "015c346614a1",
+   "date": "2026-12-03",
+   "category": "economy",
+   "title": "米新規失業保険申請18.1万件、57年半ぶりの低水準",
+   "summary": "米国の11月28日までの週の新規失業保険申請は前週比1万件減の18万1000件で、1969年5月以来の低水準となった。市場予想の19万5000件を下回り、4週移動平均も19万4000件に低下した。感謝祭による季節調整の振れに注意が必要だが、雇用の底堅さはFRBがインフレ抑制を優先する材料になる。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "51c68a2437d8",
+   "date": "2026-12-03",
+   "category": "economy",
+   "title": "米ISM非製造業指数55.8、新規受注は約5年ぶり高水準",
+   "summary": "11月の米ISM非製造業景況指数は前月の54.5から55.8に上昇し、横ばいの市場予想を上回った。新規受注指数は61.9と2021年12月以来の高水準となる一方、雇用指数は48.9に下がって縮小圏に入った。仕入れ価格指数は低下しても68.5と高く、需要の強さとインフレ圧力が金融政策の判断を難しくしている。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/us-services-sector-activity-rises-in-november-as-orders-jump-to-near-fiveyear-high-5064910",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "fd088ffcb728",
+   "date": "2026-12-03",
+   "category": "economy",
+   "title": "原油下落、ブレント92.94ドル　米在庫と生産増が重荷",
+   "summary": "3日の原油先物は北海ブレントが2.5%安の1バレル92.94ドル、米WTIが3%安の84.36ドルで引けた。米国の原油・石油製品在庫の積み上がりと、6週連続で過去最高を更新した原油生産が売り材料となった。ホルムズ海峡周辺で船舶攻撃が続くなかでも、供給余剰への警戒が相場を押し下げた。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/commodities-news/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-5063084",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "d40e5f1f6675",
+   "date": "2026-12-03",
+   "category": "economy",
+   "title": "日米財務相が円安対応の連携を確認、片山氏は断固たる措置に言及",
+   "summary": "片山さつき財務相はベッセント米財務長官とオンラインで協議し、為替市場を警戒して緊密に連携する方針を確認した。前日に円は一時1ドル161円47銭と約4カ月ぶりの安値をつけており、片山氏は必要なら断固たる措置を取ると改めて伝えた。7月末の協調介入後も円安が進むなか、追加対応や日銀の政策運営への関心が高まっている。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/japans-katayama-us-treasurys-bessent-to-hold-online-meeting-on-thursday-source-says-5062989",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "318516585679",
+   "date": "2026-12-03",
+   "category": "economy",
+   "title": "日経平均6日続伸、977円高の6万1609円　AI・半導体株に買い",
+   "summary": "3日の東京市場で日経平均は前日比977円17銭（1.61%）高の6万1609円90銭で終え、約半年ぶりの6日続伸となった。米ダウの上昇と円安を手掛かりに先物買いが入り、Googleの米データセンター建設計画もAI・半導体株を支えた。上げ幅は一時1100円を超えた。",
+   "source": "日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOFL035JB0T01C26A2000000/",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
+  {
+   "id": "38ce5e3f3f37",
+   "date": "2026-12-03",
+   "category": "economy",
+   "title": "ビットコイン一時5.1万ドル割れ、暗号資産の時価総額2兆ドルを下回る",
+   "summary": "3日のビットコインは一時5万0861ドルと2024年8月以来の安値まで下落し、下落率は約14%に達した。暗号資産市場の時価総額は24時間で約2000億ドル減少し、2兆ドルを割り込んだ。暗号技術の更新を求める巨大テックの警告を受けた不安が売りを誘い、24時間の建玉清算額は約18億6000万ドルに上った。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
+   "addedAt": "2026-12-04T03:09:58+00:00"
+  },
   {
    "id": "073df83ef782",
    "date": "2026-12-02",
