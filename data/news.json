@@ -1,6 +1,336 @@
 {
- "updatedAt": "2026-12-04T03:09:58+00:00",
+ "updatedAt": "2026-12-05T03:09:42+00:00",
  "items": [
+  {
+   "id": "41b6c8cf2f75",
+   "date": "2026-12-05",
+   "category": "world",
+   "title": "米F16戦闘機がホルムズ海峡付近で墜落、操縦士は救助",
+   "summary": "ホルムズ海峡付近で任務中だった米空軍のF16戦闘機が墜落した。トランプ大統領は、操縦士は救助され無事だと述べた。撃墜か機体の故障かは調査中。海峡ではタンカーの触雷や攻撃が続いている。",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "23205a82f1f7",
+   "date": "2026-12-05",
+   "category": "world",
+   "title": "ロシア軍ヘリが尖閣諸島付近で活動、空自が緊急発進",
+   "summary": "防衛省は、ロシア軍のヘリコプターが尖閣諸島周辺の上空で活動し、航空自衛隊の戦闘機が緊急発進したと発表した。尖閣周辺でロシア軍機の活動が確認されるのは異例。中国とロシアの軍事的な連携が強まるなか、日本の安全保障上の懸念が増している。",
+   "source": "The Japan Times",
+   "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-russia-helicopter-senkaku/",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "e6928d919a04",
+   "date": "2026-12-04",
+   "category": "ai",
+   "title": "OpenAIの年換算売上高、社内目標を約2割下回る　WSJ報道",
+   "summary": "WSJによると、OpenAIの11月末時点の年換算売上高は約500億ドルで、9月末からほぼ横ばいだった。第4四半期の社内目標を2割近く下回っている。GPT-6.2の反応が鈍かったことが響いたとみられる。報道を受けてCoreWeaveやArm、AMDなどAI関連株が急落した。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "f96aa24f5a7e",
+   "date": "2026-12-04",
+   "category": "ai",
+   "title": "NVIDIA、四半期報告書の提出期限に間に合わず　経営陣の内部統制に問題",
+   "summary": "NVIDIAは10-Q（四半期報告書）を期限までにSECへ提出できないと発表した。取締役会はフアンCEOと元Megaspeed幹部との関係を調べているほか、元上級副社長アジェイ・プリ氏とSuper Micro元幹部との関係も調査している。経営トップの姿勢（tone at the top）に問題があったとも認めた。同社株は11月に25%下落していた。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "67ec82e6f747",
+   "date": "2026-12-04",
+   "category": "ai",
+   "title": "トランプ氏、NVIDIAのフアン氏を擁護　共和党内では距離を置く動き",
+   "summary": "トランプ大統領は議会公聴会で厳しく追及されたフアンCEOについて「犯罪にあたるものは見当たらない」と述べた。フアン氏がいなければNVIDIAは数年で消えかねないとして、公聴会を終わらせるよう求めた。問題になっているのは、中国の情報機関とのつながりを指摘される女性との関係。AIチップの対中流出をめぐる安全保障上の懸念は、与野党に広がっている。",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/3fec1b0a85a0/technology/trump-says-told-republicans-do-what-they-want-do-nvidias-huang-2026-12-04/",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "c5aab3065bbd",
+   "date": "2026-12-04",
+   "category": "ai",
+   "title": "対中AIチップ規制3法案、国防権限法に盛り込みへ　成立の公算大",
+   "summary": "上院銀行委員会のティム・スコット委員長が了承し、AI Overwatch法、Chip Security法、MATCH法の3法案を、必ず成立させる国防関連法案に組み込むことが決まった。NVIDIAのAIチップやASMLの製造装置について、中国への販売がさらに制限される見通しとなった。",
+   "source": "Business Standard (Bloomberg)",
+   "url": "https://www.business-standard.com/world-news/us-congress-moves-closer-to-tougher-curbs-on-nvidia-chip-sales-to-china-126120400074_1.html",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "be1cd79a3e60",
+   "date": "2026-12-04",
+   "category": "ai",
+   "title": "NSA、OpenAIとAnthropicに暗号研究の一時停止を要請と報道",
+   "summary": "NYTによると、NSAは数週間前からOpenAIとAnthropicに対し、暗号を破りうる研究を止めるよう求めていた。FTは、両社の未公表の研究成果が米政府による耐量子暗号への移行勧告のきっかけになったと伝えた。両社とNSAはいずれも報道を認めていない。",
+   "source": "Cybernews",
+   "url": "https://cybernews.com/ai-news/openai-anthropic-encryption-research/",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "dbb2285f26a4",
+   "date": "2026-12-04",
+   "category": "ai",
+   "title": "アリババ、オープンモデル「Qwen4-35B-A3B」を公開",
+   "summary": "アリババのQwenチームは、次世代のオープンウェイトモデルQwen4-35B-A3BをApache 2.0ライセンスで公開した。主要パラメーター約350億のうち、1トークンあたりに使うのは約38億だけのMoE構成で、テキスト・画像・動画の入力と100万トークンの文脈に対応する。transformersやllama.cpp、vLLMなどが公開初日から対応し、手元の端末で動かせる高性能モデルとして注目されている。",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qwen4",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "9d2088865661",
+   "date": "2026-12-04",
+   "category": "ai",
+   "title": "OpenAI、カリフォルニア州の公務員にAIツールを提供する州全体の契約",
+   "summary": "OpenAIは、カリフォルニア州と州全体の契約を結び、州や自治体の職員がAIツールを使えるようにすると発表した。事務作業を減らし、約4000万人の州民へのサービスを改善するのがねらい。AI企業による行政分野への導入競争が進んでいる。",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "17919fc7378e",
+   "date": "2026-12-04",
+   "category": "world",
+   "title": "インドネシア・パプアの暴動で62人死亡、1万人超が避難",
+   "summary": "インドネシア東部のパプア地方で起きた暴動について、警察は少なくとも62人が死亡、69人が負傷したと発表した。避難した住民は1万1000人を超える。パプアでは独立をめぐる緊張が長く続いており、治安の悪化が懸念されている。",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/3fec1b0a85a0/world/asia-pacific/least-62-killed-indonesias-papua-riots-police-says-2026-12-04/",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "774eb5c3259e",
+   "date": "2026-12-04",
+   "category": "world",
+   "title": "イラン大統領「対話の用意ある」、パキスタンは米イラン協議の仲介を再提案",
+   "summary": "テヘランで開かれた経済協力機構（ECO）の会合で、ペゼシュキアン大統領は米国との対話に応じる用意があると表明した。パキスタンは、米国とイランの新たな和平協議をイスラマバードで開くことを提案した。ホルムズ海峡では船舶への攻撃が続いており、外交による解決が模索されている。",
+   "source": "Arab News",
+   "url": "https://www.arabnews.com/middle-east/pakistan-offers-to-host-fresh-us-iran-peace-talks-in-islamabad-3015222",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "119c10e2f4fb",
+   "date": "2026-12-04",
+   "category": "world",
+   "title": "フーシ派がリヤド方面へ弾道ミサイル、サウジが迎撃",
+   "summary": "サウジアラビアは、イエメンのフーシ派がリヤド方面に発射した弾道ミサイルを迎撃し破壊したと発表した。フーシ派はここ数週間、サウジの都市やエネルギー施設への攻撃を繰り返している。湾岸地域の緊張が一段と高まっている。",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/5f374b32b07b/world/middle-east/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-yemens-houthis-2026-12-04/",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "9fb6cfb5cbd9",
+   "date": "2026-12-04",
+   "category": "world",
+   "title": "EU、英仏首脳の「偽の通話記録」はロシアの宣伝工作と非難",
+   "summary": "ロシアの国営メディアが、英仏首脳がウクライナ戦争について話し合ったとする通話記録を広めた。英仏両政府は偽造だと否定し、EUもロシアの偽情報工作だと非難した。ロシア側は、欧州がウクライナ和平協議に加わることへの反対を強めている。",
+   "source": "RTÉ",
+   "url": "https://www.rte.ie/news/world/2026/1204/1601661-ukraine-russia-strike/",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "1aad3ac54f96",
+   "date": "2026-12-04",
+   "category": "world",
+   "title": "イラン系ハッカー集団、米刑務所の受刑者情報を盗み爆破予告",
+   "summary": "イランとつながるハッカー集団「Handala」が、米国の複数州の刑務所から受刑者の通話記録やボディーカメラ映像などを盗んだ。さらに受刑者用タブレットを乗っ取り、爆破予告を表示させた。テキサス、アイオワ、オクラホマの当局が被害を認めている。",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/3fec1b0a85a0/world/us/iran-linked-hackers-steal-us-inmate-data-send-bomb-threats-jails-2026-12-04/",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "656c90f7e649",
+   "date": "2026-12-04",
+   "category": "world",
+   "title": "キューバ、首都上空に小型機が侵入し「独立」のビラ散布",
+   "summary": "ハバナ上空に小型機が低空で侵入し、「キューバ国民の独立」を呼びかけるビラをまいた。キューバ軍は領空侵犯だと非難した。小型機はカナダ登録の超軽量機とみられる。直後には軍用機とみられる機体が低空で市街地の上空を飛んだ。",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/3fec1b0a85a0/world/americas/low-flying-jet-seen-speeding-over-cuban-capital-2026-12-04/",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "6d25ab962f9e",
+   "date": "2026-12-04",
+   "category": "tech",
+   "title": "エルニーニョが最大級に、2027年はさらに高温の恐れ",
+   "summary": "6月から発達してきたスーパーエルニーニョが、ピークを迎えつつある。温暖化と重なって11月は世界平均気温が初めて産業革命前より2℃高くなり、2026年は年平均で1.5℃を超える2例目の年になる見通しだ。研究者は、2027年は2026年をさらに大きく上回る暑さになると警告している。",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/d41586-026-03976-2",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "042b0c9e15c3",
+   "date": "2026-12-04",
+   "category": "tech",
+   "title": "AIがCT画像から腎臓がんを全例検出、英国の検診試験で",
+   "summary": "ケンブリッジ大学が開発したAIは、腎臓がん検診の試験で、造影剤を使わないCT画像から確定した腎臓がんをすべて見つけた。早期の腎臓がんの約9割は自覚症状がなく、血液検査などによる検診手段もない。安価な検診を大規模に行える可能性がある。",
+   "source": "University of Cambridge",
+   "url": "https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "0924203be8f6",
+   "date": "2026-12-04",
+   "category": "tech",
+   "title": "量子計算の「アーロンソン・アンバイニス予想」を5ページで証明",
+   "summary": "ストーニーブルック大学の研究者が、量子計算の有名な未解決問題であるアーロンソン・アンバイニス予想を、5ページの短い論文で証明した。予想が問うのは、少数の入力での誤答を許せば、古典コンピューターが量子コンピューターの計算を指数的に多い入力参照なしに再現できるかどうか。一定の条件の下で、答えは「できる」だった。量子計算が古典計算より優れる範囲の理解につながる。",
+   "source": "Stony Brook University",
+   "url": "https://news.stonybrook.edu/academics/college-of-engineering-and-applied-sciences/stony-brook-researchers-find-five-page-proof-of-a-famous-quantum-computing-conjecture/",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "b328adb040bc",
+   "date": "2026-12-04",
+   "category": "tech",
+   "title": "博物館の冷凍コウモリから新種のコロナウイルス16種、AIで絞り込み",
+   "summary": "研究チームは機械学習で調べる対象を絞り込み、シカゴのフィールド博物館が冷凍保存していたアンゴラとコンゴ民主共和国のコウモリから、16種類のコロナウイルス変異体を見つけた。その中にはSARSに近いウイルスも含まれていた。人に感染するかどうかは分かっていない。",
+   "source": "University of Oklahoma",
+   "url": "https://www.ou.edu/news/articles/2026/december/ai-novel-coronaviruses-museums-frozen-bats",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "92546a7c3e97",
+   "date": "2026-12-04",
+   "category": "tech",
+   "title": "仏研究チーム、励起子で超固体の結晶をつくることに成功",
+   "summary": "フランスCNRSなどの研究チームは、半導体ナノ構造の中で強く反発し合う双極子励起子を冷やし、結晶でありながら摩擦なく流れる「超固体」の状態をつくり出した。空間的なコヒーレンスと量子渦の観測が、その証拠になった。",
+   "source": "Phys.org",
+   "url": "https://phys.org/news/2026-12-physicists-supersolid-crystals-strongly-interacting.html",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "b1dbc236e7ba",
+   "date": "2026-12-04",
+   "category": "economy",
+   "title": "米11月雇用統計、就業者数が予想外の6000人減　失業率は4.0%",
+   "summary": "11月の非農業部門雇用者数は前月比6000人減で、約8万6000人増という市場予想を大きく下回った。失業率は4.0%に下がり、平均時給は前年比3%増だった。弱い結果を受けて、FRBによる追加利上げのペースが緩むとの見方が出ている。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "9d73e951017e",
+   "date": "2026-12-04",
+   "category": "economy",
+   "title": "FRBは来週0.25%利上げの見通し、2027年の追加利上げは2回に後退",
+   "summary": "弱い雇用統計の後も、エコノミストの多くは来週のFOMCで0.25%の利上げがあると予想している。市場は2027年にさらに2回の利上げを織り込んでいる。インフレ抑制と景気減速のどちらを重視するかが、FRBの判断の焦点になる。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/fed-seen-sticking-to-rate-hike-next-week-5067579",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "a121f5e41863",
+   "date": "2026-12-04",
+   "category": "economy",
+   "title": "米国株が大幅安、NVIDIA7.8%安でナスダックは2.4%下落",
+   "summary": "NVIDIAが四半期報告書の提出を遅らせるとの報道で同社株は7.8%下げ、米国株全体が大きく値下がりした。OpenAIの売上が目標に届いていないとの報道も重なり、ナスダック総合指数は2.37%下落した。CoreWeaveは12%、Armは10%下げ、AI関連株への不安が広がっている。",
+   "source": "CNA",
+   "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-jobs-nvidia-ai-6606081",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "b7992ef771c5",
+   "date": "2026-12-04",
+   "category": "economy",
+   "title": "日経平均が1665円安、6万円割れ　OpenAI報道でAI株売り",
+   "summary": "4日の日経平均株価は前日比1665円17銭（2.70%）安の5万9944円73銭で取引を終え、6万円を割り込んだ。上昇は6営業日で止まった。OpenAIの売上が社内目標に届いていないとの報道を受け、AI関連株を中心に売りが広がった。",
+   "source": "日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOFL0449P0U6A201C2000000/",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "c687a344df8a",
+   "date": "2026-12-04",
+   "category": "economy",
+   "title": "原油安、ブレントは91.63ドル　米雇用減と在庫増が重荷",
+   "summary": "北海ブレント原油先物は1バレル91.63ドル、WTIは83.15ドルで取引を終え、値下がりした。米国の雇用統計が弱く需要が鈍るとの見方が出たうえ、原油在庫も増えた。中東での攻撃は続いているが、相場は需要の不安に押された。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "1378d28890b0",
+   "date": "2026-12-04",
+   "category": "economy",
+   "title": "インド準備銀、予想を上回る0.5%利上げ　政策金利6%に",
+   "summary": "インド準備銀行は政策金利を0.5%引き上げ、6%とした。市場の予想を上回る大きな利上げとなった。物価上昇率が高止まりしていることに対応した。新興国でもインフレへの警戒が強まっていることを示している。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "2899dc602967",
+   "date": "2026-12-04",
+   "category": "economy",
+   "title": "OECD、世界成長率見通しを3.2%に上方修正　AI株調整のリスクも指摘",
+   "summary": "OECDは世界経済の成長率見通しを、2026年は3.2%、2027年と2028年は3.3%に引き上げた。エネルギー価格の上昇にもかかわらず、世界経済は持ちこたえている。一方で、AI関連株の調整やエネルギーをめぐるリスクが成長を押し下げる恐れがあると警告した。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/economic-indicators/oecd-lifts-global-growth-forecasts-as-economy-weathers-energy-shock-5066702",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "32eeb438d7f4",
+   "date": "2026-12-03",
+   "category": "ai",
+   "title": "米AIタスクフォース、先端AI各社に安全管理の初の期限を設定",
+   "summary": "米政府のAIタスクフォースは、自主協定に署名したSpaceX、Google、Meta、NVIDIA、OpenAI、Anthropicの6社と、具体的な期限で合意した。社内安全チームの設置と外部監査人の起用は12月31日まで、遵守状況を審査する独立委員会の設置は1月31日までとした。ただし協定には違反時の罰則がない。",
+   "source": "Semafor",
+   "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "c0b78aad68a8",
+   "date": "2026-12-03",
+   "category": "ai",
+   "title": "Anthropic、12月21日にナスダック100へ採用",
+   "summary": "ナスダックは、11月に上場したAnthropicを12月21日付でナスダック100指数に加えると発表した。指数に連動するファンドから数十億ドル規模の買いが入る可能性がある。上場後の株価は値動きが激しく、効果は限られるとの見方もある。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/anthropic-secures-nasdaq-100-spot-after-volatile-postipo-ride-5065933",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "2e154b624623",
+   "date": "2026-12-03",
+   "category": "ai",
+   "title": "DoorDash、AIを使った不正アクセスで利用者情報が流出",
+   "summary": "DoorDashは、何者かがAIツールを使って11月に利用者情報へ不正アクセスしたと公表した。氏名、メールアドレス、電話番号、配達先住所が影響を受けたが、カード情報やパスワードは含まれていないという。AIを悪用したサイバー攻撃の広がりを示す事例で、同社は170億ドルのInstacart買収をめぐり規制当局の審査も受けている。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/doordash-says-aipowered-attack-exposed-user-contact-information-5065782",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "bebb008f859a",
+   "date": "2026-12-03",
+   "category": "ai",
+   "title": "Google、医療向けオープンモデル「MedGemma 2」を発表",
+   "summary": "GoogleはGemma 4をベースにした医療AI開発者向けのオープンモデル、MedGemma 2を公開した。権限のある医療記録からの情報検索、臨床スコアの評価、診療ガイドラインに沿った回答などに使える。オフラインの端末でも動作する。",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "3ccb0d0e7913",
+   "date": "2026-12-03",
+   "category": "tech",
+   "title": "FDA、中枢神経系リンパ腫に初の専用治療薬を迅速承認",
+   "summary": "米FDAは、再発した原発性中枢神経系リンパ腫の成人患者向けに、経口薬Velexbru（チラブルチニブ）を迅速承認した。この希少で進行の速いがんに対して特に承認された、初めての治療薬となる。",
+   "source": "FDA",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "f600e791293d",
+   "date": "2026-12-03",
+   "category": "economy",
+   "title": "テスラとSpaceX、クリスマスまでの合併発表を目指すと報道",
+   "summary": "CNBCによると、マスク氏が率いるテスラとSpaceXは、クリスマスまでに合併で合意しようと急いでいる。両社の特別委員会が激しい交渉を続けており、協議は速いペースで進んでいるという。世界で最も時価総額の大きい企業の2社が一つになる、巨大な合併になる。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+   "addedAt": "2026-12-05T03:09:42+00:00"
+  },
   {
    "id": "d3cff25950b6",
    "date": "2026-12-03",
