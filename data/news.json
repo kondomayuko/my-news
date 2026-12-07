@@ -1,6 +1,236 @@
 {
- "updatedAt": "2026-12-06T03:09:33+00:00",
+ "updatedAt": "2026-12-07T03:07:58+00:00",
  "items": [
+  {
+   "id": "890682104e0f",
+   "date": "2026-12-07",
+   "category": "economy",
+   "title": "アジア株が下落、台湾4%安　AI株の売りと米雇用減が波及",
+   "summary": "7日のアジア市場は、前週末の米国でのAI関連株安と予想外の雇用減を受けて下落した。台湾株は4%超、韓国KOSPIは約2%下がり、日経平均も約0.5%安となった。NVIDIAの四半期報告書の提出期限や、今週予定される複数の中央銀行の利上げ判断に注目が集まっている。",
+   "source": "investingLive",
+   "url": "https://investinglive.com/stock-market-update/asian-stocks-slide-as-friday-s-ai-rout-and-surprise-us-jobs-drop-spill-over-taiwan-down-4/",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "46cc163943bd",
+   "date": "2026-12-07",
+   "category": "economy",
+   "title": "原油が反発、ブレント93ドル台　中東での攻撃続く",
+   "summary": "7日の原油市場で北海ブレントは2日続落から反発し、1バレル93ドル前後となった。米軍による封鎖破りのタンカーへの攻撃や、ホルムズ海峡周辺での船舶被害の報告が供給への不安を高めた。一方で、供給が回復するとの見方が上値を抑えている。",
+   "source": "The Economic Times",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-december-7-brent-crude-rises-to-93-after-2-day-fall-amid-rising-iran-attacks-where-are-prices-headed/articleshow/136512672.cms",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "f6310b3ca29b",
+   "date": "2026-12-06",
+   "category": "ai",
+   "title": "NSA、AIによる暗号研究の規制を検討　研究者に機密取扱資格も",
+   "summary": "ロイターによると、米国家安全保障局（NSA）はAI企業による暗号解読研究に広範な制限を設ける案を検討している。重要な暗号研究に政府の機密取扱資格を求めることや、重大な発見をNSAが最初に確認する仕組みが含まれる。Google、OpenAI、Anthropicはすでに要請を受けて研究を停止しているという。AIが暗号の弱点を見つける能力への警戒が強まっている。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "b8d3ffd37314",
+   "date": "2026-12-06",
+   "category": "ai",
+   "title": "NSAが未公開AIモデルを審査し一部の公開を阻止、Axios報道",
+   "summary": "Axiosによると、Anthropic、OpenAI、そして程度は小さいもののGoogleは、暗号解読につながる数学研究が想定以上に進んでいるとNSAなどに伝えていた。各社はまだ暗号を破っていないが、十分な計算資源があれば可能かもしれないとみているという。NSAは未公開モデルを公表以上に詳しく審査し、政権が複数のモデルの公開を差し止めたり遅らせたりしたとも報じた。",
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "a5fe264f3d0b",
+   "date": "2026-12-06",
+   "category": "ai",
+   "title": "アルトマン氏、AIの暗号研究は政府主導で進むと発言",
+   "summary": "OpenAIのアルトマンCEOはa16zのポッドキャストで、暗号は国家安全保障上きわめて重要なため、成果の公開順や検証方法は米政府が決めることになると述べた。政府と企業の間にこれまでにない緊密な連携が必要になるとも語った。同じ番組では、AIが自らを改良し続ける「再帰的自己改良」に業界共通の制限を設けるべきだとも主張した。",
+   "source": "AFP (Yahoo Finance)",
+   "url": "https://uk.finance.yahoo.com/news/openais-altman-says-us-government-002401554.html",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "e557305dc322",
+   "date": "2026-12-06",
+   "category": "ai",
+   "title": "Google DeepMind、約2.8万本の論文をLeanで形式化して公開",
+   "summary": "Google DeepMindは、数学と計算機科学の論文2万7939本をLean 4で形式化したコード「Formal Papers」をオープンソースで公開した。コードの大半はGemini 4が生成し、Leanのカーネルで検証済みだという。1109本（4.0%）には「主要な結論が反証された」という項目があるが、翻訳時の誤りの可能性もあり、元の論文が誤りだとは限らないとしている。",
+   "source": "TokenPost",
+   "url": "https://www.tokenpost.com/news/technology/70052",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "48638c74daba",
+   "date": "2026-12-06",
+   "category": "ai",
+   "title": "米司法長官、NVIDIAとフアン氏の犯罪を示す証拠はないと発言",
+   "summary": "ブランチ米司法長官はテレビ番組で、NVIDIAやジェンスン・フアンCEOが法律に違反した証拠はないと述べた。一方で、NVIDIA製チップを搭載したサーバーが中国へ不正に流れた疑いについての輸出規制違反の捜査は続いており、NVIDIAも対象に含まれるという。NVIDIAは提出が遅れている四半期報告書を12月9日までに出す予定だ。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "b5ad7a55576b",
+   "date": "2026-12-06",
+   "category": "world",
+   "title": "イスラエルのアイゼンコット氏が組閣完了を報告、ネタニヤフ政権に幕へ",
+   "summary": "ヤシャル党のアイゼンコット党首は、期限の3時間足らず前にヘルツォグ大統領へ新政権の樹立を伝えた。国会での信任投票を経て首相に就任すれば、ネタニヤフ氏の長期政権が終わる。ベネット氏の陣営から6議員が合流し、同党の議席はリクードと並ぶ27議席になった。",
+   "source": "The Times of Israel",
+   "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "daf6023ee0a4",
+   "date": "2026-12-06",
+   "category": "world",
+   "title": "イスラエル軍、ハマス軍事部門トップをガザ空爆で殺害",
+   "summary": "イスラエル軍は、ガザ市への夜間の空爆でハマスの軍事部門トップのナフェズ・スベイフ氏を殺害したと発表した。ハマスは幹部3人も死亡したと認めた。現地の保健当局によると、子ども2人を含む6人が死亡し、12人が負傷した。2025年10月の停戦後もイスラエルによる攻撃はほぼ毎日続いている。",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/3fec1b0a85a0/world/middle-east/israeli-military-says-chief-hamas-armed-wing-killed-gaza-strike-2026-12-06/",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "56ceaca1d9ac",
+   "date": "2026-12-06",
+   "category": "world",
+   "title": "フーシ派のドローンがリヤドの高層ビル「ファイサリア・タワー」に命中",
+   "summary": "イエメンのフーシ派が、サウジアラビアの首都リヤドの象徴的な高層ビル「ファイサリア・タワー」をドローンで攻撃した。被害は軽く、けが人はいなかった。フーシ派は前日、サナアの石油施設へのサウジ主導連合の攻撃への報復として標的にすると予告していた。11月以降、リヤドのオフィスビルが攻撃されたのは5回目で、紅海のファラサン島の発電所も攻撃を受けた。",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "5a2b6017c53a",
+   "date": "2026-12-06",
+   "category": "world",
+   "title": "ガンビア大統領選、現職バロー氏が接戦を制し3選",
+   "summary": "ガンビア大統領選で現職のバロー氏が得票率39.3%で勝利し、34.5%のダルボエ氏を抑えて3期目を決めた。物価高や若者の失業が争点となり、仕事を求めて危険な船で欧州を目指す人が多いことも問題になった。野党は大統領の任期制限が導入されていないことを批判している。",
+   "source": "BBC",
+   "url": "https://www.bbc.com/news/articles/cxq6ejrddn1vo",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "dc78cff1857a",
+   "date": "2026-12-06",
+   "category": "world",
+   "title": "ホルムズ海峡付近の米F16墜落は味方機の誤射、米軍が発表",
+   "summary": "米中央軍は、12月4日にホルムズ海峡付近で墜落したF16について、別の米軍機による誤った攻撃が原因だったとの暫定調査結果を発表した。操縦士は無人艇に救助され、無事だという。イランは当初自国が撃墜したと主張しており、救助に使われた米国の無人艇を拿捕したとも主張している。",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "82f24df9f2a0",
+   "date": "2026-12-06",
+   "category": "world",
+   "title": "米軍、対イラン封鎖を破ろうとしたタンカーをオマーン湾で航行不能に",
+   "summary": "米中央軍は、イランの港を出たアンゴラ船籍のタンカーが米軍の指示を繰り返し無視したため、オマーン湾で航空機を使って航行不能にしたと発表した。乗組員にけが人はいないという。湾岸諸国による米イラン和平協議の仲介は難航している。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "98cf78ee9e87",
+   "date": "2026-12-06",
+   "category": "world",
+   "title": "レバノン大統領、ヒズボラ支持派の抗議デモに自制を要求",
+   "summary": "レバノン政府がヒズボラへの取り締まりを強めたことを受け、支持者による抗議デモが数日続き、80人超の軍・治安部隊員が負傷した。アウン大統領は意見表明の権利は認めつつ、国家の安全を損なう行為には容赦しないと警告し、対話を呼びかけた。",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "961d570e109e",
+   "date": "2026-12-06",
+   "category": "world",
+   "title": "ソマリア南部バイドアで戦闘再燃、病院も被弾",
+   "summary": "ソマリア南部のバイドアで、州政府軍と前州大統領ラフタガレーン氏派の戦闘が再び起きた。民間人1人が死亡し、28人が負傷した。国境なき医師団によると、迫撃砲弾が病院の医療物資倉庫を壊し、救急室にも銃弾が当たった。",
+   "source": "AP",
+   "url": "https://apnews.com/article/somalia-baidoa-clashes-south-west-state-3f9ac1de3b8a7dc8ef6d35a648807776",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "619a68976b45",
+   "date": "2026-12-06",
+   "category": "world",
+   "title": "メローニ伊首相とルペン氏がローマで会談、欧州右派の連携探る",
+   "summary": "イタリアのメローニ首相と、フランス大統領選の世論調査で首位に立つ極右・国民連合のルペン氏がローマで会談し、長く冷え込んでいた関係の修復を図った。ルペン氏はメローニ氏の政党の集会で演説し、欧州の「ルネサンス」に向けた連携を呼びかけた。両者とも、欧州の勢力図を変えうる来年の選挙を見据えている。",
+   "source": "AP",
+   "url": "https://apnews.com/article/italy-meloni-france-le-pen-meeting-rome-783d4eb6a576d706f24495d54b4cd1bb",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "a3352461fada",
+   "date": "2026-12-06",
+   "category": "economy",
+   "title": "日銀、12月会合で1.5%への利上げへ　年3回は37年ぶり",
+   "summary": "共同通信によると、日銀は12月17〜18日の会合で政策金利を1.25%から1.5%に引き上げる方針を政府に伝えた。実施すれば年3回の利上げは37年ぶりで、金利は1995年以来の高い水準になる。原油高と円安による物価の上振れを警戒しており、最終判断は株式市場の動きなども見て下す。",
+   "source": "Kyodo News",
+   "url": "https://english.kyodonews.net/articles/-/93644",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "2a38236d00db",
+   "date": "2026-12-06",
+   "category": "economy",
+   "title": "今週のFOMCが米株の回復を試す展開、利上げはほぼ確実視",
+   "summary": "今年最後のFOMCは12月8〜9日に開かれ、市場は0.25%の利上げをほぼ確実とみている。焦点は2027年の金利見通しで、タカ派的な内容なら最近の相場の荒い動きが再び強まるおそれがある。前週末はNVIDIAの報告書提出延期を受けてS&P500が1.47%下落し、7297で終えた。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "16645d43d704",
+   "date": "2026-12-05",
+   "category": "ai",
+   "title": "FBI、AIで自動化したサイバー攻撃に警告　ARTEXの痕跡と102のIPを公表",
+   "summary": "FBIは公共向けの注意喚起で、少なくとも2026年10月から政府機関や重要インフラを狙うAI主導の攻撃が続いていると警告した。オープンソースの攻撃フレームワーク「ARTEX」などに関連する102のIPアドレスや、攻撃を見分けるための指標を公開した。攻撃の速さに対抗するため、防御側も対応を自動化するよう求めている。",
+   "source": "FBI IC3",
+   "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "861090cc0b1e",
+   "date": "2026-12-05",
+   "category": "ai",
+   "title": "AIが機械学習研究で人間の最高水準を超えるか、新評価「FantasticML」",
+   "summary": "バークレーなどの研究チームが、専門家が検証した48の機械学習研究課題でAIエージェントを評価するベンチマーク「FantasticML」を発表した。7つのエージェントのうち少なくとも1つが45課題で人間の最高水準を上回り、最も成績の良いモデルは48課題中34課題で上回った。ただし多くの手法は既存技術の組み合わせで、各課題にはまだ大きな改善余地があるという。",
+   "source": "Berkeley AI Research",
+   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "fa412c3b7d85",
+   "date": "2026-12-05",
+   "category": "world",
+   "title": "中国・福建省の高速道路トンネルで火災、26人死亡",
+   "summary": "福建省寧徳市の高速道路トンネルでトラックが燃え、後ろにいた長距離バスの乗客など26人が死亡した。濃い煙で車両と人が閉じ込められた。ここ数年で世界最悪の道路トンネル火災とされる。",
+   "source": "BBC",
+   "url": "https://www.bbc.com/news/articles/cmg46g5657e6o",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "54a2ca6bf35a",
+   "date": "2026-12-05",
+   "category": "tech",
+   "title": "中国の天問2号、小惑星カモオアレワから初の試料採取に成功",
+   "summary": "中国の探査機「天問2号」が地球近傍の小惑星カモオアレワ（2016 HO3）で初めて試料を採取した。中国にとって初の小惑星サンプル採取で、地球外物質の採取は月の2回に続き3回目となる。今後も採取を試みたうえで地球へ持ち帰る計画で、この天体が月の破片かどうかの解明に役立つと期待される。",
+   "source": "SpaceNews",
+   "url": "https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "00a16aa39f7a",
+   "date": "2026-12-05",
+   "category": "economy",
+   "title": "ビットコイン、4.1万ドル割れ　2024年1月以来の安値",
+   "summary": "ビットコインが一時4万1000ドルを下回り、2024年1月以来の安値をつけた。約30日で価値が半分になり、24時間で35億〜39億ドル規模の先物ポジションが強制的に決済された。米国の現物ETFからも資金が流出している。AIによる暗号解読への懸念も売りを強めた。",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
   {
    "id": "71f52e7da313",
    "date": "2026-12-05",
@@ -240,6 +470,26 @@
    "source": "The Japan Times",
    "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-russia-helicopter-senkaku/",
    "addedAt": "2026-12-05T03:09:42+00:00"
+  },
+  {
+   "id": "a37aed59ac67",
+   "date": "2026-12-04",
+   "category": "ai",
+   "title": "Apollo Research、OpenAIが外部安全評価のアクセスを制限と批判",
+   "summary": "OpenAIの社内で安全性評価を担う外部機関Apollo Researchの研究責任者は、OpenAIが評価の範囲を「1つのモデルの訓練の一部」に限定していると指摘した。OpenAIの研究責任者はこれを事実と異なると反論し、訓練記録や監視ツールへのアクセスを提供していると説明した。業界による自主的な安全確認の実効性が問われている。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "b09317983e7c",
+   "date": "2026-12-04",
+   "category": "economy",
+   "title": "クシュタール、米コンビニのカンバーランド・ファームズ買収で独占交渉",
+   "summary": "ロイターによると、コンビニ「サークルK」を運営するカナダのアリマンタシォン・クシュタールが、米コンビニチェーンのカンバーランド・ファームズの買収に向けて独占交渉に入った。買収額は約80億ドルになる可能性がある。報道を受けて、クシュタールの株価はトロント市場で1.3%上昇した。",
+   "source": "Reuters (The Globe and Mail)",
+   "url": "https://www.theglobeandmail.com/business/article-couche-tard-in-exclusive-talks-to-buy-cumberland-farms/",
+   "addedAt": "2026-12-07T03:07:58+00:00"
   },
   {
    "id": "6b4b990e7daa",
