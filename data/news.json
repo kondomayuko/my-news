@@ -1,6 +1,266 @@
 {
- "updatedAt": "2026-12-07T03:07:58+00:00",
+ "updatedAt": "2026-12-08T00:48:40+00:00",
  "items": [
+  {
+   "id": "14b5fe8a6514",
+   "date": "2026-12-08",
+   "category": "economy",
+   "title": "日本の7〜9月期GDP、年率0.8%減に下方修正",
+   "summary": "内閣府が発表した7〜9月期の実質GDP改定値は年率0.8%減となり、速報値の0.1%減から下方修正された。輸出や住宅投資が下振れした。ただ賃上げやAI関連投資で景気は緩やかに回復しているとみられ、日銀は来週の会合で1.5%への利上げを決める見通しだ。",
+   "source": "Reuters (CNA)",
+   "url": "https://www.channelnewsasia.com/business/japan-revises-q3-gdp-down-annualised-08-contraction-6618826",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "5cab7c059622",
+   "date": "2026-12-08",
+   "category": "economy",
+   "title": "中国の11月輸出は6.8%減、予想を下回る",
+   "summary": "中国税関総署によると、11月の輸出はドル建てで前年比6.8%減となり、市場予想の5.0%減より悪かった。輸入は8.7%減で、貿易黒字は541億ドルだった。外需の弱さが鮮明になり、中国経済の減速懸念が強まっている。",
+   "source": "The Edge Malaysia",
+   "url": "https://theedgemalaysia.com/article/china-nov-exports-fall-68-pct-dollar-terms-missing-forecasts",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "c3e2f9fc7676",
+   "date": "2026-12-07",
+   "category": "ai",
+   "title": "OpenAIのパチョッキ主任研究員、AI開発に「停止点」を設けるべきと提言",
+   "summary": "OpenAIのヤクブ・パチョッキ主任研究員がMIT Technology Reviewの取材で、各社が足並みをそろえてAI開発を減速させる仕組みの構想を語った。人間が制御できない汎用的に賢いシステムが軍拡競争の中で生まれることを最も懸念していると述べた。OpenAIとAnthropicが相次いで開発ペースの抑制を訴えるなか、具体的な停止の基準づくりが焦点になる。",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "7a7fd7e7702e",
+   "date": "2026-12-07",
+   "category": "ai",
+   "title": "NVIDIA、中国当局と「非公開」の条件で合意　議会証言記録で判明",
+   "summary": "NVIDIAの法務責任者の議会証言記録が公開され、同社が重要な買収案件の承認を得るため中国の規制当局と非公開の条件に合意していたことが分かった。フアンCEOは中国のスパイと疑われた顧客企業幹部との関係を巡り、近く再び議会で質問を受ける。輸出管理と安全保障の観点から同社への監視が一段と強まりそうだ。",
+   "source": "AP",
+   "url": "https://apnews.com/article/nvidia-jensen-huang-congress-61bd6158b61db4a93d3865bf7333578f",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "9fcc906b0661",
+   "date": "2026-12-07",
+   "category": "ai",
+   "title": "AI学習データのDatology、1億ドル調達で評価額10億ドルに",
+   "summary": "AIモデル向けの学習データを選別・生成するDatologyAIが、Bain Capital VenturesとNEAが主導するシリーズBで1億ドルを調達し、評価額は10億ドルとなった。企業が自社データで独自モデルを作る需要の高まりが背景にある。年初の経常収益は300万ドル弱で、急成長への期待先行の評価といえる。",
+   "source": "Reuters (CNA)",
+   "url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "3867fe9283e3",
+   "date": "2026-12-07",
+   "category": "ai",
+   "title": "世界の兵器大手100社の売上高が過去最高、軍事AI企業が最も急成長",
+   "summary": "ストックホルム国際平和研究所（SIPRI）によると、2025年の兵器・軍事サービス大手100社の売上高は前年比7.7%増の7660億ドルで過去最高となった。ウクライナ戦争以降の需要拡大が続き、Andurilなど軍事向けAIを手がける企業の伸びが最も大きかった。AI企業が防衛産業の主要プレーヤーとして存在感を増している。",
+   "source": "AP",
+   "url": "https://apnews.com/article/arms-record-gains-ukraine-war-artificial-intelligence-78ded0e582a6a4ddf56a227a2d03abb8",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "f34965a7a644",
+   "date": "2026-12-07",
+   "category": "world",
+   "title": "英国、ウクライナに長距離ミサイルを追加供与　ゼレンスキー氏が訪英",
+   "summary": "バーナム英首相はロンドンでゼレンスキー大統領と会談し、来月から長距離巡航ミサイル「ストームシャドウ」を大規模に追加供与すると表明した。ゼレンスキー氏は米国にもロシアへの強硬姿勢を求めた。欧州がウクライナ支援の中心を担う構図が一段と鮮明になっている。",
+   "source": "AP",
+   "url": "https://apnews.com/article/ukraine-russia-zelenskyy-uk-hybrid-war-2f0247d2509be9571da8c6d4e2fa473c",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "bda46fe1ce3b",
+   "date": "2026-12-07",
+   "category": "world",
+   "title": "ソマリア・バイドアの戦闘2日目、政府軍兵士約80人が死亡",
+   "summary": "ソマリア南部バイドアで続く政府軍と地元勢力に忠実な武装勢力との戦闘で、政府軍は2日間で約80人の兵士を失い、多数が包囲された。戦闘は病院にも被害を与えており、民間人の犠牲も出ている。中央政府と地方勢力の対立が治安をさらに悪化させている。",
+   "source": "AP",
+   "url": "https://apnews.com/article/somalia-combates-baidoa-d0e2999bb7e56991fcaa1c87a7be1840",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "1e45b6da68b8",
+   "date": "2026-12-07",
+   "category": "world",
+   "title": "マレーシア、MH370の深海捜索を再開　不明から12年余り",
+   "summary": "マレーシア運輸省は、2014年に消息を絶ったマレーシア航空MH370便の残骸の深海捜索を12月6日に再開したと発表した。南インド洋の最も可能性が高いとされる海域で、断続的に計60日間行う。捜索は米Ocean Infinityとの契約に基づき、遺族に答えを示すことが目的とされる。",
+   "source": "The Star",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/07/malaysia-resumes-deep-sea-for-mh370",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "530d1af5a035",
+   "date": "2026-12-07",
+   "category": "world",
+   "title": "国連、2027年の人道支援に370億ドルを要請　前年から増額",
+   "summary": "国連は、紛争や気候災害、エボラ流行に苦しむ1億4800万人を支援するため、2027年に370億ドルが必要だとする世界人道アピールを発表した。ガザ、スーダン、ウクライナなどで危機が深刻化しており、要請額は前年より増えた。一方で各国の援助削減が続き、資金確保は難しい状況だ。",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/07/un-appeals-for-34-billion-for-humanitarian-aid-in-2027-up-3-billion-from-2026",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "42244d98334e",
+   "date": "2026-12-07",
+   "category": "world",
+   "title": "ナイジェリアがエボラ終息を宣言、42日間新たな感染なし",
+   "summary": "ナイジェリア政府は、新たな感染者が42日間出なかったとして国内のエボラ流行の終息を宣言した。WHOも同国がブンディブギョ型ウイルスから解放されたと確認した。コンゴ東部などで流行が続くなか、周辺国への拡大を食い止めた例として注目される。",
+   "source": "AP",
+   "url": "https://apnews.com/article/nigeria-ebola-no-new-infections-a3a985a148a4c1dc53598f05b498b763",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "a5707c89563c",
+   "date": "2026-12-07",
+   "category": "world",
+   "title": "タイのアヌティン首相に不信任案、野党が汚職と職権乱用を追及",
+   "summary": "タイ議会で、アヌティン首相と17閣僚に対する不信任案の審議が始まった。野党は職権乱用と汚職を追及しており、首相が不信任案に直面するのは2025年の就任以来初めて。採決は金曜日の予定で、首相は乗り切るとの見方が多い。",
+   "source": "AP",
+   "url": "https://apnews.com/article/thailand-parliament-pm-anutin-no-confidence-vote-4813c9d58ec149f0cf94934b5e0dc6ef",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "73afe3513e28",
+   "date": "2026-12-07",
+   "category": "world",
+   "title": "中国海警がフィリピン船に放水、米比が非難",
+   "summary": "フィリピン北西部イロコス・ノルテ沖で、中国海警局の船がフィリピン沿岸警備隊の船に放水などの危険な行動をとり、フィリピンと同盟国の米国が抗議した。中国側は自国海域での海洋調査を妨害されたため必要な措置をとったと主張している。EUも地域の安定を損なうと懸念を示し、南シナ海の緊張が続いている。",
+   "source": "AP",
+   "url": "https://apnews.com/article/south-china-sea-philippines-coast-guard-us-334856ac8c7ea6da778720b4235db90d",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "346562fa41a6",
+   "date": "2026-12-07",
+   "category": "world",
+   "title": "ICC締約国、米制裁巡り対話の枠組みを全会一致で決議",
+   "summary": "国際刑事裁判所（ICC）の締約国会議は、トランプ政権による厳しい制裁の緩和に向け、域外国との対話を進めるグループの設置を全会一致で決議した。一方で裁判所の独立性は譲らないと明記した。米国への大きな譲歩を懸念していた支持派にとっては一定の歯止めとなった。",
+   "source": "AP",
+   "url": "https://apnews.com/article/icc-hague-court-trump-sanctions-israel-d24601f0c3c7ebc7f81ad091b4a50b9f",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "1c76db0e9959",
+   "date": "2026-12-07",
+   "category": "world",
+   "title": "米政権、フロリダでのG20首脳会議から南アフリカを締め出し",
+   "summary": "トランプ政権は、来週フロリダで開くG20首脳会議に南アフリカのラマポーザ大統領ら政府関係者を出席させない方針を決めた。G20唯一のアフリカの加盟国が排除されるのは異例。白人農家への「ジェノサイド」という根拠のない主張など、両国関係の悪化が背景にある。",
+   "source": "AP",
+   "url": "https://apnews.com/article/south-africa-g20-trump-united-states-53506d08b9c0f1f7cb14b89489b1de43",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "149c89f671df",
+   "date": "2026-12-07",
+   "category": "world",
+   "title": "イラン、ホルムズ海峡でタンカー4隻が機雷に触れ炎上と発表",
+   "summary": "イラン軍と革命防衛隊は、ホルムズ海峡で石油タンカー4隻が機雷に触れて爆発・炎上したと発表した。米軍は主要航路の機雷を除去したとしていたが、英海事当局もタンカーへの飛翔体の命中を報告している。世界の原油の約5分の1が通る海峡の航行リスクが再び高まった。",
+   "source": "Arab News",
+   "url": "https://www.arabnews.com/middle-east/iran-says-four-tankers-on-fire-after-hitting-mines-in-hormuz-3015566",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "db9b358c5144",
+   "date": "2026-12-07",
+   "category": "tech",
+   "title": "NASAのローマン宇宙望遠鏡、最初の画像を公開",
+   "summary": "NASAは、ナンシー・グレース・ローマン宇宙望遠鏡が撮影した最初の7枚の画像を米地球物理学連合の年次総会で公開した。広い空を高解像度で素早く観測する能力と、恒星の光を隠して系外惑星を直接撮影するためのコロナグラフ技術が実証された。ダークエネルギーや系外惑星の研究で大きな成果が期待される。",
+   "source": "NASA",
+   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "e5c81ba8790c",
+   "date": "2026-12-07",
+   "category": "tech",
+   "title": "先天性難聴の遺伝子治療、低用量の新ベクターで治験　Nature Medicine",
+   "summary": "中国の研究チームが、OTOF遺伝子の異常による先天性難聴（DFNB9）の患者8人に、内有毛細胞を狙うAAVベクター「AAV-WM04」を低用量で内耳に注射する治験の結果を報告した。26週間の追跡で用量制限毒性は見られず、有害事象はすべて後遺症なく回復した。少ない量で聴力回復を狙える手法として、実用化に向けた前進となる。",
+   "source": "Nature Medicine",
+   "url": "https://www.nature.com/articles/s41591-026-04763-2",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "6b4ab116e5c0",
+   "date": "2026-12-07",
+   "category": "tech",
+   "title": "MIT、これまでで最大の物体を量子状態に近づけることに成功",
+   "summary": "MITなどの物理学者が、微小な片持ち梁（カンチレバー）の古典的な振動をほぼ純粋な量子状態まで抑え込む「スクイーズ」に成功した。量子的に振る舞う物体としてはこれまでで最大級という。重力が量子の世界にどう影響するかを調べる実験への道を開く成果だ。",
+   "source": "MIT News",
+   "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "4f7f2d53ea61",
+   "date": "2026-12-07",
+   "category": "tech",
+   "title": "シリコン負極電池の劣化の仕組みを解明、バークレー研",
+   "summary": "米ローレンス・バークレー国立研究所は、進化生物学に着想を得たデータ解析手法「electrode-omics」を使い、シリコン負極電池の内部で生まれる化学物質が時間とともに消えたり変化したりする過程を明らかにした。シリコン負極は黒鉛より大容量だが、割れやすく劣化が速いのが課題だった。長寿命で大容量の電池の設計につながる知見とされる。",
+   "source": "Berkeley Lab",
+   "url": "https://newscenter.lbl.gov/2026/12/07/charging-up-batteries-for-the-long-haul-scientists-reveal-hidden-pathway-to-higher-capacity-",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "0d5d9e150d84",
+   "date": "2026-12-07",
+   "category": "tech",
+   "title": "中国CXMT、HBM3Eの量産を開始　歩留まり約40%",
+   "summary": "Morgan Stanleyのリポートによると、中国のメモリー大手CXMT（長鑫存儲技術）が11月にAI向け広帯域メモリーHBM3Eの量産を始め、当初の歩留まりは約40%だった。SamsungやSK hynixの立ち上げ時を上回る水準とされる。米国の規制で不足するAIメモリーの国産化に向けた重要な一歩となる。",
+   "source": "DIGITIMES",
+   "url": "https://www.digitimes.com/news/a20261207VL216/hbm3e-cxmt-sk-hynix-hbm-samsung.html",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "63af1f598a31",
+   "date": "2026-12-07",
+   "category": "tech",
+   "title": "ウェッブ望遠鏡、ホットジュピターは小惑星状の物質を取り込んで形成と示唆",
+   "summary": "ジェームズ・ウェッブ宇宙望遠鏡で7つのホットジュピターの大気を調べたところ、炭素と酸素の比率が低く、重元素の多くが円盤のガスではなく小惑星のような固体から来たことが示唆された。恒星のすぐ近くを回る巨大惑星がどう生まれたかを解く手がかりになる。軌道の傾きとの関係ははっきりしなかった。",
+   "source": "Phys.org",
+   "url": "https://phys.org/news/2026-12-webb-hot-jupiters-swallowed-asteroid.html",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "13a323c5ec43",
+   "date": "2026-12-07",
+   "category": "economy",
+   "title": "日本の10月経常収支、1.90兆円の黒字",
+   "summary": "財務省の発表によると、日本の10月の経常収支は1兆9000億円の黒字だった。海外投資からの収益が黒字を支える構図が続いている。円安基調のなかで、貿易と所得収支の動向が注目される。",
+   "source": "Kyodo News",
+   "url": "https://english.kyodonews.net/articles/-/93762",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "bd6eea16d377",
+   "date": "2026-12-07",
+   "category": "economy",
+   "title": "日経平均が続落、321円安の5万9623円　AI・半導体株の売り続く",
+   "summary": "7日の東京市場で日経平均株価は前週末比321円安の5万9623円で取引を終え、2日続落した。寄り付き直後に6万700円台まで上げたが、AI・半導体関連株への売りに押されてマイナスに転じた。東証プライムの売買代金は約8兆円だった。",
+   "source": "Kabutan",
+   "url": "https://en.kabutan.com/jp/news/n202612071100",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "323cd4d11392",
+   "date": "2026-12-07",
+   "category": "economy",
+   "title": "原油が下落、ブレント89ドル台　供給見通し交錯",
+   "summary": "7日の原油先物はブレントが1.9%安の1バレル89.89ドル、WTIが1.88%安の81.59ドルで取引を終えた。中東でのタンカー攻撃で一時上昇したが、今四半期は世界的に供給過剰に戻るとの見方に押された。中東の12月の積み出し見通しは大きく下がっており、相場は不安定な動きが続く。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/wti-brent-oil-prices.html",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "a9414c11e61f",
+   "date": "2026-12-07",
+   "category": "economy",
+   "title": "南アの港湾運営会社、サイバー攻撃からダーバン港の復旧進める",
+   "summary": "南アフリカ国営の港湾運営会社Transnet Port Terminalsは、サイバー攻撃で週末に止まったダーバン港の5つのコンテナターミナルの復旧を始めた。主要な運用システムNavisへのアクセスを回復し、2ターミナルずつ段階的に再開する。同国最大の港の停止は輸出入の遅れにつながり、物流への影響が懸念される。",
+   "source": "AP",
+   "url": "https://apnews.com/article/south-africa-transnet-port-terminal-cyberattack-8644ef394b3d377544347d763edb3111",
+   "addedAt": "2026-12-08T00:48:40+00:00"
+  },
   {
    "id": "890682104e0f",
    "date": "2026-12-07",
@@ -20,6 +280,16 @@
    "source": "The Economic Times",
    "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-december-7-brent-crude-rises-to-93-after-2-day-fall-amid-rising-iran-attacks-where-are-prices-headed/articleshow/136512672.cms",
    "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "de9e873ad996",
+   "date": "2026-12-06",
+   "category": "ai",
+   "title": "Apple、AIエージェント向けの「App Store」を検討か　Bloomberg報道",
+   "summary": "BloombergのMark Gurman氏によると、Appleはアプリと専用AIエージェントを一体で配布し、Siriから呼び出せる新しいApp Storeの形を社内で議論している。既存のApp Storeの収益モデルを保ちながらAI時代に対応する狙いとされる。ただ同氏は従来型の発想で、競合に追いつくには不十分だと指摘している。",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "addedAt": "2026-12-08T00:48:40+00:00"
   },
   {
    "id": "f6310b3ca29b",
@@ -180,6 +450,16 @@
    "source": "Reuters (Investing.com)",
    "url": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645",
    "addedAt": "2026-12-07T03:07:58+00:00"
+  },
+  {
+   "id": "538dcc2c0c3d",
+   "date": "2026-12-05",
+   "category": "ai",
+   "title": "ARC Prize 2026、初のグランプリはFields Model Initiativeが獲得",
+   "summary": "汎用的な推論力を測るAIコンテスト「ARC Prize 2026」の結果が発表され、オーストリアのFields Model InitiativeのYi-Chia Chen氏がARC-AGI-2で91.3%を記録し、初めてグランプリを獲得した。3543チームの頂点で、賞金は合計約44万ドル。ARC-AGI-3部門でも2位に入り、新しい課題に効率よく適応するAIの研究が進んでいることを示した。",
+   "source": "ARC Prize",
+   "url": "https://arcprize.org/competitions/2026",
+   "addedAt": "2026-12-08T00:48:40+00:00"
   },
   {
    "id": "16645d43d704",
