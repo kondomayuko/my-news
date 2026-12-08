@@ -1,6 +1,256 @@
 {
- "updatedAt": "2026-12-08T00:48:40+00:00",
+ "updatedAt": "2026-12-08T21:08:09+00:00",
  "items": [
+  {
+   "id": "e57e32f7c1be",
+   "date": "2026-12-08",
+   "category": "ai",
+   "title": "Google DeepMind、高精度な新画像モデル「Nano Banana 3」を公開",
+   "summary": "Google DeepMindが最新の画像生成・編集モデル「Nano Banana 3」を発表した。タップやプロンプトで特定のオブジェクトだけを分離して編集できるほか、1枚の画像を背景・物体・テキストのレイヤーに分解し背後を補完する機能や透過背景、正確なカラーコード指定に対応する。従来の画像生成モデルのように細部の修正で全体が作り直される課題を抑えており、GeminiアプリやGoogle検索、APIなどで世界展開される。",
+   "source": "Google Blog",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "e0ab44a13fc4",
+   "date": "2026-12-08",
+   "category": "ai",
+   "title": "Microsoftのスミス社長、危険なAIの公開を差し止められる安全法制定を米議会に要請",
+   "summary": "Microsoftのブラッド・スミス副会長兼社長はブログで「AIは制御を超えつつある」と警告し、2027年前半に超党派で包括的なAI安全法を制定するよう米議会に求めた。暴走するAIエージェントやサイバー侵害の増加を背景に、最先端モデルの公開前の政府評価を義務付け、危険と判断されたモデルの公開を差し止め・延期できる法的権限を政府に与えるべきだと提言した。大手テック企業が政府による強制的な公開停止権限の法制化を明確に支持した点で注目される。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "9e5d683e023b",
+   "date": "2026-12-08",
+   "category": "ai",
+   "title": "Anthropic、Claudeを広く使われる暗号の解読研究に使うことを禁止",
+   "summary": "Anthropicは利用規約を改定し、広く普及している暗号方式を破る新規・改良手法の開発や、その安全性の根拠となる数学問題の攻略にClaudeを使うことを禁止した。新たな安全対策はClaude Opus 5.5、Fable 5.2、Mythos 5.2に即時適用され、検証済みセキュリティ専門家向けプログラムの参加者も含め全利用者が対象となる（Opusでの影響は全セッションの0.006%未満）。OpenAIとの共同声明でインターネット暗号の弱点発見を公表した直後の対応で、高度なAIの数学能力が暗号基盤に与えるリスクへの警戒が強まっている。",
+   "source": "Anthropic",
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "cc784e6a6c6a",
+   "date": "2026-12-08",
+   "category": "ai",
+   "title": "NVIDIA・OpenAI・Microsoft・Notion、AIエージェント間のデータ相互運用団体を設立",
+   "summary": "NVIDIA、OpenAI、Microsoft、Notionの4社が、異なるAIエージェント間でファイルや指示、スキル、プラグインなどの「コンテキスト」を共有・移行しやすくする業界団体「Interoperable Context」ワーキンググループを設立した。MCPなどの既存プロトコルを基盤に共通仕様の策定を目指し、企業や個人が過去の蓄積を失わずにAIツールを切り替えられる環境を整える狙いがある。初期メンバーにAnthropicとGoogleは含まれておらず、4社は業界全体へ参加を呼びかけている。",
+   "source": "IT Pro",
+   "url": "https://www.itpro.com/artificial-intelligence/agentic-ai/nvidia-openai-and-microsoft-team-up-on-agent-interoperability-consortium",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "1e2615db2992",
+   "date": "2026-12-08",
+   "category": "ai",
+   "title": "米上院で最先端AIの展開に連邦承認を求める「MONITOR法案」を提出",
+   "summary": "米民主党のアダム・シフ上院議員が、最先端AIモデルの公開に連邦政府の承認を求める「MONITOR法案」を提出した。商務省内にAI保証局を新設して主要開発企業に独立監査官を常駐させ、重大な安全事案の24〜72時間以内の報告義務と、違反1日あたり最大100万ドルの民事制裁金を盛り込んだ。技術評価はNISTの関連機関が担う設計で、企業の自主規制に委ねられてきた最先端AI開発に法的枠組みを導入する動きが強まっている。",
+   "source": "MeriTalk",
+   "url": "https://www.meritalk.com/articles/senate-bill-would-require-federal-approval-for-frontier-ai-deployment/",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "7c3e3694ae10",
+   "date": "2026-12-08",
+   "category": "ai",
+   "title": "OpenAIとAnthropic、AI開発速度の指標を初公開も減速基準で見解分かれる",
+   "summary": "OpenAIとAnthropicが、これまで極秘としてきたAIモデルの開発進捗を示す内部指標を初めて公表し、開発を減速すべき基準を巡る議論を公の場で始めた。今夏のHugging Face侵害事案を受けて安全対策の強化を求める声が高まる中、Anthropicのジャレッド・カプラン氏はOpenAIの情報開示を評価した一方、両社は測定単位や停止ラインで一致していない。競合のGoogleは依然として指標を非公開としており、中国勢との競争も絡み実際の減速合意は容易ではない。",
+   "source": "AFP",
+   "url": "https://www.afp.com/en/openai-and-anthropic-unveil-ai-speedometers-no-brakes",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "72f43c45307f",
+   "date": "2026-12-08",
+   "category": "world",
+   "title": "ドイツ東部ザクセン＝アンハルト州で極右AfDが初の州首相を獲得、戦後初",
+   "summary": "ドイツ東部ザクセン＝アンハルト州議会で8日、極右政党「ドイツのための選択肢（AfD）」のウルリヒ・ジークムント氏（36）が第2回投票で44票を獲得し州首相に選出された。極右政党がドイツの州政権トップに就くのは第二次世界大戦後初めてで、党外から少なくとも5人の議員が秘密投票で支持に回った。メルツ首相は「深い転換点」と危機感を示し、州都マクデブルクでは1500人以上が抗議デモを行った。",
+   "source": "BBC",
+   "url": "https://www.bbc.com/news/articles/cj5y177legd0o",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "d382ba07bed8",
+   "date": "2026-12-08",
+   "category": "world",
+   "title": "米国防総省、政府閉鎖ならウクライナ支援停止・欧州駐留米軍の撤収を準備",
+   "summary": "ヘグセス米国防長官が、11日深夜の期限までに米議会が予算案で合意できず政府閉鎖に陥った場合、ウクライナへの軍事・情報支援を全面停止し、欧州駐留米軍の一部撤収を開始する指示書案を作成したことが分かった。トランプ大統領も前日に同様の警告を発しており、対イラン戦争予算の制限を求める民主党や党内対立を抱える共和党に圧力をかける狙いがある。ウクライナのゼレンスキー大統領は欧州の米軍はロシア抑止に不可欠だと反発している。",
+   "source": "BBC",
+   "url": "https://www.bbc.com/news/articles/cmn503dlkgezo",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "dfdbba4161ec",
+   "date": "2026-12-08",
+   "category": "world",
+   "title": "パキスタン、アフガニスタンを空爆　鉱山襲撃への報復で「36人超殺害」と主張",
+   "summary": "パキスタン政府は8日、アフガニスタン南西部ニムローズ州の武装勢力拠点に対し夜間の空爆を実施し、36人以上の戦闘員を殺害したと発表した。パキスタン南西部のレコ・ディク銅・金鉱山プロジェクトで5日に外国人を含む8人が殺害された襲撃事件への報復としている。一方、アフガニスタン・タリバン側の地元警察は空爆が治安拠点を直撃し警官3人が死亡、4人が負傷したと主張しており、両国間の緊張が再燃している。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/afghanistan-pakistan-airstrike-southwestern-nimroz-province-3b46ec5144c666b121045d68fcf2bde4",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "64fc4e0069b4",
+   "date": "2026-12-08",
+   "category": "world",
+   "title": "ケニア高等裁判所、米国との25億ドル規模の保健協定を違憲と判断し無効化",
+   "summary": "ケニア高等裁判所は8日、同国政府が米国と結んだ5年間・総額25億ドル規模（米拠出16億ドル、ケニア側8.5億ドル）の保健資金協定について、憲法違反として無効を言い渡した。同協定はUSAID解体後のトランプ政権「アメリカ・ファースト」国際保健戦略の最初の事例だったが、市民団体がHIV感染歴など医療データのプライバシー保護不備を訴えていた。ケニア保健相は判決を精査した上で控訴する方針を示しており、ルワンダやウガンダなど類似協定を結んだ他国にも影響が及ぶ可能性がある。",
+   "source": "BBC",
+   "url": "https://www.bbc.com/news/articles/cmdx1p9z4n3ko",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "403c6d3c9b2c",
+   "date": "2026-12-08",
+   "category": "world",
+   "title": "フーシ派のドローンがサウジ南部のガス施設に命中、リヤドの高層ビルにも警告",
+   "summary": "イエメンの親イラン武装組織フーシ派のドローンが8日、サウジアラビア南部ハミス・ムシャイトのガス施設に命中し、4人が負傷したほか火災が発生して操業が一時停止した。さらにフーシ派報道官は、リヤドの象徴的な99階建て高層ビル「キングダム・タワー」を正当な標的だとして避難警告を発出した。今週初めにもリヤドのファイサリア・タワーが被弾しており、サウジの都市部やエネルギー施設への脅威が一段と高まっている。",
+   "source": "The Straits Times (Reuters)",
+   "url": "https://www.straitstimes.com/world/middle-east/houthi-drone-hits-saudi-gas-facility-as-group-threatens-famous-riyadh-tower",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "342185bb24eb",
+   "date": "2026-12-08",
+   "category": "world",
+   "title": "イスラエル野党アイゼンコット氏、超正統派政党UTJとの連立合意案を作成",
+   "summary": "イスラエルで次期政権樹立を目指す野党指導者ガディ・アイゼンコット氏が8日、長年にわたりネタニヤフ首相と同盟関係にあった超正統派政党「統一トーラ・ユダヤ教（UTJ）」と連立合意案を策定中であることを明らかにした。UTJの精神的指導者ドブ・ランド師が所属議員に交渉前進を指示したことで、神学生の兵役免除枠組みを巡る協議が大きく進展した。UTJの7議席が加われば、アラブ系政党への依存を抑えた「ユダヤ人過半数」連立の発足が現実味を帯びる。",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "c1eec99614f6",
+   "date": "2026-12-08",
+   "category": "world",
+   "title": "米連邦最高裁、トランプ政権の「第三国への強制送還」政策を審理へ",
+   "summary": "米連邦最高裁は9日、トランプ政権が移民を出身国以外の国へ送還する「第三国送還」政策の合法性を問う訴訟（DHS対D.V.D.）の口頭弁論を開く。トランプ氏の政権復帰以降、すでに約3万人が縁故のない第三国へ送還されており、原告側や人権団体は適正手続きの侵害や迫害・暴力の危険がある国への送還を禁じる法律に違反すると主張している。連邦裁判所が移民政策を包括的に差し止められるかも争点となっており、政権の移民対策の根幹を左右する。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/deportations-removal-third-country-trump-immigration-abb44d2b009b2e2d25f22326f5875a53",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "6df8c2adbdca",
+   "date": "2026-12-08",
+   "category": "tech",
+   "title": "NASAのIMAP探査機、太陽圏の縁に新構造「フィラメント」を発見",
+   "summary": "2025年に打ち上げられたNASAの星間境界探査機IMAPが初期6カ月間の観測結果を発表し、太陽系を宇宙線から守る太陽圏の境界に「フィラメント」と名付けた新たな微細構造を発見した。太陽圏の縁が波打ち時間とともに変化していることが示唆されたほか、太陽圏の尾部や周囲の星間磁場の詳細も従来より大幅に鮮明になった。さらに太陽系が2つの星間雲が重なり合う位置にあることも過去最高の精度で特定された。",
+   "source": "NASA Science",
+   "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "6dafc0f181a0",
+   "date": "2026-12-08",
+   "category": "tech",
+   "title": "中国・能量奇点の核融合装置「洪荒70」、1000万度で1万1339秒のプラズマ維持に成功",
+   "summary": "中国・上海の民間核融合スタートアップ能量奇点（Energy Singularity）は、世界初の全高温超伝導トカマク装置「洪荒70（HH70）」で温度1000万度のプラズマを1万1339秒（約3時間9分）にわたり定常維持したと発表した。商業企業が開発した核融合装置で1万秒を超えたのは世界初で、プラズマと炉壁の相互作用制御やAIによるリアルタイム診断・制御の課題を克服した。将来の商業核融合発電所に不可欠な数時間単位の連続運転に向けた重要な節目となる。",
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/energy/chinese-fusion-reactor-claims-plasma-record",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "19822e3e91a1",
+   "date": "2026-12-08",
+   "category": "tech",
+   "title": "米NSF、量子アルゴリズム開発に総額3300万ドルの賞金コンテスト「Quantum+X」開始",
+   "summary": "米国立科学財団（NSF）は8日、量子コンピューターの実用アルゴリズム開発を加速させる3年間・総額3300万ドルの賞金コンテスト「Quantum+X」を開始した。急速に進歩する量子ハードウェアと実用ソフトの溝を埋める狙いで、エネルギー・バイオ・金融の3分野を対象に、Moderna、AbbVie、bp、JPMorganChaseなど産業界8社が課題設定に参画した。従来の研究助成と異なり実証された成果に賞金を授与する形式で、スタートアップや学生チームの参入も促す。",
+   "source": "NSF",
+   "url": "https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "8399ba59e3df",
+   "date": "2026-12-08",
+   "category": "tech",
+   "title": "ETHチューリッヒ、量子計算の精度をステップ数を増やさず10倍高める最適化手法を開発",
+   "summary": "スイス連邦工科大学チューリッヒ校（ETH）の研究チームが、量子アルゴリズムの計算ステップ数を増やさずに精度を10倍高める最適化手法を開発し、Science Advances誌に発表した。量子系内で演算の影響が局所的に広がる性質を利用し、古典コンピューター上で効率的にアルゴリズムを最適化する仕組みで、商用量子コンピューターでの実証にも成功した。現在のノイズが多い小規模量子機から将来の大規模機まで幅広く恩恵が見込まれる。",
+   "source": "ETH Zurich",
+   "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/december/making-quantum-calculations-more-precise-without-additional-steps.html",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "dd1bdeabd052",
+   "date": "2026-12-08",
+   "category": "tech",
+   "title": "タンパク質ナノケージでmRNAを標的送達、がん治療に効果　Nature Biomedical Engineering",
+   "summary": "従来の脂質ナノ粒子に代わり、大腸菌内で自己集合する遺伝子コード型タンパク質ナノケージ（PCT-RD）を用いてmRNAを特定の細胞へ送達する技術がNature Biomedical Engineering誌に発表された。表面に抗体などを配置して標的精度と血中滞留性を高められるのが特徴で、マウス実験では抗PD1抗体やCARのmRNAを送達して生体内でCAR-T細胞を生成し、固形がんや血液がんに対し強い抗腫瘍効果を示した。次世代mRNA医薬の新たな基盤技術として期待される。",
+   "source": "Nature Biomedical Engineering",
+   "url": "https://www.nature.com/articles/s41551-026-01849-7",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "a8eb39249db5",
+   "date": "2026-12-08",
+   "category": "tech",
+   "title": "RNA編集酵素ADARを改変し副反応を最大160分の1に抑えた高精度DNA塩基編集　Nature Biotechnology",
+   "summary": "RNA編集酵素ADARを改変し、CRISPRと組み合わせてDNAの特定塩基だけを高精度に書き換える新技術「MP-ABE」がNature Biotechnology誌に発表された。意図的な塩基のミスマッチを標的とする設計により、周辺塩基を誤って書き換えるバイスタンダー編集を大幅に抑え、最大32.9%の編集効率と極めて低いオフターゲット率を達成した。ハーラー症候群やTP53変異の修復実験では従来の塩基編集技術に比べ最大160倍の正確性を示し、安全な遺伝子治療への応用が見込まれる。",
+   "source": "Nature Biotechnology",
+   "url": "https://www.nature.com/articles/s41587-026-03367-y",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "8843d3c794c4",
+   "date": "2026-12-08",
+   "category": "tech",
+   "title": "NASAの火星探査車パーサヴィアランス、走行距離45.22kmで地球外最長記録を更新",
+   "summary": "NASAジェット推進研究所（JPL）は8日、アメリカ地球物理学連合（AGU）の年次大会で火星探査車2機の最新成果を報告した。パーサヴィアランスは累積走行距離45.22kmに達し、オポチュニティの記録（45.16km）を抜いて地球外の移動体として過去最長を更新した。一方のキュリオシティもシャープ山での垂直登坂距離が1kmを超え、火星にかつて水が存在した歴史の手掛かりとなる光沢のある薄片状の物質を発見した。",
+   "source": "NASA JPL",
+   "url": "https://www.jpl.nasa.gov/news/nasas-mars-rovers-close-out-year-of-records-new-science/",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "3fe1467d6aaa",
+   "date": "2026-12-08",
+   "category": "economy",
+   "title": "米株3指数が反発、ダウ317ドル高　ハイテク株に買い戻し・FOMCの利上げ判断に注目",
+   "summary": "8日の米国株式市場は主要3指数がそろって反発し、ダウ平均が前日比0.6%高の5万0738ドル、S&P500が約0.5%高、ナスダック総合が約0.8%高で終えた。直近4営業日で16%超下落していたNVIDIAが下げ止まり、ソフトウエア株を中心にハイテクセクターへ買い戻しが入った。市場の焦点は9日のFOMC結果とウォーシュFRB議長の会見に移っており、25ベーシスポイントの利上げがほぼ織り込まれる中、今後の金利見通し（ドットチャート）が注目されている。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "86ec0ec98142",
+   "date": "2026-12-08",
+   "category": "economy",
+   "title": "豪中銀、政策金利を4.85%で据え置き　18年ぶり高水準でインフレ警戒続く",
+   "summary": "オーストラリア準備銀行（RBA）は8日の金融政策決定会合で、政策金利を全会一致で4.85%に据え置いた。今年5回の利上げで2008年以来18年ぶりの高水準に達しており、RBAはインフレが2027年の大半を通じて3%を上回り目標帯への回帰は来年後半になると見て引き締め的な環境を維持する姿勢を示した。一方、失業率上昇や住宅価格下落から市場では来年5月の利下げ観測が65%まで高まり、豪ドルは1年ぶり安値圏の0.655ドル付近へ下落した。",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "4ef98f86f8a2",
+   "date": "2026-12-08",
+   "category": "economy",
+   "title": "中国共産党政治局、2027年も「より積極的で効果的な財政政策」と適度な金融緩和を継続へ",
+   "summary": "中国共産党中央政治局は会議を開き、2027年の経済運営について「より積極的で効果的な財政政策」と「適度に緩和的な金融政策」を継続する方針を打ち出した。財政政策に新たに「効果的」との文言を加え、内需拡大や消費の質の向上、投資減少の歯止め、不動産市場の安定化、資本市場の健全な発展を重点課題に掲げた。この方針を受けて8日の中国・香港株はそろって約1%上昇した。",
+   "source": "Caixin Global",
+   "url": "https://www.caixinglobal.com/2026-12-08/china-signals-steady-policy-stance-for-2027-as-growth-outlook-diverges-102513290.html",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "4c346d024bc7",
+   "date": "2026-12-08",
+   "category": "economy",
+   "title": "原油が反発、ブレント90.75ドル　中東の攻撃激化と対イラン新制裁が供給懸念を刺激",
+   "summary": "8日の国際原油先物は前日の2週間ぶり安値から反発し、ブレント原油が1.0%高の1バレル＝90.75ドル、WTIが0.9%高の82.29ドルで引けた。フーシ派によるサウジ南部ガス施設へのドローン攻撃やホルムズ海峡でのタンカー被弾に加え、米財務省がイラン産原油の輸送網に対する新たな制裁を発表したことで供給途絶リスクが意識された。一方、米エネルギー情報局（EIA）は2026年の世界石油消費が日量1億250万バレルへ減少すると見通しており、上値を抑える要因も残る。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "2e2cb6a5e7e7",
+   "date": "2026-12-08",
+   "category": "economy",
+   "title": "NVIDIA取締役の一部、四半期報告書の提出期限からの再延期を検討か　Semafor報道",
+   "summary": "NVIDIAの一部取締役が、9日に迫る四半期報告書（フォーム10-Q）の米SECへの延期後提出期限に間に合わせることを急がず、さらなる提出延期を検討しているとSemaforが報じた。財務報告や経営陣の内部統制を巡る懸念の解消に十分な時間を割くべきだとの意見が出ているという。SECの提出基準を満たせなければ資本市場へのアクセスや、最近拡大した1500億ドル規模の自社株買い枠の執行に支障が出る恐れがある。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay-semafor-reports-5072356",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
   {
    "id": "14b5fe8a6514",
    "date": "2026-12-08",
@@ -20,6 +270,46 @@
    "source": "The Edge Malaysia",
    "url": "https://theedgemalaysia.com/article/china-nov-exports-fall-68-pct-dollar-terms-missing-forecasts",
    "addedAt": "2026-12-08T00:48:40+00:00"
+  },
+  {
+   "id": "61c330b7f441",
+   "date": "2026-12-07",
+   "category": "world",
+   "title": "ガザで今季最悪の豪雨と強風、避難民のテント10万3600張り以上が浸水・損壊",
+   "summary": "パレスチナ自治区ガザが今季最悪の嵐に見舞われ、豪雨と強風で少なくとも10万3600張りの避難民用テントが浸水・損壊し、22万人以上が被害を受けた。地元当局は1000カ所以上の避難キャンプを災害地域に指定し、重機やポンプ、仮設住宅の搬入へ人道回廊の開放を国際社会に訴えている。ユニセフは約95万人が浸水リスク地域で暮らしていると推計しており、下水汚染による感染症拡大の懸念が強まっている。",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "5b791b69acb6",
+   "date": "2026-12-07",
+   "category": "world",
+   "title": "英国、16歳未満のSNS利用を来年5月26日から禁止　最大約200サービス対象か",
+   "summary": "英政府は、16歳未満の子どもによるSNSアカウント保有を2027年5月26日から禁止すると正式に発表した。月間利用者100万人超で無限スクロールやユーザー投稿機能を持つサービスが対象となり、YouTube、Instagram、TikTok、X、Reddit、Discordなど約150〜200のサービスが含まれる見通しで、当初10アプリに限定した豪州の規制を大きく上回る。ゲームやニュース、WhatsAppなどのメッセージアプリは対象外だが、成人利用者にも年齢確認が広がる見込みだ。",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "d48c2ccfae63",
+   "date": "2026-12-07",
+   "category": "economy",
+   "title": "テスラとスペースX、史上最大級の合併交渉を打ち切り　評価額などで折り合わず",
+   "summary": "テスラとスペースXは7日、企業価値評価などの条件面で折り合わず合併交渉を打ち切ったと当局への届出で発表した。両社が合併検討のため設置した特別委員会も公表から2カ月足らずで解散され、7日の米市場でテスラ株は10%急落した。EV・ロボット事業とロケット・Starlink・xAIを統合してAI競争力を一気に高めるイーロン・マスク氏の構想に大きな打撃となった。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/tesla-spacex-end-merger-talks-5070553",
+   "addedAt": "2026-12-08T21:08:09+00:00"
+  },
+  {
+   "id": "020326a8ab91",
+   "date": "2026-12-07",
+   "category": "economy",
+   "title": "米株式市場で「週5日・23時間取引」が始動、初日の時間外売買は約190億ドル",
+   "summary": "米ナスダックとNYSEアーカで、夜間セッション（米東部時間午後9時〜翌午前4時）を加えた「週5日・23時間取引」がスタートした。ロイターとLSEGの集計によると、初日7日の時間外取引では通常取引の約4%に相当する約190億ドル分の米国株が売買された。暗号資産の24時間取引に対抗する動きで、アジア勢が米国株の価格形成に与える影響力が高まる一方、夜間帯の流動性の薄さによる価格変動拡大を懸念する声もある。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
+   "addedAt": "2026-12-08T21:08:09+00:00"
   },
   {
    "id": "c3e2f9fc7676",
