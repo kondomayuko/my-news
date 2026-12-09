@@ -1,6 +1,266 @@
 {
- "updatedAt": "2026-12-08T21:08:09+00:00",
+ "updatedAt": "2026-12-09T21:06:51+00:00",
  "items": [
+  {
+   "id": "64b7957f506d",
+   "date": "2026-12-09",
+   "category": "ai",
+   "title": "Google、法人向けGeminiエージェントを世界展開　OpenAI・Anthropic製モデルも利用可能に",
+   "summary": "Googleは法人向けAIエージェント「Gemini agent」のグローバル展開を開始し、チームの一員として継続的に業務を担う専用エージェント「minis」を発表した。minisは社内メールアドレスやカレンダーを持ち、Workspaceに加えてMicrosoft 365、Slack、Salesforceとも連携するほか、タスクに応じて自社Geminiだけでなく競合のOpenAIやAnthropicのモデルも選択できる。企業のAI支出獲得を巡り、MicrosoftやAnthropicの業務エージェントに対抗する狙いがある。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "3890e33a6f13",
+   "date": "2026-12-09",
+   "category": "ai",
+   "title": "AI検索スタートアップのExa、5億ドル調達で評価額70億ドルに　7カ月で3倍超",
+   "summary": "AIエージェント向け検索基盤を手掛ける米Exa Labsが、Menlo Ventures主導のシリーズDで5億ドルを調達し、企業評価額が70億ドルに達した。7カ月前のシリーズC（評価額22億ドル）から3倍超に急拡大しており、年間経常収益（ARR）は1億ドルを突破、開発者100万人・導入企業8,000社を抱える。今回の資金でウェブ検索を超え、航空運航や財務資料など各種データAPIを統合する「エージェント向け情報基盤」へ領域を広げる。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "f23f479b2235",
+   "date": "2026-12-09",
+   "category": "ai",
+   "title": "英AIクラウドのNscale、Anyscaleの16.5億ドル買収を撤回　共同サービス提携に切り替え",
+   "summary": "英国のAI特化型クラウド（ネオクラウド）新興Nscaleは、7月に合意していたAIソフト企業Anyscaleの16億5,000万ドルでの買収計画を撤回し、共同サービスを展開する提携へ切り替えると発表した。Nscaleは新規株式公開（IPO）を来年へ延期したほか、NVIDIAとの信用補完の遅れも背景に採用凍結や支出削減を進めていた。巨額の設備投資を要するAIクラウド業界で、資金繰りや資本規律への圧力が高まっていることを示す動きとなった。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/nscale-drops-165-billion-anyscale-deal-plans-joint-service-launch-5076001",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "7ac7363a03b9",
+   "date": "2026-12-09",
+   "category": "ai",
+   "title": "米NIST、超知能リスク管理フレームワーク「SI RMF 2.0」草案を公開し意見募集",
+   "summary": "米国立標準技術研究所（NIST）は、2023年のAIリスク管理フレームワーク1.0を刷新する「Super Intelligence Risk Management Framework（SI RMF）2.0」の初期草案を公開した。エージェント型や生成型など最新の高度AIアーキテクチャへの対応を強化しつつ、既存1.0との後方互換性を維持して組織の役割やライフサイクル整合性を明確化している。2027年2月8日までパブリックコメントを受け付ける予定で、今後の企業・官公庁のAIガバナンス基準となる見通しだ。",
+   "source": "NIST",
+   "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "682c08f5a5e1",
+   "date": "2026-12-09",
+   "category": "world",
+   "title": "イエメンのフーシ派、サウジ首都リヤドの高層ビル「キングダムタワー」を攻撃　少なくとも13人負傷",
+   "summary": "イエメンの親イラン武装組織フーシ派がサウジアラビア首都リヤドの象徴的な高層ビル「キングダムタワー」（高さ300m）を標的に攻撃を行い、少なくとも13人が負傷した。サウジ主導の有志連合は弾道ミサイル2発を迎撃したと発表しており、破片か別の飛翔体がビルに命中したとみられ、リヤドの高層ビル被害は1週間足らずで2棟目となる。中東情勢の緊張が湾岸産油国の都市中枢へ直接波及しており、治安・経済リスクが高まっている。",
+   "source": "BBC",
+   "url": "https://www.bbc.com/news/articles/cr782q4gv2glo",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "1a93646bf6f7",
+   "date": "2026-12-09",
+   "category": "world",
+   "title": "イスラエル野党アイゼンコット氏、超正統派UTJと連立合意に正式署名　10日に新政権信任投票へ",
+   "summary": "イスラエルの野党指導者ガディ・アイゼンコット氏が超正統派政党「ユダヤ教トーラ連合（UTJ）」との連立合意に正式署名し、国会（定数120）で54議席を確保した。アラブ系2政党（19議席）が棄権する見通しのため、10日午後の信任投票で過半数を得てネタニヤフ首相（与党陣営46議席）を交代させる公算が大きくなっている。国会は9日、ネタニヤフ政権が進めた司法制度改革の主要条項を撤回する手続きにも着手した。",
+   "source": "BBC",
+   "url": "https://www.bbc.com/news/articles/c54gn4yvp32jo",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "e940126ed4a6",
+   "date": "2026-12-09",
+   "category": "world",
+   "title": "米商務省、シリアをテロ支援国・武器禁輸の輸出規制リストから除外",
+   "summary": "米商務省産業安全保障局（BIS）は、シリアをテロ支援国および武器禁輸の輸出管理区分から外し、より緩やかな商業貿易区分「カントリーグループB」へ移行する最終規則を公布した。これにより一般的な民生品の輸出許可が原則不要となり、軍関連品目も個別審査が可能となるほか、年間約520件の輸出許可申請が削減される見通しだ。アサド政権崩壊から2年を迎え、シャラア政権下のシリアとの関係正常化と復興ビジネス参入を後押しする動きとなる。",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/09/us-removes-syria-from-arms-embargo-export-control-list/",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "6ed5d0b10cd0",
+   "date": "2026-12-09",
+   "category": "world",
+   "title": "米議会、総額1.15兆ドルの国防権限法案から米イスラエル軍事統合条項と「戦争省」改称を削除",
+   "summary": "米上下両院が公表した2027会計年度の国防権限法案（NDAA、過去最大の総額1兆1,500億ドル）の両案から、トランプ政権が重視していた米イスラエルの防衛産業統合・情報共有拡大条項が削除された。国防総省を「戦争省」へ改称する条項も見送られており、11月の中間選挙で民主党が両院を制したことを背景に、ガザ情勢を巡る対イスラエル軍事支援への慎重論が議会で強まっていることが鮮明になった。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/world-news/us-congress-drops-plan-for-closer-israel-military-ties-5077108",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "0d448c717c9d",
+   "date": "2026-12-09",
+   "category": "world",
+   "title": "北朝鮮が弾道ミサイル少なくとも2発を日本海へ発射、金正恩氏の訪中直後",
+   "summary": "北朝鮮は9日午後、首都圏付近から短距離弾道ミサイル少なくとも2発を日本海に向けて発射した。防衛省によると、2発はそれぞれ約530kmと約870km飛行し、日本の排他的経済水域（EEZ）外に落下したとみられ、航空機や船舶への被害は確認されていない。金正恩総書記の中国公式訪問を終えた直後の発射であり、中朝結束を誇示しつつ日米韓を牽制する狙いがあるとみられる。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/korea-south-north-launch-projectile-65dd6b7732aff84d1dcbe4ee7421bd8f",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "948238908277",
+   "date": "2026-12-09",
+   "category": "world",
+   "title": "ロシア軍参謀総長がザポリージャ接近を主張、ウクライナ軍は否定　米ウ・欧州は和平協議を実施",
+   "summary": "ロシア軍のゲラシモフ参謀総長は、南部オリヒウを制圧し主要都市ザポリージャに迫っていると報告し、プーチン大統領もさらなる領土奪取を明言した。これに対しウクライナ軍参謀本部は「紙上の勝利を捏造して大統領を欺いている」と強く否定した一方、9日にはウクライナ・米国・欧州の交渉団による停戦・和平協議も予定された。戦場での宣伝戦と外交交渉が並行するなか、停戦の行方は依然不透明だ。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/russia-ukraine-war-kushner-nato-prisoners-missiles-693b65b84ecc5608107fc0de20ac6197",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "3d66a0d0710b",
+   "date": "2026-12-09",
+   "category": "world",
+   "title": "原子力規制委、中部電力・浜岡原発の再稼働審査を当面停止　地震データ改ざんで最高レベルの暫定評価",
+   "summary": "原子力規制委員会は9日、中部電力が浜岡原発（静岡県）の安全審査で地震データを改ざんしていた問題を受け、追加検査の期間中は3・4号機の再稼働に向けた審査を認めない方針を決めた。規制委は今回の不正を4段階で最も深刻なレベルに暫定評価しており、追加検査は数年に及ぶ可能性がある。日本の電力供給や原発再稼働計画に大きな影響を与える判断となった。",
+   "source": "Kyodo News",
+   "url": "https://english.kyodonews.net/articles/-/93907",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "472a7ef3b214",
+   "date": "2026-12-09",
+   "category": "tech",
+   "title": "NASAチャンドラX線望遠鏡、初期宇宙で最も近接した超大質量ブラックホール連星を確認",
+   "summary": "米ハーバード・スミソニアン天体物理学センターなどの研究チームは、NASAのチャンドラX線望遠鏡と欧州南天天文台VLTの観測により、宇宙誕生から約20億年後の初期宇宙でわずか570光年しか離れていない超大質量ブラックホール連星「MG B2016+112」を確認した。この距離帯で確認されたブラックホール連星としては史上最も近接しており、重力レンズ効果による増幅を利用して分離に成功した。初期宇宙での銀河合体やブラックホールの急成長過程を解明する重要な手掛かりとなる。",
+   "source": "NASA Science",
+   "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "cfcc89e9d030",
+   "date": "2026-12-09",
+   "category": "tech",
+   "title": "米核融合スタートアップRealta Fusion、太陽中心部を超える2300万度超のプラズマ生成に成功",
+   "summary": "米核融合スタートアップのRealta Fusionは、太陽中心部の温度を上回る2,300万度超（粒子エネルギー2keV）のプラズマ生成に成功し、米エネルギー省（DOE）の検証を経てマイルストーン補助金125万ドルを獲得したと発表した。同社の磁気ミラー方式ではこの温度域を超えると高温になるほど閉じ込め性能が向上する好循環に入るという。商用核融合炉の実用化に向けた技術的関門を突破した成果として注目される。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "c0ff94548f62",
+   "date": "2026-12-09",
+   "category": "tech",
+   "title": "自由電子と光子の量子もつれを電子顕微鏡で初観測　Nature Physics",
+   "summary": "研究チームが電子顕微鏡を用いて、自由電子と光子の間の量子もつれを世界で初めて実験的に観測したとNature Physicsに発表した。2つの経路の重ね合わせ状態にした電子が偏光の異なる遷移放射を発生させる仕組みで、量子状態トモグラフィーにより7標準偏差超の確度でもつれを実証した。量子情報処理だけでなく、高感度な量子イメージングや自由電子量子光学の新基盤を開く成果だ。",
+   "source": "Nature Physics",
+   "url": "https://www.nature.com/articles/s41567-026-03508-9",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "63d0fce28c20",
+   "date": "2026-12-09",
+   "category": "tech",
+   "title": "室温でも動作する表面配置型の分子量子ビットを開発、ダイヤモンドNV中心を上回る性能　Nature Nanotechnology",
+   "summary": "二次元材料の六方晶窒化ホウ素（hBN）表面にペンタセン分子スピンを配置した新しい分子量子ビットが開発され、Nature Nanotechnologyに掲載された。極低温から室温まで安定した蛍光と磁気共鳴を示し、重水素化ペンタセンではコヒーレンス時間が22マイクロ秒（動的デカップリング下で214マイクロ秒）に達し、最先端の浅いダイヤモンドNV中心を上回った。表面に直接配置できるため、ナノスケール量子センサーや光・超伝導デバイスとの集積に道を開く。",
+   "source": "Nature Nanotechnology",
+   "url": "https://www.nature.com/articles/s41565-026-02324-9",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "552b3c6255c5",
+   "date": "2026-12-09",
+   "category": "tech",
+   "title": "T細胞の老化を抑えて10の18乗倍に増殖させる汎用がん細胞療法技術を開発　Nature Cancer",
+   "summary": "健康なドナー由来のCD8陽性T細胞でCDKN2A・CDKN2B・MTAPの3遺伝子を編集し、細胞老化を抑えて体外で10の18乗倍（クインティリオン倍）まで増殖できる「T REX細胞」技術がNature Cancerに報告された。免疫機能を保ったまま1人のドナーから数千回分の既製（オフ・ザ・シェルフ）がん細胞治療薬を製造できるという。高コストで量産が難しかった自家CAR-T療法の課題を打破する汎用プラットフォームとして期待される。",
+   "source": "Nature Cancer",
+   "url": "https://www.nature.com/articles/s43018-026-01285-1",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "f3c733044ced",
+   "date": "2026-12-09",
+   "category": "tech",
+   "title": "がん免疫療法の効果を隠れて抑える重複遺伝子ペア「RNF19A・RNF19B」を特定　Nature",
+   "summary": "2,147組の重複（パラログ）遺伝子ペアを対象とした生体内CRISPRスクリーニングにより、ユビキチンリガーゼ「RNF19A」と「RNF19B」が協調してがんへの免疫攻撃を抑えていることがNatureに発表された。単独欠損では見過ごされていたが、両方を同時欠損させるとサイトカイン受容体が増えて免疫チェックポイント阻害薬の効果が大幅に高まり、T細胞自体の攻撃力も向上した。遺伝的冗長性に隠れた新たな創薬標的を系統的に見つける手法としても意義が大きい。",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/s41586-026-11404-8",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "e287facd1858",
+   "date": "2026-12-09",
+   "category": "economy",
+   "title": "米FRB、全会一致で0.25%利上げし4.00〜4.25%へ　2027年も少なくとも2回の追加利上げを示唆",
+   "summary": "米連邦準備理事会（FRB）は9日のFOMCで、トランプ大統領の利下げ要求を退け、全会一致で政策金利を0.25%引き上げ年4.00〜4.25%とすることを決めた。最新の経済見通しでは2027年に少なくとも計0.50%（2回分）の追加利上げが見込まれ、18人中8人が3回の利上げを予想するなどタカ派姿勢を鮮明にした。ウォーシュ議長は物価安定への決意を強調し、発表後の米国株はS&P500とナスダックが下落した。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/instant-view-fed-unanimously-raises-rates-by-a-quarterpoint-5077212",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "e045b8e3b315",
+   "date": "2026-12-09",
+   "category": "economy",
+   "title": "カナダ中銀、2会合連続で0.25%利上げし政策金利を2.75%に　中立金利帯の中央に到達",
+   "summary": "カナダ銀行（中央銀行）は9日、市場予想通り政策金利を0.25%引き上げて2.75%とし、10月に続く2会合連続の利上げに踏み切った。エネルギー価格高や貿易制限によるコスト上昇が消費者物価へ波及するのを抑える狙いだが、マックレム総裁は金利が景気を刺激も抑制もしない中立帯の中央に達したとして、さらなる利上げを示唆していた従来の文言を削除した。世界的にエネルギー高を背景とした予防的利上げが広がっている。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks-5076856",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "585bd0b3b0b0",
+   "date": "2026-12-09",
+   "category": "economy",
+   "title": "日銀・植田総裁、2%物価目標の安定実現へ利上げ継続を明言　来週の1.5%引き上げ観測強まる",
+   "summary": "日銀の植田和男総裁は9日の国会答弁で、基調的な物価上昇率が2%目標と整合的な水準に達しており、物価の上振れリスクに注意が必要だと述べた。その上で、政策金利の引き上げと緩和度合いの調整が2%目標の安定実現につながると強調し、12月17〜18日の金融政策決定会合で現行1.25%から1.5%へ利上げするとの市場観測を一段と裏付けた。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/bojs-ueda-vows-to-keep-raising-rates-to-hit-2-inflation-target-5075466",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "bdfc83aaed67",
+   "date": "2026-12-09",
+   "category": "economy",
+   "title": "サムスン電子、米データセンター冷却のModexusを145億ドルで買収合意　韓国企業として過去最大",
+   "summary": "韓国サムスン電子は、米データセンター冷却・空調大手Modexus Solutionsを株式価値約145億ドル（1株267.35ドル、全額現金）で買収することで合意した。韓国企業による海外買収として過去最大規模で、2025年の独FläktGroup買収に続き、北米・欧州を軸としたAIデータセンター向け冷却事業のグローバル基盤を確立する狙いがある。一方、高値買収への警戒や2028年以降のAI投資減速懸念も指摘されている。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/samsung-electronics-to-buy-modexus-solutions-for-145-billion-in-its-biggest-acquisition-5075049",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "a20cbc8186b5",
+   "date": "2026-12-09",
+   "category": "economy",
+   "title": "中国の11月PPIは前年比5.3%上昇に鈍化、CPIは0.6%増　原油安と内需低迷でデフレ懸念続く",
+   "summary": "中国国家統計局が9日発表した11月の生産者物価指数（PPI）は前年同月比5.3%上昇と、10月の5.7%から鈍化し、前月比では0.3%低下した。消費者物価指数（CPI）も前年比0.6%上昇（10月は0.7%）と7月以来の低い伸びにとどまり、食品価格が3.7%下落した。原油価格の下落で輸入インフレ圧力が和らぐ一方、不動産不況や消費低迷に伴うデフレ圧力が依然として中国経済の重荷となっている。",
+   "source": "Reuters (Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/chinas-producer-price-inflation-eases-in-november-5075197",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "bcfa65abb550",
+   "date": "2026-12-09",
+   "category": "economy",
+   "title": "米マイクロン株が10%超急騰、CHIPS法補助金の自社株買い制限が9日に解除",
+   "summary": "米半導体メモリ大手マイクロン・テクノロジーの株価が9日、前日比10%超急騰した。2024年にCHIPS法に基づき61億ドルの補助金を受領した際に課されていた自社株買いの制限期間が12月9日に満了したことで、大規模な自社株買いへの期待が一気に高まった。アナリストからは時価総額の15%相当を買い戻す余力があるとの試算も出ており、AI需要を背景とした半導体大手の株主還元が注目されている。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "f2a693c6a944",
+   "date": "2026-12-08",
+   "category": "ai",
+   "title": "Meta、低コスト・高効率の新AIモデル「Muse Ember 1.1」を公開　単価を約半減",
+   "summary": "Metaは高効率モデル群の最新版「Muse Ember 1.1」を公開し、エージェント実行・コーディング・マルチモーダル処理の性能を高めつつ、タスク当たりコストを前世代から約半分に引き下げたと発表した。Artificial Analysisの知能指数で40.8（前世代36.1）を記録しながらタスク単価は0.077ドルに抑えており、上位モデルが計画を立ててMuse Emberが大量のサブタスクを処理する構成に適するという。大規模モデルとの役割分担によるAI運用コスト低減が加速している。",
+   "source": "Meta AI",
+   "url": "https://research.meta.ai/blog/muse-ember-1-1",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "df4f774c9301",
+   "date": "2026-12-08",
+   "category": "ai",
+   "title": "AnthropicのClaude、公開望遠鏡データから海王星以遠の準惑星候補「TESS TNO-2」発見に貢献",
+   "summary": "トロント大学の天体物理学博士課程の学生がAnthropicの「Claude Fable 5.2」にNASAのTESSなどの公開望遠鏡データを探索させたところ、5時間足らずで海王星以遠の新準惑星候補「TESS TNO-2」（推定直径700〜900km）を発見した。Claudeは自ら画像合成ソフトを記述し、恒星が密集する天の川領域から微弱な移動天体を抽出しており、独立して同天体を見つけたMITチームのデータと統合することで軌道精度が約4倍に向上した。AIが既存の公開科学アーカイブから新たな発見を引き出す実例として注目される。",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
+  {
+   "id": "388779dc8be2",
+   "date": "2026-12-08",
+   "category": "ai",
+   "title": "米司法省、Megaspeed経由でNVIDIA製AIチップを中国に不正迂回した容疑で中国人CEOら3人を起訴",
+   "summary": "米司法省は、シンガポールのクラウド企業Megaspeedに協力し、輸出規制対象のNVIDIA製AIチップを搭載した高性能サーバーを中国へ不正に迂回させたとして、中国電子機器企業のCEOら3人を起訴したと発表した。起訴状はMegaspeedが中国への先端AI技術流出に関与したと明記しており、議会で不正迂回の証拠はないと証言したNVIDIAのフアンCEOへの監視が一段と強まる可能性がある。Megaspeed側は9日、起訴されたCEOとの関係を否定した。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5",
+   "addedAt": "2026-12-09T21:06:51+00:00"
+  },
   {
    "id": "e57e32f7c1be",
    "date": "2026-12-08",
