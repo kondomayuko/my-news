@@ -1,6 +1,276 @@
 {
- "updatedAt": "2026-12-10T21:06:45+00:00",
+ "updatedAt": "2026-12-11T21:07:11+00:00",
  "items": [
+  {
+   "id": "a0beaac744c1",
+   "date": "2026-12-11",
+   "category": "ai",
+   "title": "OpenAI、新フラッグシップモデル「GPT-6.3 Astra」を公開　音声・動画理解と3倍の利用枠を提供",
+   "summary": "OpenAIはコーディングやビジュアル設計、専門業務向けの最新モデル「GPT-6.3 Astra」をChatGPT・Codex・APIで提供開始した。Terminal-Bench 4.1でGemini 4 NeonやClaude Fable 5.2を上回り、Fable比10分の1のコストを達成したとしている。API料金は入力8ドル・出力40ドル（100万トークン当たり）で据え置く一方、推論速度を25%向上させ、有料プランの利用枠を3倍に拡大した。",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "375c6a1a792e",
+   "date": "2026-12-11",
+   "category": "ai",
+   "title": "米カリフォルニア州知事、AI緊急停止権限や自己改善（RSI）上限の法制化へ大統領令に相当する行政命令",
+   "summary": "カリフォルニア州のニューサム知事は、高度なAIモデルの安全枠組みを強化する行政命令を発出した。州政府機関に対し、AIが自らより強力なモデルを開発する再帰的自己改善（RSI）の上限設定、緊急時のモデル停止プロトコル、独立監視体制、暗号化基準の強化に向けた準備を指示した。連邦レベルの規制が停滞する中、全米で最も厳格な州法（SB 53）をさらに拡充する動きとなる。",
+   "source": "Governor of California",
+   "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "5a54df0b74d0",
+   "date": "2026-12-11",
+   "category": "ai",
+   "title": "米ホワイトハウス、テック企業出資の独立AI安全評価機関の設立案を検討",
+   "summary": "米ホワイトハウスが、テック企業の資金拠出による独立したAI安全評価機関の設立案を検討しているとPOLITICOが報じた。スタンフォード大学フーバー研究所の学者や元外交官らがまとめた提言に基づき、安全なAI開発の基本ルール策定や、エンジニアによる最先端モデルの機密評価を行う構想だ。AIエージェントによるサイバー攻撃の高度化が米会計検査院（GAO）の報告書でも指摘される中、官民連携による監視強化を模索している。",
+   "source": "POLITICO",
+   "url": "https://www.politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "6335f4d77bbc",
+   "date": "2026-12-11",
+   "category": "world",
+   "title": "トランプ米大統領、プーチン露大統領がウクライナでの年末年始・正教クリスマス停戦と捕虜交換に合意と発表",
+   "summary": "トランプ米大統領はプーチン露大統領との電話会談後、ロシア側が12月31日〜1月2日と1月6日〜8日の2回にわたる一時停戦および来週の数千人規模の捕虜交換に合意したと明らかにした。プーチン氏は、米国土安全保障省が今月逮捕したロシア人記者の釈放もトランプ氏が約束したと主張している。ウクライナ側の公式確認はまだ出ておらず、過去の停戦合意をロシアが繰り返し破ってきた経緯から実効性が焦点となる。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/trump-putin-ukraine-ceasefie-a9045cb613a418bbf6c25db995bc9abc",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "fe98240d120c",
+   "date": "2026-12-11",
+   "category": "world",
+   "title": "キーウ中心部で車爆弾テロ、ウクライナ軍高官ら4人死亡　南東部のバス攻撃でも20人犠牲",
+   "summary": "ウクライナの首都キーウ中心部で車爆弾が爆発し、受勲歴のある軍司令官ら4人が死亡した。ロシア側は、開戦以降のロシア要人暗殺に対する「当然の報復」と称賛しており、ウクライナ治安当局は国内不安定化を狙ったテロとして捜査している。同日にはウクライナ南東部でロシア軍のミサイルがバスを直撃し20人が死亡するなど、民間人被害の急増に国連も警鐘を鳴らしている。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/russia-ukraine-war-kyiv-embassy-ballistic-missiles-78b77d819e3b19773f01337bd4335d73",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "316769fcca01",
+   "date": "2026-12-11",
+   "category": "world",
+   "title": "米上院、政府機関閉鎖を回避するつなぎ予算案を85対14で前進　来年3月19日まで延長",
+   "summary": "米上院は連邦政府閉鎖の期限を数時間後に控え、下院通過済みのつなぎ予算案の審議手続きを85対14の超党派賛成で可決し、最終採決へ道を開いた。大半の省庁予算を2027年3月19日まで現行水準で延長し、議会や退役軍人省など一部は通年予算を盛り込む。包括的な年末法案はイラン戦争の攻撃予算禁止を巡る与野党対立で頓挫しており、新議会への先送りとなった。",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "9f20747d5e33",
+   "date": "2026-12-11",
+   "category": "world",
+   "title": "ナイジェリアなど6カ国の出入国管理システムが侵害、世界の要人や著名人のパスポート情報が流出",
+   "summary": "セキュリティ研究者イートン・ズベア氏が、ナイジェリア・ザンビア・フィジー・エチオピア・スリランカ・ガーナの6カ国の出入国管理システムに侵入し数百万件の個人情報にアクセスできたと公表した。流出したとされる情報にはOpenAIのサム・アルトマンCEO、英国のヘンリー王子夫妻、ブレア・ジョンソン両元英首相らのパスポートが含まれるという。ナイジェリア政府は大規模侵害を認め、英国政府も緊急調査に乗り出した。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/nigeria-immigration-breach-a82c296bab52506a727f79530b0c07d3",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "7f36e643aa94",
+   "date": "2026-12-11",
+   "category": "tech",
+   "title": "小惑星ベンヌの試料からATPの核心となる三リン酸を初検出、日本の研究チーム主導　Nature Astronomy",
+   "summary": "NASAの探査機OSIRIS-RExが持ち帰った小惑星ベンヌの試料から、日本の研究者が主導する2チームが生命のエネルギー通貨ATPの中核をなす三リン酸やポリリン酸を地球外試料として初めて検出した。これまでの核酸塩基やアミノ酸の発見と合わせ、生命に不可欠な分子材料が誕生前の初期太陽系で自然に形成・広く分布していたことが裏付けられた。地球外生命探査への期待を大きく高める成果としてNature Astronomyに掲載された。",
+   "source": "NASA Science",
+   "url": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "585a7b2e745d",
+   "date": "2026-12-11",
+   "category": "tech",
+   "title": "米ジェファーソン研、ニオブスズ合金の超電導加速器で7.1MeVの連続加速に成功　従来記録の35倍",
+   "summary": "米エネルギー省ジェファーソン国立加速器施設は、内部にニオブスズ（Nb3Sn）合金の薄膜を施した小型超電導加速器モジュールで、4.3ケルビンの温度下において連続電子ビームを7.1MeVまで加速したとPhysical Review Lettersで発表した。従来の記録（約0.2MeV）の35倍超にあたり、従来の純ニオブ製より高温での動作が可能になる。冷却設備の簡素化・低コスト化により、半導体製造や医療用同位体生産、基礎物理学の次世代加速器への応用が期待される。",
+   "source": "Phys.org",
+   "url": "https://phys.org/news/2026-12-particle-simpler-cooling-future-machines.html",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "380a57fe4ea0",
+   "date": "2026-12-11",
+   "category": "tech",
+   "title": "米Caltech、がん遺伝子RAS変異を検知して腫瘍細胞だけ死滅させる人工タンパク質回路を開発",
+   "summary": "カリフォルニア工科大学（Caltech）の研究チームは、がんに最も多く見られるRAS遺伝子変異を検知したときだけ自己集合して細胞死を誘導する人工タンパク質回路を開発し、Science誌に発表した。mRNAで体内に投与でき、マウス実験では正常細胞を傷つけずに肝臓の腫瘍を消失させ、標的薬の課題である薬剤耐性も生じなかった。化学療法の副作用と分子標的薬の耐性という二大課題の克服に向けた新アプローチとなる。",
+   "source": "Caltech",
+   "url": "https://www.caltech.edu/about/news/new-cancer-therapeutic-system-detects-and-kills-tumor-cells",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "ed9a1409126a",
+   "date": "2026-12-11",
+   "category": "tech",
+   "title": "伸縮する半導体ハイドロゲルで高密度電子回路を作製、生体親和性の高い埋め込みデバイスへ　Science",
+   "summary": "中国の研究チームが、生体組織のように柔らかいハイドロゲル素材だけで半導体回路を高密度に形成する技術を開発し、Science誌に発表した。フォトリソグラフィー技術を用いて最小線幅800ナノメートル、1平方センチ当たり16万7000個のトランジスタを集積し、脳信号の増幅や低濃度の生体化学物質の検出に成功した。長期埋め込み型の医療センサーやブレイン・マシン・インターフェースの安全性向上につながる。",
+   "source": "C&EN",
+   "url": "https://cen.acs.org/materials/hydrogel-semiconductor-circuits-implantable-biosensor/104/web/2026/12",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "452dd403f2b2",
+   "date": "2026-12-11",
+   "category": "tech",
+   "title": "カナダ・マギル大、酵素不要で化学合成できる「ミニmRNA」を開発　個別化がんワクチンの製造を簡素化",
+   "summary": "マギル大学の研究チームは、従来の酵素反応や5'キャップ構造を必要とせず完全に化学合成できる小型RNA「ミニmRNA」プラットフォームを開発し、Nucleic Acids Research誌に発表した。ヒト細胞株での実験では一部の変異体が従来のキャップ付きmRNAを上回るタンパク質産生能力を示し、不要な自然免疫反応も抑えられた。患者ごとに多品種の配列を迅速に作る必要がある個別化がんワクチンの製造工程を大幅に簡素化する可能性がある。",
+   "source": "Phys.org",
+   "url": "https://phys.org/news/2026-12-mini-mrna-enzymes-personalized-cancer.html",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "cae27a30d7f7",
+   "date": "2026-12-11",
+   "category": "tech",
+   "title": "ロケット技術応用のデータセンター冷却新興Karman Industries、3.2億ドル調達で評価額16億ドルに",
+   "summary": "ロケットエンジンのターボ機械技術を応用したヒートポンプを手掛けるKarman Industriesが、3.2億ドルを調達し評価額16億ドルに達した。水を使わず超臨界二酸化炭素を冷媒とする10MW級の熱処理ユニット（HPU）により、従来のチラー5台を代替しつつ消費電力を10%削減、設置面積を80%縮小できるという。NVIDIAの600kW級「Rubin Ultra」ラックなど超高密度AIサーバーの排熱課題に応える技術として注目されている。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "936afef992d2",
+   "date": "2026-12-11",
+   "category": "economy",
+   "title": "原油相場が約6%急落、4カ月ぶり安値　米下院のイラン決議とイスラエル政権交代で緊張緩和観測",
+   "summary": "11日の国際原油市場でブレント原油先物が6%安の1バレル84.77ドル、WTI原油先物が5.8%安の77.20ドルへ急落し、4カ月ぶりの安値を付けた。米下院がイランとの敵対行為停止決議を可決したほか、イスラエルでネタニヤフ首相が退陣し比較的穏健とされるアイゼンコット新政権が発足したことで、中東紛争の沈静化期待が広がった。3月以降続いてきた供給懸念による高止まりに一服感が出ている。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "f93becede667",
+   "date": "2026-12-11",
+   "category": "economy",
+   "title": "IEA、2027年の世界原油供給見通しを日量130万バレル下方修正　ホルムズ海峡や露製油所への攻撃響く",
+   "summary": "国際エネルギー機関（IEA）は月報で、2027年の世界原油供給見通しを日量130万バレル引き下げ1億690万バレルとした。ホルムズ海峡でのタンカー攻撃激化やウクライナのドローン攻撃によるロシア製油所の稼働低下で、11月の世界供給量は前月比230万バレル減の1億310万バレルへ落ち込んだ。先月まで見込んでいた供給過剰への転換シナリオが揺らぎ、OPECプラスの生産目標不在も不透明感を強めている。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "40e6dea7754a",
+   "date": "2026-12-11",
+   "category": "economy",
+   "title": "米株が小反発し世界同時株安に一服感、原油急落とAI関連株の持ち直し支え　FRB高官は追加利上げ警戒",
+   "summary": "11日の米株式市場は、前日の約3%急落からS&P500種とナスダック総合が反発し、アジア・欧州へ波及した世界同時株安にひとまず歯止めがかかった。原油価格の急落と半導体・AIデータセンター関連株の持ち直しが相場を支えた。一方、シカゴ連銀のグールズビー総裁は同日、インフレが悪化すればFRBはより積極的な利上げが必要になる可能性があると警告しており、金融引き締めへの警戒感は根強い。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/stocks-markets-inflation-nvidia-oil-rates-c7c4583ff8491399ed73805531756146",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "a9acfbb5d780",
+   "date": "2026-12-11",
+   "category": "economy",
+   "title": "日経平均が3.76%急落し5万7564円、円相場は一時161円72銭へ下落　片山財務相が口先介入",
+   "summary": "11日の東京市場で日経平均株価は前日比2249円（3.76%）安の5万7564円61銭と急落し、前日の米株安やAIデータセンター建設減速懸念が直撃した。外国為替市場ではFRBの利上げとタカ派姿勢を受けて円が一時1ドル161円72銭まで下落し、夏以来の円安水準に接近した。片山さつき財務相と三村淳財務官は行き過ぎた動きに対し「必要なら躊躇なく断固たる措置を取る」と口先介入を行った。",
+   "source": "The Japan Times",
+   "url": "https://www.japantimes.co.jp/business/2026/12/11/markets/yen-nikkei-markets/",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "168429ed9865",
+   "date": "2026-12-11",
+   "category": "economy",
+   "title": "日銀、来週の決定会合で政策金利を1.5%へ引き上げへ　年3回の利上げは37年ぶり",
+   "summary": "日本銀行が12月17〜18日の金融政策決定会合で、政策金利を現行の1.25%程度から1.5%へ引き上げる方向で議論する見通しだとNHKが報じた。円安による食料品・エネルギー価格の上昇や企業物価の加速を受け、緩和的な金融環境が物価押し上げ要因になっていると判断している模様だ。6月・9月に続く利上げが実現すれば、1年間で3回の利上げは37年ぶりとなる。",
+   "source": "NHK World-Japan",
+   "url": "https://www3.nhk.or.jp/nhkworld/news/20261211de90452/",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "4680d4408195",
+   "date": "2026-12-11",
+   "category": "economy",
+   "title": "JTと米アルトリア、英インペリアル・ブランズに5兆円超の共同買収提案を計画",
+   "summary": "日本たばこ産業（JT）と米たばこ大手のアルトリア・グループが、英インペリアル・ブランズ（時価総額約265億ポンド＝約5.5兆円）に対し年内にも共同で買収提案を行う方針だと日経アジアなどが報じた。JTが米国事業、アルトリアが欧州事業を引き継ぐ地域分割を想定しており、財務負担の軽減と各国の独占禁止法抵触の回避を狙う。英国の買収ルール上、アルトリアは12月24日までに正式提案か撤退かを判断する必要がある。",
+   "source": "Reuters",
+   "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-plan-joint-takeover-bid-for-uks-imperial-brands-nikkei-asia-reports-5081998",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "b4f04b9319da",
+   "date": "2026-12-11",
+   "category": "economy",
+   "title": "独フォルクスワーゲン、ドレスデン工場を車載半導体R&D拠点へ転換　独自チップ「Lambda 51°」を共同開発",
+   "summary": "独フォルクスワーゲン・グループは、複数の国際テクノロジー企業と共同で次世代ソフトウェア定義車両（SDV）向けの独自SoCファミリー「Lambda 51°」を開発すると発表した。2025年末に自動車生産を終了したドレスデンの「透明工場」を半導体イノベーション拠点へ転換し、運転支援やインフォテインメント、車載AI向けチップを2030年代前半の車両へ搭載する計画だ。標準チップ依存から脱却し、自社ソフトウェアに最適化した供給網を構築する。",
+   "source": "Volkswagen Group",
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "2428f0133924",
+   "date": "2026-12-10",
+   "category": "ai",
+   "title": "NVIDIA、地域クラウド向けAIシステムの販売をリース方式へ転換　対中不正転売を防止",
+   "summary": "NVIDIAのジェンスン・ファンCEOは米下院情報委員会向けの書面証言で、地域クラウド事業者に供給するAIシステムの所有権をNVIDIAが保持し続ける新方針を明らかにした。次世代「Vera Rubin」世代から適用し、物理検査やエンドユーザー開示を義務付けて稼働場所と利用者を把握する。シンガポール系Megaspeedを巡る中国へのチップ迂回疑惑を受けた措置で、AIインフラの資金調達モデルにも影響を与えそうだ。",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "84b41e3b58a6",
+   "date": "2026-12-10",
+   "category": "ai",
+   "title": "Anthropic、自律型業務エージェント「Claude Duet」を150カ国以上で一般公開",
+   "summary": "Anthropicは自律的に業務を進めるスタンドアロンアプリ「Claude Duet」の研究プレビューを終了し、待機リストなしで150カ国以上の有料プラン向けに公開した（欧州経済領域・英国・スイスは今後対応）。標準でClaude Opus 5.5を搭載し、クラウド上の専用PCとブラウザを使ってメールや予定表を監視し、朝のブリーフィング配信や資料作成を指示前に着手する。送信や決済など重要な操作は利用者の承認を求める設計とした。",
+   "source": "Anthropic",
+   "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "fbc0e010d416",
+   "date": "2026-12-10",
+   "category": "ai",
+   "title": "OpenAI、GPT-6.2 Astraがクライオ電顕データから分子構造を専門家水準で再構築と発表",
+   "summary": "OpenAIは、GPT-6.2 Astraがクライオ電子顕微鏡（cryo-EM）の生データから生体分子の密度マップと原子モデルを再構築し、専門家に匹敵する精度を示したと発表した。RELIONやCootといった専用ソフトに頼らず独自に解析コードを書いて処理し、通常数週間かかる解析作業の大幅短縮につながるという。創薬研究におけるAIエージェントの実用性を測る新ベンチマーク「CryoAnalysisBench」も同時に公開した。",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "e43ba28f5d88",
+   "date": "2026-12-10",
+   "category": "ai",
+   "title": "金融AIのRogo、4億ドル調達で評価額37.5億ドルに　ARRは1億ドル突破",
+   "summary": "投資銀行や資産運用会社向けにAI分析ツールを提供するRogoが、シリーズEで4億ドルを調達し評価額が37.5億ドルに達した。Bessemer Venture PartnersとGeneral Catalystが共同主導し、今年4月の20億ドル評価から8カ月でほぼ倍増した。契約ベースの年間経常収益（ARR）は1月から約6倍に拡大して1億ドルを超え、世界の大手投資銀行や野村など500社以上が導入している。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "9bf74660a4a4",
+   "date": "2026-12-10",
+   "category": "ai",
+   "title": "仏マクロン大統領、Mistral AIを「欧州唯一の最先端AI候補」と位置付け欧州全体の資金支援を要請",
+   "summary": "フランスのマクロン大統領はパリ陸軍大学校150周年記念演説で、AIやドローンを軸とした軍の大規模改革と欧州防衛産業の連携を訴えた。その中でMistral AIを「欧州の公共財」かつ米中勢に対抗できる欧州唯一のフロンティアAI企業と強調し、欧州全体で資金と市場を保証すべきだと呼びかけた。来春の退任を控え、欧州の戦略的自律性をAIと防衛の両面で定着させる狙いがある。",
+   "source": "POLITICO Europe",
+   "url": "https://www.politico.eu/article/france-emmanuel-macron-calls-for-massive-ai-military-investments-to-prepare-for-new-age-of-war/",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "05e29f788fd7",
+   "date": "2026-12-10",
+   "category": "world",
+   "title": "米下院、イランとの敵対行為停止をトランプ政権に求める戦争権限決議を213対208で可決",
+   "summary": "米下院は、議会承認なしに続く対イラン軍事行動からの米軍撤収をトランプ大統領に求める戦争権限決議（H. Con. Res. 126）を213対208で可決した。共和党議員4人が民主党全員に同調し、9カ月超に及ぶ紛争に対する下院の反対決議は4回目となる。決議に法的拘束力はないが、来年1月に上下両院の多数派を握る民主党は攻撃作戦向け予算の遮断も辞さない構えを示している。",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "d961f458a662",
+   "date": "2026-12-10",
+   "category": "world",
+   "title": "米FBIの採用ポータルがサイバー攻撃で少なくとも10万人分の個人情報流出、判事やホワイトハウス職員も対象",
+   "summary": "米下院司法委員会のラスキン民主党筆頭理事は、今年9月にハッカー集団ShinyHuntersがFBIの採用ポータルを侵害し、ホワイトハウス職員や連邦判事、議会スタッフら少なくとも10万人分の個人情報が流出したと明らかにした。さらに11月には全米犯罪情報センター（NCIC）でも未公表の侵害があったと指摘し、パテルFBI長官の議会証言を要求した。国の安全保障クリアランス関連情報が含まれていたとされ、管理体制の重大な不備が問われている。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/fbi-patel-raskin-hacks-judges-white-house-31d4928946ef330d921821cd1aee542a",
+   "addedAt": "2026-12-11T21:07:11+00:00"
+  },
   {
    "id": "e988c2266d7e",
    "date": "2026-12-10",
