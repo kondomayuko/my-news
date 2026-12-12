@@ -1,6 +1,236 @@
 {
- "updatedAt": "2026-12-11T21:07:11+00:00",
+ "updatedAt": "2026-12-12T21:07:46+00:00",
  "items": [
+  {
+   "id": "fccbd6100d87",
+   "date": "2026-12-13",
+   "category": "economy",
+   "title": "高市首相、G20に合わせEUフォンデアライエン委員長と会談へ　域内EV優遇措置を念頭に協議調整",
+   "summary": "高市首相は米国で開かれるG20サミットに合わせ、EU（欧州連合）のフォンデアライエン欧州委員長と会談する見通しとなった。EUが検討している域内生産の電気自動車（EV）に対する優遇措置を念頭に、日本車メーカーへの影響を踏まえた双方の協議開始を調整している。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90688",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "133541a06ad0",
+   "date": "2026-12-12",
+   "category": "ai",
+   "title": "OpenAI、内部AIモデルによるabc予想・拡張リーマン予想などの証明論文12本をGitHubで公開",
+   "summary": "OpenAIは12日、非公開の内部モデルが生成した数学論文12本を公式リポジトリ「openai/math」に追加した。abc予想、シャンウェルの予想、デデキント・ゼータ関数の拡張リーマン予想（有理数体の場合はリーマン予想に該当）などの証明を主張している。同社は「生の研究データ」と位置付け、Lean形式化が済んでいない結果には誤りがあり得るとして数学界の独立検証に委ねている。",
+   "source": "OpenAI (GitHub)",
+   "url": "https://github.com/openai/math/blob/main/history.md",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "05024ae7b955",
+   "date": "2026-12-12",
+   "category": "ai",
+   "title": "ファーウェイ、AIチップ「Ascend」の2026年出荷が100万個突破　今後5年で10倍増を見込む",
+   "summary": "ファーウェイの徐直軍（エリック・シュー）輪番会長は、2026年の自社AIチップ「Ascend」の出荷数が当初予想を上回り100万個を超えたと公表した。今後5年間で売上を10倍に拡大する見通しを示し、2026年の全社売上高も過去最高の1兆元（約1500億ドル）超を見込む。米国の輸出規制が続く中、中国国内でNVIDIA製品の代替基盤として急速に規模を拡大している。",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "cb5783bbb64e",
+   "date": "2026-12-12",
+   "category": "world",
+   "title": "トランプ米大統領、つなぎ予算案に署名し政府機関閉鎖を回避　来年3月19日まで延長",
+   "summary": "トランプ米大統領は12日、大半の連邦政府機関の予算を2027年3月19日まで延長するつなぎ予算案に署名し、政府機関閉鎖を正式に回避した。上院が11日夜に82対14で可決したもので、来年1月に民主党が上下両院の多数派を握る新議会のもとで改めて予算協議が本格化する見通し。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "1038df1e83ad",
+   "date": "2026-12-12",
+   "category": "world",
+   "title": "ドイツ各地で数千人が反極右デモ、ザクセン＝アンハルト州でのAfD初州首相選出に抗議",
+   "summary": "ドイツ東部ザクセン＝アンハルト州議会で極右政党「ドイツのための選択肢（AfD）」のウルリヒ・ジークムント氏が戦後初の極右州首相に選出されたことを受け、12日にドイツ各地で数千人規模の抗議デモが行われた。秘密投票で他党議員少なくとも5人が造反してAfD候補を支持した経緯もあり、政党や経済界に対しAfDとの決別を求める動きが強まっている。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/germany-far-right-protest-7a53963f844d105eb76e0456f21bbc5d",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "241adae25a3e",
+   "date": "2026-12-12",
+   "category": "world",
+   "title": "イエメン北部のフーシ派拘置施設への空爆、死者57人に拡大　ガザでもイスラエル軍攻撃続く",
+   "summary": "イエメン北部で親イラン武装組織フーシ派が運営する拘置施設への11日の空爆による死者が少なくとも57人に達したと、フーシ派保健当局が12日に発表した。パレスチナ自治区ガザでもイスラエル軍の空爆が続いてパレスチナ代表バスケットボール選手ら少なくとも10人が死亡し、中東各地で緊張が高まっている。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/mideast-december-12-2026-605b5a05d0d54e8ab7e312193ff87972",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "4b56ca739966",
+   "date": "2026-12-12",
+   "category": "world",
+   "title": "ゼレンスキー大統領、トランプ米大統領にウクライナ訪問を改めて要請　年末年始の停戦合意受け",
+   "summary": "ウクライナのゼレンスキー大統領は12日、トランプ米大統領がロシアのプーチン大統領と年末年始・正教クリスマスの短期停戦および来週の数千人規模の捕虜交換で合意したと発表したことを受け、トランプ氏のウクライナ訪問を改めて要請した。「ウクライナ国民が本当に何を考えているのか直接見て聞いてほしい」とSNSで訴えている。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/russia-ukraine-war-trump-putin-zelenskyy-d7ecc72e5c3a384ca8af2275cf22151d",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "68e40a3a5470",
+   "date": "2026-12-12",
+   "category": "world",
+   "title": "米ミルウォーキーのモスクで武装男が銃撃、警備員1人死亡・1人負傷　容疑者は現場で射殺",
+   "summary": "米ウィスコンシン州ミルウォーキーのイスラム教礼拝所（モスク）前で11日、鉤十字を付けた防弾チョッキ姿の19歳男が銃を乱射し、21歳の警備員1人が死亡、1人が負傷した。容疑者は居合わせた武装市民に射殺され、警察はイスラム教徒を狙った標的型襲撃と断定。モスク側は12日に礼拝と食料支援を再開し、恐怖に屈しない姿勢を示した。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/mosque-milwaukee-gunman-attack-killing-cair-3eafc6c93d83aa463b01d92f7d2e2edf",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "b68d43dbded9",
+   "date": "2026-12-12",
+   "category": "tech",
+   "title": "米議会、ホワイトハウスの連邦科学助成改革案の凍結を来年3月まで延長　Nature",
+   "summary": "米議会が11日に可決したつなぎ予算案に、ホワイトハウス行政管理予算局（OMB）が提案した連邦研究助成の抜本改革案の凍結を2027年3月19日まで延長する条項が盛り込まれた。同案は政治任用者に助成決定権を与え、査読の比重を下げて国際共同研究を制限する内容で、科学界からは安堵の声が上がっている。",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/d41586-026-04068-x",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "615ebd96dfc0",
+   "date": "2026-12-12",
+   "category": "tech",
+   "title": "CERNのATLAS実験、ヒッグス粒子がミューオン対に崩壊する超希少現象の最も強い証拠（4.3σ）を観測",
+   "summary": "欧州合同原子核研究機関（CERN）のATLAS実験チームは、大型ハドロン衝突型加速器（LHC）の2015〜2018年および2022〜2026年の全データを解析し、約5000回に1回しか起きないヒッグス粒子のミューオン対崩壊（H→μμ）について統計的有意性4.3σの最も強い証拠を得たと発表した。軽い第2世代フェルミオンへの質量付与機構を直接検証する重要な一歩となる。",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "dcf3fbe2b999",
+   "date": "2026-12-12",
+   "category": "tech",
+   "title": "米UMassアマースト校、原子振動の乱れで強度を保ったまま熱を遮断する難燃性プラスチックを開発",
+   "summary": "米マサチューセッツ大学アマースト校の研究チームは、気泡を混ぜずに原子レベルの振動を乱すことで熱伝導を抑え、強度と柔軟性を維持したまま高い断熱性と難燃性を備えるプラスチックの設計手法を開発した。宇宙服や宇宙機の熱防護材、省エネ建材などへの応用が期待される。",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "55794427b0c7",
+   "date": "2026-12-12",
+   "category": "tech",
+   "title": "米ジョンズ・ホプキンス大、肺がん内の細菌とビタミンB2代謝物で免疫細胞「MAIT」を活性化する新手法を発見",
+   "summary": "米ジョンズ・ホプキンス大学の研究チームは、肺腫瘍内に存在する細菌とビタミンB2由来の代謝物を組み合わせることで、抗原提示細胞表面のMR1タンパク質を増やし、自然免疫系の特殊なT細胞（MAIT細胞）をがん攻撃へ活性化できることを前臨床研究（PNAS掲載）で示した。個別化治療に依存しない汎用的ながん免疫療法につながる可能性がある。",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "a32acec3c215",
+   "date": "2026-12-12",
+   "category": "economy",
+   "title": "トランプ米大統領、来週のG20サミットでベトナムと貿易協定に署名へ　インドとも合意接近",
+   "summary": "米ホワイトハウス高官は12日、トランプ米大統領が来週フロリダ州マイアミ近郊で開かれるG20首脳会議に合わせてベトナムのトー・ラム国家主席と貿易協定に署名すると明らかにした。インドのモディ首相とも実質合意の発表に近づく一方、中国の習近平国家主席との今年4回目の首脳会談では米中関係の新たな発表は見込まれていない。",
+   "source": "Reuters",
+   "url": "https://www.streetinsider.com/Reuters/Trump+to+sign+trade+deal+with+Vietnam+during+G20+summit%2C+White+House+says/27468679.html",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "caeaeaed601b",
+   "date": "2026-12-12",
+   "category": "economy",
+   "title": "中国商務省、GMなど米自動車大手を呼び出し警告　米国の中国製コネクテッドカー規制法案に反発",
+   "summary": "中国商務省は12日、中国製コネクテッドカーを2042年まで事実上米国市場から締め出す米議会法案に強く反発し、ゼネラルモーターズ（GM）など米自動車メーカーを呼び出して説明を求め、必要に応じ対抗措置を取ると警告した。同法案は米下院を全会一致で通過した一方、上院ではランド・ポール議員が迅速採決を阻止している。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "4efeb005ea6d",
+   "date": "2026-12-12",
+   "category": "economy",
+   "title": "米USTR、メキシコの製造業慣行を「不合理」と認定　通商法301条に基づく対抗措置を示唆",
+   "summary": "米通商代表部（USTR）は、メキシコが補助金や輸出向け税優遇、非市場経済国からの部材調達などを通じて製造業の「構造的な過剰生産能力」を助長しており、米通商法301条の対象となる不合理な慣行に当たると認定した。自動車・金属への232条関税引き下げと301条関税の免除を求めるメキシコ側との暫定貿易交渉が難航する恐れがある。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/us-calls-mexicos-manufacturing-practices-unreasonable.html",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "1957177ecb90",
+   "date": "2026-12-12",
+   "category": "economy",
+   "title": "円相場が161円台で推移、来週の日銀利上げ観測でも為替介入リスク高まる　米大手ストラテジスト指摘",
+   "summary": "ニューヨーク市場で円相場が1ドル＝161円39銭付近まで下落し、過去7週のうち6週で円安が進行した。来週の日銀会合での利上げが見込まれる一方、FRBも2027年の追加利上げ姿勢を示しており、ゴールドマン・サックスやエバコアISIなどのストラテジストは今年初めに続く日米協調介入を含む為替介入リスクが高まっていると警鐘を鳴らしている。",
+   "source": "The Japan Times",
+   "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "8b114abe5236",
+   "date": "2026-12-12",
+   "category": "economy",
+   "title": "米アポロと欧CVC、英航空宇宙大手メルローズの機体構造部門の買収を検討　英FT報道",
+   "summary": "米投資ファンドのアポロと欧州のCVCが、エアバスやボーイング、F-35戦闘機向けに翼や胴体を供給する英航空宇宙・防衛大手メルローズ・インダストリーズの機体構造部門の買収をそれぞれ検討していると英FTが報じた。同社には今週、米アドベントとベインキャピタル連合が87.9億ポンド（約114億ドル）の買収案を示したばかりで、割安な英FTSE100企業を巡る争奪戦が広がっている。",
+   "source": "Reuters",
+   "url": "https://live.euronext.com/en/financial-news/apollo-cvc-eye-bids-melrose-unit-ft-reports",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "34019ad79910",
+   "date": "2026-12-11",
+   "category": "ai",
+   "title": "Google DeepMind、電力網の混雑をミリ秒単位で解消するAIモデル「CANOS-PST」「CANOS-Switch」を発表",
+   "summary": "Google DeepMindは、送電網のボトルネックをミリ秒単位で最適制御する機械学習モデル「CANOS-PST」および「CANOS-Switch」を発表した。米国で2025年に170億ドル超、欧州で2024年に89億ユーロに達した電力網混雑コストを、発電量の削減に頼らず送電ルートの切り替えで抑える手法で、シミュレーションでは送電線の過負荷をそれぞれ31%・21%削減した。",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "28217ca8c0a8",
+   "date": "2026-12-11",
+   "category": "ai",
+   "title": "米メリーランド州知事、AI駆使のサイバー攻撃を受け非常事態宣言　失業保険システムが停止",
+   "summary": "米メリーランド州のウェス・ムーア知事は11日、AIを悪用した一連のサイバー攻撃を受け、米国の州として初めて非常事態を宣言した。州の失業保険システム「BEACON」は住民データ保護のため一時停止されており、非常事態宣言により州兵サイバー部隊の動員や規制の迅速な調整を可能にし、公共インフラの防御強化を急ぐ。",
+   "source": "Office of Governor Wes Moore",
+   "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "6dad28446962",
+   "date": "2026-12-11",
+   "category": "world",
+   "title": "高市首相、今後5年間の防衛・関連費を計90兆円規模に引き上げる計画を発表　現行比約5割増",
+   "summary": "高市早苗首相は11日、今後5年間の防衛費を現行計画比約5割増の66.3兆円（約4110億ドル）、防衛産業基盤の強化など関連経費を含めた総額を90兆円（約5580億ドル）とする過去最大規模の計画を発表した。最終年度の2031年度には対GDP比約3%に達する見通しで、米国務省報道官も「心強い」と歓迎の意を示した。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/japan-takaichi-defense-spending-9ce8b2905c498fc68658a61d1d71f442",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "f40af26c734c",
+   "date": "2026-12-11",
+   "category": "world",
+   "title": "トランプ米大統領、イスラエルのアイゼンコット新首相をホワイトハウスへ招待　関係修復へ",
+   "summary": "トランプ米大統領は11日、ネタニヤフ前首相に代わって発足したイスラエルのガディ・アイゼンコット新首相と電話会談し、ホワイトハウスでの首脳会談に招待した。ネタニヤフ政権下で軋轢が生じていた米イスラエル関係の修復を図る動きで、イラン対応やガザ情勢が主要議題となる見通し。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/eisenkot-knesset-israel-netanyahu-gaza-iran-hamas-98f50807e9e2bd59c347516d4854ce88",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "7947132cacf0",
+   "date": "2026-12-11",
+   "category": "tech",
+   "title": "米CISA、開発ツール「Vite」の重大な任意コード実行脆弱性（CVE-2026-140097）を悪用確認済みリストに追加",
+   "summary": "米サイバーセキュリティ・インフラセキュリティ庁（CISA）は11日、Web開発ツール「Vite」に存在する認証不要の任意コード実行脆弱性（CVE-2026-140097、CVSS 9.1）を悪用確認済み脆弱性（KEV）カタログに追加した。ネットワークに露出した開発サーバーが標的となる恐れがあり、連邦機関に対し12月14日までの修正適用を義務付けた。",
+   "source": "CISA",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "21edf935ab9d",
+   "date": "2026-12-11",
+   "category": "tech",
+   "title": "Cloudflare、ブラウザのP-256規制に先駆け1億件超の証明書をP-384へ一斉再発行",
+   "summary": "Cloudflareは11日、AIにより古典暗号の新たな数学的弱点が発見されたことを受けてWindowsが2027年2月23日、ChromeやAppleなどが同3月15日からP-256認証局鍵の証明書を拒否する方針に対応し、管理する1億件超の証明書を2027年1月15日までにP-384へ一斉再発行すると発表した。2027年初頭の耐量子暗号（PQC）証明書移行に向けた橋渡しとなる。",
+   "source": "Cloudflare Blog",
+   "url": "https://blog.cloudflare.com/pq-your-domain/",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
   {
    "id": "a0beaac744c1",
    "date": "2026-12-11",
@@ -200,6 +430,66 @@
    "source": "Volkswagen Group",
    "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911",
    "addedAt": "2026-12-11T21:07:11+00:00"
+  },
+  {
+   "id": "4377941bd656",
+   "date": "2026-12-10",
+   "category": "ai",
+   "title": "Anthropic経済チームがAI加速を分析、219シナリオの大半で2028年末までに最優秀人類を大きく凌駕",
+   "summary": "Anthropicの経済学チームと外部研究者らは、AIが次世代AIの研究開発を自動化する再帰的自己改善を219のシナリオで試算した研究論文を公開した。Claudeがすでに同社の能力開発ペースを約2倍に加速させていると推計し、意図的な減速措置がなければ2028年末までに大半の知的業務で最優秀の人類を大きく上回る可能性が五分以上あると指摘している。",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "f46d3b2f2a8e",
+   "date": "2026-12-10",
+   "category": "ai",
+   "title": "独Black Forest Labs、スイスETH発のロボット新興Mimic Roboticsを1億ドル超規模で買収",
+   "summary": "画像生成AI「FLUX」を手掛ける独Black Forest Labsが、ETHチューリッヒ発のロボット企業Mimic Roboticsを1億ドル超（9桁ドル規模）で買収した。欧州のロボット新興企業買収として過去最大級で、60人超のチームを「Black Forest Labs Robotics」部門に統合し、画像・動画からロボット制御までを貫く統一ワールドモデルと工場向けロボット導入を一体で進める。",
+   "source": "Tech.eu",
+   "url": "https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "d6ec0d730826",
+   "date": "2026-12-10",
+   "category": "ai",
+   "title": "Google、Gentle Monster・Warby Parkerと組んだGemini搭載AIグラスを一般発売",
+   "summary": "Googleはサムスンと共同開発したGemini搭載スマートグラスを、Gentle MonsterおよびWarby Parkerのオンライン・実店舗で一般発売した（395〜449ドルから、米韓展開）。12MPカメラとオープンイヤースピーカーを備え、70言語超のリアルタイム翻訳やGoogleマップの音声ナビなどをハンズフリーで利用でき、日常デバイスへのGemini浸透が本格化する。",
+   "source": "Google Blog",
+   "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "510f3e3c7696",
+   "date": "2026-12-10",
+   "category": "ai",
+   "title": "MetaとNVIDIA、TorchTitanによる「Muse Spark Open」事前学習をVera Rubin NVL72で4倍高速化",
+   "summary": "MetaのPyTorchチームとNVIDIAは、オープンソースの学習基盤「TorchTitan」を次世代ラック規模システム「Vera Rubin NVL72」向けに共同最適化し、「Muse Spark Open」モデルの事前学習ワークロードで初期のGB300 NVL72比4倍の高速化を達成したと発表した。最適化コードはPyTorchとTorchTitanの上流に還元され、オープンモデル開発者が最先端ハードウェアの性能を引き出しやすくなる。",
+   "source": "PyTorch Blog",
+   "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "96a93cf053e7",
+   "date": "2026-12-10",
+   "category": "tech",
+   "title": "中国・北京の商用光ファイバー網で442kmの量子鍵配送ネットワーク実証、中継器なし理論限界を突破　Nature Photonics",
+   "summary": "中国の研究チームが北京市内の敷設済み商用光ファイバー網を用い、独立した3ユーザー間を最大442kmで同時接続する位相コヒーレント量子鍵配送（QKD）ネットワークを実証し、中継器なしのネットワーク容量限界を突破した（Nature Photonics掲載）。各ノードに周波数基準を備える手法で、量子インターネットの都市間展開に向けた実用性を高めた。",
+   "source": "Nature Photonics",
+   "url": "https://www.nature.com/articles/s41566-026-02060-5",
+   "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "595f54e179e6",
+   "date": "2026-12-10",
+   "category": "tech",
+   "title": "英Universal Quantum、京セラ・産総研とのNEDO支援量子チップ実装プロジェクトに参画",
+   "summary": "英量子コンピュータ企業Universal Quantumは、NEDOが支援する日本の先進パッケージング・プロジェクトに採択され、京セラおよび産業技術総合研究所のG-QuATと協業すると発表した。同社は量子プロセッサ（QPU）を供給し、数千量子ビット規模の接続で課題となる配線・ノイズ・発熱を抑える次世代パッケージングおよびインターポーザ技術を共同開発する。",
+   "source": "Universal Quantum",
+   "url": "https://universalquantum.com/knowledge-hub/universal-quantum-selected-for-government-backed-program-in-japan-to-make-scalable-quantum-computing-a-reality",
+   "addedAt": "2026-12-12T21:07:46+00:00"
   },
   {
    "id": "2428f0133924",
