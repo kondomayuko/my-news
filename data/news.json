@@ -1,6 +1,276 @@
 {
- "updatedAt": "2026-12-13T21:07:01+00:00",
+ "updatedAt": "2026-12-14T21:06:29+00:00",
  "items": [
+  {
+   "id": "a05cb07b4c06",
+   "date": "2026-12-14",
+   "category": "ai",
+   "title": "OpenAI、話しかけるだけでPCを操作する新インターフェース「Skydive」を公開",
+   "summary": "OpenAIは音声や文字の指示で画面を見ながらクリック・入力・アプリ操作を代行する「Skydive」をmacOS版ChatGPTデスクトップアプリで提供開始した。従来のChatGPTのコンピューター操作機能より10倍以上速いとし、GPT-6系モデルの操作精度・速度向上が基盤。まずEEA・英国・スイスを除くProユーザーと全Business Premiumユーザー向けで、Windows対応も予定。",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/meet-skydive/",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "c01dd290b3d6",
+   "date": "2026-12-14",
+   "category": "ai",
+   "title": "米ホーリー上院議員、AIチップ・技術の対中輸出を全面禁止する「No AI Chips to China Act」を提出",
+   "summary": "法案はチップを含むAI技術・知的財産の中国への輸出・迂回、中国AIへのデータセンターサービス提供、米企業による中国でのAI研究、米国人による中国AI開発への投資を禁じる内容。NVIDIA製チップがシンガポールのMegaspeed経由で中国に流れたとされる問題を受けたもので、同氏は「過去最強のチップ規制」と位置づける。",
+   "source": "U.S. Senate (Hawley)",
+   "url": "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "12aff45f86ac",
+   "date": "2026-12-14",
+   "category": "ai",
+   "title": "豪アルバニージー首相、G20の場でAnthropic・OpenAI・GoogleのCEOと会談　AIサイバー攻撃対策で協力要請",
+   "summary": "豪州ではウールワースやNAB、オーストラリア郵便などが相次ぎAIを使ったとみられるサイバー攻撃を受けており、首相は3社トップに豪通信電子局（ASD）のフロンティアモデル活用への支援を求め「人間が制御を保つべき」と強調した。OpenAIのアルトマン氏は自社モデルと一連の攻撃を結びつける証拠は見つかっていないとの声明を出した。",
+   "source": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "9da93871f847",
+   "date": "2026-12-14",
+   "category": "ai",
+   "title": "中国DeepSeek、エージェント性能を強化した「V4.1-Flash-1214」をMITライセンスで公開",
+   "summary": "並列ツール呼び出しで作業完了までの時間を大幅に短縮し、PCの画面を読んで操作するコンピューター操作機能も強化した。Terminal-Bench 4.1で61.1と前版の39.2から大きく向上し、数倍規模のオープンモデルに匹敵するとする一方、最先端の商用モデルとは差が残ると認めた。NVIDIAとファーウェイのAscend 950DTの双方で学習したという。",
+   "source": "DeepSeek",
+   "url": "https://api-docs.deepseek.com/news/news261214/",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "ee13099a0e38",
+   "date": "2026-12-14",
+   "category": "ai",
+   "title": "韓国政府、国産AIによる無料の国民向けサービス「みんなのAI」を15日開始",
+   "summary": "科学技術情報通信省はSKテレコム、KT、カカオと組み、国産モデルを使ったAIアシスタントを15日から無料提供すると発表した。アプリやウェブに加え電話・メッセージ・テレビでも使え、KTX予約や証明書発行、公共給付の案内・申請まで支援する。2027年予算で約2500億ウォンを計上し、ChatGPTなど海外勢への対抗を狙う。",
+   "source": "Reuters",
+   "url": "https://www.investing.com/news/stock-market-news/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals-5084366",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "3e56e12bb5cf",
+   "date": "2026-12-14",
+   "category": "ai",
+   "title": "Vite脆弱性を突く新たなバックドア、Claude Code・Codex・Gemini CLIなどAIコーディングツールの認証情報を窃取",
+   "summary": "開発ツールViteの重大脆弱性CVE-2026-140097（CVSS 9.1）を悪用し、外部公開された開発サーバーに隠しエンドポイントを仕込む新たな攻撃キットが確認された。Claude CodeやOpenAI Codex、Antigravity、Gemini CLIのログイン情報を優先的に盗む。修正版は11月から提供済みで、更新と認証情報の再発行が推奨されている。",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "bc99421aa7f5",
+   "date": "2026-12-14",
+   "category": "ai",
+   "title": "Anthropic株が上場来高値を更新、ウォール街各社が一斉に強気の目標株価",
+   "summary": "11月に上場したAnthropic株は、モルガン・スタンレーが目標株価175ドルを示すなど大手証券の新規カバレッジが相次ぎ、一時130ドル近辺まで上昇して最高値を更新した。公開価格は83ドルで、上場直後に一時73ドル台まで下落した後、MSCI指数やナスダック100への採用決定もあり急回復している。",
+   "source": "Investopedia",
+   "url": "https://www.investopedia.com/anthropic-stock-jumps-to-record-levels-amid-flurry-of-wall-street-analysts-reports-ant-12378185",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "8aea53cf8125",
+   "date": "2026-12-14",
+   "category": "world",
+   "title": "G20首脳会議が米マイアミで開幕、プーチン氏はビデオ演説で「侵攻ではない」と主張し欧州首脳が反発",
+   "summary": "トランプ大統領が主催するG20サミットがフロリダ州ドラルの同氏所有ゴルフリゾートで2日間の日程で開幕した。プーチン露大統領はオンラインで和平への用意を示しつつウクライナ戦争は侵攻ではないと述べ、英国のバーナム首相やカナダのカーニー首相らが戦争を長引かせているのはプーチン氏だと強く非難した。",
+   "source": "AP",
+   "url": "https://apnews.com/article/russia-ukraine-putin-trump-burnham-meloni-7887afdd446ab3b3e822771690e91e5d",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "fef42f511693",
+   "date": "2026-12-14",
+   "category": "world",
+   "title": "ロシア、トランプ氏の要請で12月24〜26日のクリスマス停戦も追加　年末年始と合わせ計9日間に",
+   "summary": "ロシア国防省は西方教会のクリスマスにあたる12月24〜26日にも攻撃を停止すると発表し、既に表明していた新年（12月31日〜1月2日）と正教会のクリスマス（1月6〜8日）の停戦と合わせ計9日間となる。ウクライナ側も歓迎したが、恒久停戦に向けた交渉は進んでいない。今週には双方3400人超の捕虜交換も予定されている。",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "18fa63f576e6",
+   "date": "2026-12-14",
+   "category": "world",
+   "title": "中国甘粛省でM5.8の地震、62人死亡　氷点下の中で救助活動",
+   "summary": "14日早朝、甘粛省会寧県を震源とする地震が発生し、甘粛省で60人、隣接する寧夏回族自治区で2人の計62人が死亡、120人以上が負傷した。石造りの家屋など6300棟以上が損壊し、当局は捜索をほぼ終えて被災者支援に移っている。",
+   "source": "AP",
+   "url": "https://apnews.com/article/china-earthquake-gansu-17c515ea2df9f7b137cbeb358d00471f",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "216dccb05746",
+   "date": "2026-12-14",
+   "category": "world",
+   "title": "英政府、6月のエネルギー部門へのサイバー攻撃をロシアFSBによるものと断定し制裁",
+   "summary": "英国はポーランドとともに、ロシア連邦保安庁（FSB）の「センター16」が6月に英エネルギー部門を狙ったサイバー攻撃をほぼ確実に実行したと発表し、同部隊を制裁対象に指定した。英国に対するロシア国家による初の攻撃的サイバー作戦とされ、供給への影響は限定的だった。ロシア側は「根拠がない」と否定している。",
+   "source": "GOV.UK",
+   "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "7319309bba1b",
+   "date": "2026-12-14",
+   "category": "world",
+   "title": "イラン革命防衛隊、米軍が使うクウェートの空軍基地をミサイル・ドローンで攻撃と発表",
+   "summary": "革命防衛隊は、ホルムズ海峡での石油輸送を支援する米無人機の誘導施設を狙いアリ・アル・サレム基地を攻撃したと主張した。前夜の米側によるイラン領ヘンガム島への攻撃への報復としている。クウェート政府は主権侵害だと強く非難し、ペルシャ湾周辺の緊張が一段と高まっている。",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "f13839d9ab02",
+   "date": "2026-12-14",
+   "category": "world",
+   "title": "インド西ベンガル州の炭鉱で爆発、50人超が坑内に閉じ込め",
+   "summary": "アサンソル近郊のチナクリ第3炭鉱で13日夜に爆発が起き、坑内にいた58人のうち救出は5人（うち1人死亡）にとどまっている。有毒・可燃性ガスが救助を阻み、軍や国家災害対応部隊など27チームが作業を続けている。同炭鉱では1958年にも175人以上が死亡する爆発事故が起きている。",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/west-bengal/rescuers-battle-toxic-gases-as-many-remain-trapped-in-bengal-coal-mine/article71814716.ece",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "f84ed091fb5c",
+   "date": "2026-12-14",
+   "category": "world",
+   "title": "アマゾン保護の象徴、ブラジル先住民指導者ラオニ氏が死去　推定94歳",
+   "summary": "カヤポ族の長老ラオニ・メトゥクティレ氏が死去したと同氏の名を冠する研究所が発表した。唇の皿飾りと羽根の冠で知られ、1989年には歌手スティングと13カ国を回って森林破壊を訴えるなど、数十年にわたり先住民の土地と熱帯雨林の保護を世界に訴えてきた。",
+   "source": "AP",
+   "url": "https://apnews.com/article/chief-raoni-indigenous-leader-brazil-obit-f9e7fe8baa98ff1c2910696f55925dcf",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "220b48c3f8ff",
+   "date": "2026-12-14",
+   "category": "tech",
+   "title": "糖尿病薬SGLT2阻害薬、わずか2週間で心臓に有害な炎症性免疫細胞を減少　ヒトで初確認",
+   "summary": "米ヴァンダービルト大学医療センターの臨床研究で、SGLT2阻害薬が心血管疾患に関わる血中の炎症性細胞の集まりを2週間で大きく減らし、免疫細胞を炎症の少ない状態へ変えることが示された。血糖低下や減量を超えた心臓保護の仕組みを説明する手がかりとなる。成果は米心臓協会誌Circulationに掲載された。",
+   "source": "ScienceDaily",
+   "url": "http://www.sciencedaily.com/releases/2026/12/261214013832.htm",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "de9356a0ebd6",
+   "date": "2026-12-14",
+   "category": "tech",
+   "title": "海王星の外側に地球の最大2倍の質量を持つ未知の惑星「プラネットX2」が潜む可能性",
+   "summary": "英王立天文学会の発表によると、計算機シミュレーションにより、海王星以遠の氷天体の奇妙な軌道を説明できる仮想惑星「プラネットX2」の存在が示唆された。従来提唱されてきた「第9惑星」とは別の天体で、今後の大規模サーベイ観測での検証が期待される。",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "1d32f0a7fca4",
+   "date": "2026-12-14",
+   "category": "tech",
+   "title": "パーキンソン病の脳5領域・200万細胞超の単一細胞アトラスを作成、血管・免疫細胞の変化が先行　Nature Genetics",
+   "summary": "97人の脳ドナーの5領域から200万個以上の細胞核の遺伝子発現を解析し、病理の進行段階ごとの変化を地図化した。血管細胞やミクログリアなど骨髄系細胞の異常が早期に現れ、病状の進行とともにグリアや神経細胞へ広がることが示され、早期診断や治療標的の探索に役立つとみられる。",
+   "source": "Nature Genetics",
+   "url": "https://www.nature.com/articles/s41588-026-02834-1",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "7b04d4bec016",
+   "date": "2026-12-14",
+   "category": "tech",
+   "title": "プライム編集を改良した「CodonPrime」、がん関連変異約2500種を一斉解析し新たな発がん候補30個を特定",
+   "summary": "米UCサンディエゴなどのチームは、コドンの冗長性を利用して編集用ガイドRNAの設計範囲を広げる手法を開発し、変異ごとの編集効率を11.4倍に高めた。298のがん関連遺伝子の変異を調べ、細胞増殖を促す未知の変異30個を見つけた。機能不明な遺伝子変異の大規模解析を可能にする技術としてNature Methodsに掲載された。",
+   "source": "Nature Methods",
+   "url": "https://www.nature.com/articles/s41592-026-03364-8",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "482359465e69",
+   "date": "2026-12-14",
+   "category": "tech",
+   "title": "加齢に伴う腸内細菌の代謝物がマウスの脳でRNAスプライシングとクロマチン状態を変化　Nature Microbiology",
+   "summary": "高齢マウスの腸内細菌が作る代謝物が、脳の遺伝子のRNAスプライシングやクロマチンの開き具合を変えることが示された。腸内環境の加齢変化が脳の老化に分子レベルで関わる可能性を示し、腸と脳の関係を介した老化対策研究につながる成果とされる。",
+   "source": "Nature Microbiology",
+   "url": "https://www.nature.com/articles/s41564-026-02532-y",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "fdf9c8817644",
+   "date": "2026-12-14",
+   "category": "tech",
+   "title": "SpaceX、空中の移動目標を宇宙から追跡する米宇宙軍の衛星群をファルコン9で打ち上げ",
+   "summary": "SpaceXは米西部時間13日夕（日本時間14日）、ヴァンデンバーグ基地から米宇宙軍の「USSF-321」ミッションを打ち上げた。航空機など空中の移動目標を宇宙から常時追跡するSB-AMTI計画の4回目の打ち上げで、2028年の初期運用能力獲得を目指している。",
+   "source": "Spaceflight Now",
+   "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "34fe68cbd3be",
+   "date": "2026-12-14",
+   "category": "economy",
+   "title": "日銀12月短観、大企業製造業DIはプラス27と7期連続改善　1991年以来の高水準",
+   "summary": "日銀の12月短観で大企業製造業の業況判断指数は前回から3ポイント上昇し、AI・半導体関連需要や価格転嫁の進展が寄与した。大企業非製造業はプラス36と1ポイント改善した。一方、先行きは製造業23、非製造業31と悪化を見込み、18日の日銀会合での利上げ判断材料として注目される。",
+   "source": "日本銀行",
+   "url": "https://www.boj.or.jp/statistics/tk/yoshi/tk2612.htm",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "b5a65d971079",
+   "date": "2026-12-14",
+   "category": "economy",
+   "title": "食料品の消費税率を1%に下げる減税法が成立　参院で47年ぶりの「逆転可決」",
+   "summary": "来年4月から2年間、食料品の消費税率を8%から1%に引き下げる消費税減税・支援金法が参院本会議で賛成126、反対117の僅差で可決・成立した。特別委員会で否決された政府提出法案が本会議で可決されたのは1979年以来。中低所得者向けの「就業者負担軽減支援金」の導入も盛り込まれた。",
+   "source": "読売新聞",
+   "url": "https://www.yomiuri.co.jp/politics/20261214-GYT1T00282/",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "670889b277db",
+   "date": "2026-12-14",
+   "category": "economy",
+   "title": "日経平均が1118円高の5万8683円と反発、AI・半導体株に買い戻し",
+   "summary": "14日の東京株式市場で日経平均株価は前週末比1.94%高で取引を終え、上げ幅は一時1400円を超えた。前週末の米市場で半導体などAI関連株が買い戻された流れを引き継ぎ、OpenAIのIPO報道を受けてソフトバンクグループ株も急反発した。",
+   "source": "時事通信",
+   "url": "https://www.jiji.com/jc/article?g=eco&k=2026121400868",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "63bbb00553a0",
+   "date": "2026-12-14",
+   "category": "economy",
+   "title": "米国株が続落、オラクル決算控えAI関連に警戒　ボーイングは777X問題で4%安",
+   "summary": "14日の米市場はダウ平均、S&P500、ナスダックがいずれも0.8〜0.9%程度下落した。引け後のオラクル決算がAI投資の持続性を測る試金石とされ、先週のFRB利上げとAI懸念で崩れた相場の戻りは鈍い。今週は米生産者物価、小売売上高、マイクロン決算が控える。",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "fe2e70a00b3d",
+   "date": "2026-12-14",
+   "category": "economy",
+   "title": "原油が4カ月ぶり安値から反発、ホルムズ海峡やサウジへの攻撃で供給懸念",
+   "summary": "北海ブレント先物は1バレル84ドル台、WTIは77ドル台で推移し、先週の7%超の下落から持ち直した。イランがホルムズ海峡でのタンカー被雷を主張し、フーシ派によるサウジのジッダ港やパイプライン施設への攻撃も続く。2027年の供給過剰観測が上値を抑えている。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/oil-price-today-wti-brent-hormuz.html",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "f11629c715d6",
+   "date": "2026-12-14",
+   "category": "economy",
+   "title": "OPEC月報、サウジの11月原油生産は日量930万バレルと10%超減少　2026年需要見通しを下方修正",
+   "summary": "OPECの12月月報によると、サウジアラビアの自己申告ベースの原油生産は10月の1056万バレルから大きく減った。OPECは今年の世界需要の伸びを日量約10万バレル強に引き下げる一方、2027年は約255万バレル増の見通しを据え置いた。IEAは来年の供給過剰を日量250万バレルと予測している。",
+   "source": "Investing.com (Reuters)",
+   "url": "https://www.investing.com/news/commodities-news/saudi-crude-oil-production-drops-in-november-opec-report-says-5085435",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "7331ec022b89",
+   "date": "2026-12-14",
+   "category": "economy",
+   "title": "ボーイング777Xに新たな遅れの恐れ、GE製エンジンの不具合対策が試験で不合格",
+   "summary": "ボーイングは、GEエアロスペースがGE9Xエンジンのミッドシール耐久性問題に対する設計変更の試験結果が基準を満たさなかったと通知してきたと明らかにした。GEは並行開発していた別の対策に切り替える。2027年に予定する777-9の初納入や、認証の主要項目であるETOPS試験の日程に影響する可能性がある。",
+   "source": "FlightGlobal",
+   "url": "https://www.flightglobal.com/aerospace/2026/12/ge-pivots-to-new-ge9x-mid-seal-fix-after-latest-777-9-engine-setback/",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
   {
    "id": "fe971852cb04",
    "date": "2026-12-14",
@@ -30,6 +300,26 @@
    "source": "日本経済新聞",
    "url": "https://www.nikkei.com/article/DGXZQOCD08CEX0Y6A201C2000000/",
    "addedAt": "2026-12-13T21:07:01+00:00"
+  },
+  {
+   "id": "6522abc2c350",
+   "date": "2026-12-13",
+   "category": "ai",
+   "title": "Anthropicのアモデイ CEO、米「60 Minutes」で業界全体のAI開発減速と安全策を訴え",
+   "summary": "アモデイ氏はCBSの番組で、AIモデルは自己組織的に学習し内部の仕組みを十分理解できていないと述べ、AIが次のAIを開発する「再帰的自己改善」の加速に懸念を示した。業界全体での減速と「常識的なガードレール」を求める一方、AIが10年以内に人類を滅ぼす確率が10%超という社内研究者の見方には同意しないとした。",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+   "addedAt": "2026-12-14T21:06:29+00:00"
+  },
+  {
+   "id": "602f3ea3b04b",
+   "date": "2026-12-13",
+   "category": "ai",
+   "title": "Anthropic、49万人へのAIインタビュー調査を公表　最多の要望は「より安全なAI」",
+   "summary": "Anthropic Instituteは180カ国の約49万人のClaude利用者にAIで聞き取りを行い、32%が安全なAI開発を、27%がより良いアクセスを求めたと発表した。高所得国では安全性、低所得国では価格や利用しやすさを重視する傾向がみられた。利用者のみが対象のため一般世論とは異なる可能性があると同社も認めている。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "addedAt": "2026-12-14T21:06:29+00:00"
   },
   {
    "id": "1602188c6852",
@@ -250,6 +540,16 @@
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90688",
    "addedAt": "2026-12-12T21:07:46+00:00"
+  },
+  {
+   "id": "1092c7a737a3",
+   "date": "2026-12-12",
+   "category": "ai",
+   "title": "Google、AI学習データ大手Mercorとの取引を一時停止か　中国向け事業巡る疑惑のさなか",
+   "summary": "米Forbesは、評価額200億ドルのAI学習データ企業Mercorとの作業をGoogleが停止したと報じた。Mercorは中国のAI企業による米国モデルの蒸留を手助けしたとの疑惑を否定しつつ、中国事業の縮小を表明している。関係者は今回の停止は中国事業とは無関係としている。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "addedAt": "2026-12-14T21:06:29+00:00"
   },
   {
    "id": "77edadc1211c",
