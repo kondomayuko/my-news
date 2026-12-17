@@ -1,6 +1,276 @@
 {
- "updatedAt": "2026-12-16T21:06:50+00:00",
+ "updatedAt": "2026-12-17T21:07:33+00:00",
  "items": [
+  {
+   "id": "98485e87b11c",
+   "date": "2026-12-17",
+   "category": "ai",
+   "title": "Anthropic、AIが発見した生物学仮説「Claude Conjectures」を公開　実験検証に最大1億ドル助成",
+   "summary": "Anthropicは、分子生物学チームとClaudeエージェント群が公開ゲノムデータ等を解析して見つけた数万件の候補から厳選した数百件の生物学的仮説を「Claude Conjectures」として公開した。従来の3文字ではなく8文字単位で読まれる遺伝暗号の可能性やヒト脳の未発見遺伝子、自然界の遺伝子編集ツール候補などが含まれる。外部研究者による実験的検証を後押しするため、最大1億ドルの助成金プログラムも創設した。",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/conjectures",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "76c0668f7fa6",
+   "date": "2026-12-17",
+   "category": "ai",
+   "title": "仏Mistral、中国勢に対抗する新オープンウェイトモデル「Mistral Nano」「Mistral Flash 5」を発表",
+   "summary": "仏AIスタートアップのMistralは、NVIDIAと共同で一から事前学習した2つのオープンウェイトモデル「Mistral Nano」と「Mistral Flash 5」を公開した。422BパラメータのFlash 5は中国DeepSeekの最新モデル（V4.1 Flash）に匹敵し、MoonshotのKimi K3.1より7分の1の規模で高効率を実現している。軽量版のNanoもAnthropicのClaude Haiku 5.5並みの性能を備え、長文やエージェント処理向けにアテンション機構を刷新した。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "4894adb88fbc",
+   "date": "2026-12-17",
+   "category": "ai",
+   "title": "Anthropic、NVIDIA製AIチップ購入に向け約170億ドルの債務調達を協議　ゴールドマンやアポロらと交渉",
+   "summary": "ブルームバーグなどの報道によると、AnthropicはNVIDIA製AIチップ購入のための約170億ドル規模の負債による資金調達に向け、ゴールドマン・サックス、アポロ・グローバル・マネジメント、ブラックストーンと初期協議を行っている。NVIDIAが今年発表した5000億ドル規模の提携枠組みにおける初の大型案件となる見通しで、ジェンスン・ファンCEOは取引の最大25%を保証する選択肢に言及している。11月の大型IPOで巨額資金を得た直後も計算基盤投資を加速させる姿勢が鮮明となった。",
+   "source": "Reuters",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropic-eyes-17-billion-debt-for-nvidia-chips/articleshow/136807497.cms",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "3fd80df1bac6",
+   "date": "2026-12-17",
+   "category": "ai",
+   "title": "Anthropic、Claudeに音声入力機能「Quick Write」と50言語対応の強化版ボイスモードを追加",
+   "summary": "AnthropicはClaude向けに、PC上のほぼすべてのアプリやウェブサイトでキーボードの代わりに音声で文字入力できるベータ機能「Quick Write」を発表した。あわせてボイスモードも刷新し、話しながらプレゼン資料作成や表計算の更新など作業指示を出せるようにしたほか、対応言語を15言語から50言語へ拡大した。OpenAIが音声でPC操作できる「Skydive」を発表した直後の対抗策であり、AIの音声インターフェース競争が加速している。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "c8730a398a65",
+   "date": "2026-12-17",
+   "category": "ai",
+   "title": "Meta、低遅延の音声対話AIモデル「Muse Realtime Voice」をAPIで開発者向けに公開",
+   "summary": "Metaは同社のAIアシスタント「Muse」を支える音声対話（speech-to-speech）モデル「Muse Realtime Voice」をAPI経由で外部開発者に公開した。200種類以上のプリセット音声を備え、性格や話し方の調整にも対応しており、低コストと高いベンチマーク性能を武器にGoogleの「Gemini 4 Live」やOpenAIの「GPT-Live-1」に対抗する。各社が音声エージェント基盤の囲い込みを強める動きの一環となる。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "538edcf4a3c1",
+   "date": "2026-12-17",
+   "category": "ai",
+   "title": "Google.orgとDeepMind、AIが生み出した科学仮説の実験検証を支援する新基金を設立　MITなど9機関を選出",
+   "summary": "Google.orgとGoogle DeepMindは、Geminiや科学エージェント「Co-Scientist」などが生み出した仮説を物理的な実験室で検証するための資金・計算資源・AIモデルを提供する「Research Activation Fund」を立ち上げた。冷蔵不要なmRNA治療薬を設計するMITや、がんリスク解明に挑むインペリアル・カレッジ・ロンドン、ペンシルベニア大など世界9機関を支援対象に選出した。AIによる仮説生成の高速化で生じた「実験検証のボトルネック」解消を狙う。",
+   "source": "Google Blog",
+   "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "596112cad5a5",
+   "date": "2026-12-17",
+   "category": "ai",
+   "title": "OpenAI、2026年の世界選挙振り返り報告書を公開　ChatGPT週間利用者は2年で約10億人増",
+   "summary": "OpenAIは2026年に各国で行われた選挙サイクルでの対策と教訓をまとめた報告書「Global post-election report」を公開した。2年前の選挙期からChatGPTの週間アクティブユーザー数が約10億人増えるなか、有権者向けの正確かつ中立的な情報提供、悪用検知・遮断、選挙防衛機関との連携の3本柱で対応したと報告。新たなデータ連携やレッドチーミングの知見を業界・政府と共有し、今後の選挙安全性強化につなげる方針を示した。",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/global-post-election-report/",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "488dc5942959",
+   "date": "2026-12-17",
+   "category": "world",
+   "title": "米議会、トランプ大統領のエプスタイン文書公開法案への拒否権を圧倒的多数で覆し法制化",
+   "summary": "共和党が多数を占める米上下両院は、ジェフリー・エプスタイン元被告に関する追加文書の公開を政権に義務付ける法案に対するトランプ大統領の拒否権を迅速に覆した。下院は415対5、上院は98対1と両院とも3分の2を大きく上回る超党派の賛成で可決され、同法が成立した。来年1月の民主党への議会多数派交代を前に、これまでトランプ氏に忠実だった共和党議員が大量造反する異例の事態となり、政権の影響力低下を印象づけた。",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/5f374b32b07b/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "12b1b3346198",
+   "date": "2026-12-17",
+   "category": "world",
+   "title": "フィリピン上院、サラ・ドゥテルテ副大統領の弾劾裁判で有罪評決　罷免および終身公職追放",
+   "summary": "フィリピン上院は弾劾裁判で、約1990万ドル相当の説明不能な蓄財の罪に問われていたサラ・ドゥテルテ副大統領に対し、出席20人中15人の賛成（3分の2以上）で有罪評決を下し、罷免と終身の公職就任禁止を決定した。2028年大統領選の最有力候補と目されていた同氏の出馬の道が事実上絶たれることになる。かつて共闘しその後激しく対立していたマルコス大統領は「民主主義と憲法の勝利」と歓迎し、近く後任を指名すると表明した。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/philippines-vice-president-sara-duterte-impeachment-3e24aae8219f869dcdb1104a45ee12f8",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "7c6f238f5d2a",
+   "date": "2026-12-17",
+   "category": "world",
+   "title": "米ラトニック商務長官、NVIDIAチップ対中流出疑惑で上院の厳しい追及受ける　財務長官らに責任転嫁",
+   "summary": "ハワード・ラトニック米商務長官が上院銀行委員会の公聴会に出席し、シンガポール企業Megaspeed経由で数十億ドル規模のNVIDIA製先端AIチップが中国へ不正流出した疑惑を巡り、与野党議員から激しい追及を受けた。ラトニック氏は同社への輸出規制の遅れについて自身の責任を否定し、ベッセント財務長官ら政権内の通商チームに責任を転嫁した。元Megaspeed幹部らが近く起訴されるとの見通しを示す一方、野党議員からは辞任を求める声も上がった。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "2308c05ec7ff",
+   "date": "2026-12-17",
+   "category": "world",
+   "title": "プーチン露大統領、新型核ミサイルや戦場AI活用を含む軍近代化計画を表明　ウクライナ戦争目標の達成を強調",
+   "summary": "ロシアのプーチン大統領は軍幹部との年次会合で、新型の核搭載ミサイル・潜水艦・爆撃機の建造に加え、衛星インターネット網の拡充やウクライナ戦場でのAI活用拡大を進める軍近代化計画を表明した。開戦からまもなく5年となるウクライナでの戦争目標達成が軍の最優先課題だと改めて強調し、「戦略的主導権は完全にロシア側にある」と主張した。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/russia-ukraine-war-putin-military-nuclear-2c52f1d89756bfb9d8859519dd86d9f8",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "d26ba6c81e87",
+   "date": "2026-12-17",
+   "category": "world",
+   "title": "北欧諸国、対ロシア抑止へ戦闘機約250機規模の統合空軍「Nordic Air Power」を構築",
+   "summary": "スウェーデン、ノルウェー、フィンランド、デンマークの北欧4カ国が、ロシアとの衝突リスクや米国のNATO関与への不透明感に備え、F-35ステルス機とスウェーデン製グリペン計約250機を統合運用する事実上の地域空軍「Nordic Air Power」の構築を進めている。英仏独を上回る世界10位圏内の規模で、基地・レーダー・指揮系統を共有する。ドローン侵入などのハイブリッド攻撃や危機発生時に、NATO全体の動員を待たず即応できる体制を目指す。",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/business/aerospace-defense/peacemakers-turned-preppers-nordics-unite-air-power-deter-russia-2026-12-17/",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "6705f2f6d07b",
+   "date": "2026-12-17",
+   "category": "tech",
+   "title": "JAXA月探査機SLIMが観測した月の岩石、長年の悲願「月マントル」由来の可能性　Science誌",
+   "summary": "岡山大学などの研究チームは、2024年1月に月面着陸したJAXAの小型月着陸実証機「SLIM」の分光観測データから、着陸地点付近の幅約30cmの岩石「ダルメシアン」が月の地殻の下にあるマントル由来である可能性が高いとする論文をScience誌に発表した。数センチ大のカンラン石（オリビン）の結晶が確認されており、これまで地球に持ち帰られた月試料でも確証が得られていなかった月マントル物質が月表面に露出していることを示す重要な成果で、月の形成過程の解明につながる。",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/d41586-026-04158-w",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "c770d2e27f93",
+   "date": "2026-12-17",
+   "category": "tech",
+   "title": "中国の核融合企業Energy Singularity、高温超電導トカマクでプラズマを約5.5時間維持し世界記録を更新",
+   "summary": "中国の核融合スタートアップEnergy Singularityは、全ての閉じ込め磁石に高温超電導磁石を採用した世界初のトカマク型装置「HH70」で、定常プラズマを1万9835秒（約5.5時間）維持し、日本のTRIAM-1Mが2003年に樹立した従来記録（1万8974秒）を23年ぶりに更新したと発表した。今回の温度は非公開だが直前の実験では約1000万℃で動作しており、高温超電導磁石と冷却系の長時間連続運転の耐久性を実証した点で商業核融合炉に向けた重要な節目となる。",
+   "source": "Live Science",
+   "url": "https://www.livescience.com/planet-earth/nuclear-energy/nuclear-fusion-record-smashed-as-chinese-company-sustains-superhot-plasma-for-5-5-hours",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "ffa6288b1cbf",
+   "date": "2026-12-17",
+   "category": "tech",
+   "title": "米ロチェスター大、シリコン中の核スピンを電子の動きで一斉制御する新手法を実証　量子ビット信頼性向上へ",
+   "summary": "米ロチェスター大学の研究チームは、外部磁場で直接操作する従来手法ではなく、動く電子を利用してシリコンチップ内の数千個の原子核スピン（微小な磁石）の向きを揃えて同期させる新手法を実証し、Science誌に発表した。無秩序な核スピンは量子コンピュータの量子ビットにノイズを与える主要因だったが、電子を介した効率的な整列によりエラーを抑え、シリコン系量子コンピュータの信頼性を大幅に高める道を開く。",
+   "source": "University of Rochester",
+   "url": "https://www.rochester.edu/newscenter/qudits-nuclear-spin-control-silicon-quantum-computing-737712/",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "609d7e3993d6",
+   "date": "2026-12-17",
+   "category": "tech",
+   "title": "モデルナとメルクの個別化mRNAがんワクチン、膀胱がん第2相試験で有望な中間結果　モデルナ株25%急騰",
+   "summary": "米モデルナとメルクは、個別化mRNAがんワクチン「intismeran autogene」と免疫チェックポイント阻害薬キイトルーダの併用療法が、筋層浸潤性膀胱がん患者210人を対象とした第2相臨床試験の中間解析で開発拡大の基準を満たしたと発表した。今年先に悪性黒色腫（メラノーマ）で再発・死亡リスク42%減という成果を示していたが、他のがん種への適用可能性を裏付ける結果となり、発表後にモデルナ株は一時約25%急騰した。",
+   "source": "Reuters",
+   "url": "https://www.streetinsider.com/Reuters/Moderna+and+Merck+say+bladder+cancer+vaccine+trial+suggests+broader+use%2C+shares+rise/27488053.html",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "7c81cd35b013",
+   "date": "2026-12-17",
+   "category": "tech",
+   "title": "米UCLA、3つの経路で固形がんを認識する「既製品」T細胞療法を開発　卵巣がんモデルで高い抗腫瘍効果",
+   "summary": "米カリフォルニア大学ロサンゼルス校（UCLA）の研究チームは、臍帯血由来の造血幹細胞から作製し、2種類の人工受容体（CAR・TCR）と本来の自然免疫機構の計3経路でがん細胞を認識できる既製品（オフ・ザ・シェルフ）T細胞療法を開発した。分子マーカーの多様性により標的療法をすり抜ける固形がんの課題に対し、実験では卵巣がん細胞を完全に排除し、マウスモデルでも移植片対宿主病を起こさず生存期間を大幅に延長した。",
+   "source": "UCLA",
+   "url": "https://newsroom.ucla.edu/releases/scientists-engineer-ready-to-use-t-cells-recognize-solid-tumors-3-ways",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "36dd5ea15b26",
+   "date": "2026-12-17",
+   "category": "tech",
+   "title": "国際プロジェクトBICCN、マウス全脳の最も包括的な神経回路マップを公開　Nature誌特集",
+   "summary": "国際脳研究コンソーシアム「BICCN」は、マウス全脳の領域間接続を分子特性と形態の両面から詳細に描いた史上最も包括的な神経回路図をNature誌の主要論文3本および関連計22論文の特集として公開した。数千回のトレーサー注入と数万個の個別ニューロン再構成により、内側前頭前野の行動・生理反応に結びつく配線図や視覚野の17種の細胞分類を解明し、脳の認知機能研究の新たな基盤となる。",
+   "source": "Nature",
+   "url": "https://www.nature.com/nature/volumes/660/issues/8145",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "89d605a035e1",
+   "date": "2026-12-17",
+   "category": "tech",
+   "title": "マイクロンとウルフスピード、AIデータセンター向け300mm SiC先端パッケージングで6億ドルの戦略提携",
+   "summary": "米半導体メモリ大手マイクロンと炭化ケイ素（SiC）大手のウルフスピードは、2億ドルの出資を含む総額6億ドルの複数年戦略提携を発表した。AIデータセンターの放熱課題を解決する300mm SiCを用いた先端パッケージング技術やGaNパワー半導体を共同開発するほか、マイクロンがニューヨーク州のウルフスピード工場のクリーンルームを賃借し2028年から米国での先端メモリパッケージ開発を加速する。発表を受けウルフスピード株は30%超急騰した。",
+   "source": "Wolfspeed",
+   "url": "https://investor.wolfspeed.com/news/news-details/2026/Micron-and-Wolfspeed-Announce-600-Million-Strategic-Collaboration/default.aspx",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "49687c54f018",
+   "date": "2026-12-17",
+   "category": "economy",
+   "title": "ECBが0.25%利上げし預金金利2.75%へ（今年3回目）、英中銀は予想外の4%据え置きで欧米中銀の路線分岐",
+   "summary": "欧州中央銀行（ECB）は主要政策金利の預金金利を0.25%引き上げ2.75%とした（今年3回目の利上げ）。2月下旬のイラン戦争勃発に伴うエネルギー価格高騰（11月前年比17.9%高）を受け、ユーロ圏の物価上昇率は2026・27年とも平均3.1%にとどまり2%目標への回帰は2029年になるとの見通しを示した。一方、イングランド銀行（英中銀）は市場の利上げ予想に反して政策金利を4%に据え置き、FRBを含めた主要中銀の金融政策に差異が生まれている。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "d96529de7e9b",
+   "date": "2026-12-17",
+   "category": "economy",
+   "title": "米国株が大幅続伸、S&P500が3%超上昇・NVIDIAは11%超急騰　半導体株が全面高",
+   "summary": "17日の米国株式市場はAI・半導体関連株の急反発に牽引され大幅続伸し、ダウ平均は1000ドル超（約2.2%）上昇、S&P500種株価指数は約3.1%高の7189付近、ナスダック総合指数は4%近く急伸した。米中間の先端半導体輸出を巡る姿勢軟化への期待や2カ月間の下落後の押し目買いが広がり、フィラデルフィア半導体株指数（SOX）は7%超上昇、NVIDIA株も11%超の急騰となった。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "746443b53c39",
+   "date": "2026-12-17",
+   "category": "economy",
+   "title": "日経平均が3日ぶり大幅反発、1732円高の5万9765円　米中半導体協力観測とOpenAI上場観測で関連株急伸",
+   "summary": "17日の東京株式市場で日経平均株価は3日ぶりに大幅反発し、前日比1732円85銭（2.99%）高の5万9765円96銭とこの日の高値で取引を終えた。米中首脳が半導体分野での協力で一致したとの観測を受けた前日の米ハイテク株高を引き継ぎ、アドバンテストなど半導体関連が全面高となったほか、OpenAIの2027年春IPO検討報道を好感したソフトバンクグループも大幅上昇した。TOPIXも1.80%高の3815.97で終えた。",
+   "source": "日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOFL170KO0X11C26A2000000/",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "fc4f47b112e1",
+   "date": "2026-12-17",
+   "category": "economy",
+   "title": "原油先物が4%急騰、ブレント約90ドル・WTI81ドル台　イランによる中東タンカー攻撃が激化",
+   "summary": "17日の原油先物市場でWTI原油は4%高の1バレル＝81.51ドル、北海ブレント原油は4%高の89.66ドルへと急伸した。過去24時間にペルシャ湾およびホルムズ海峡周辺で複数の石油タンカーがイラン側の攻撃を受け、供給網混乱への懸念が再燃したため。米国の海上封鎖で石油収入を絶たれたイランが商業船舶への攻撃をエスカレートさせているとの分析もあり、エネルギー市場の緊張が高まっている。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "e83fd567c3bc",
+   "date": "2026-12-16",
+   "category": "ai",
+   "title": "Google、子どもプライバシー違反でFTCと過去最高の10億ドル和解　学校・保護者にAI検索オフ機能を提供へ",
+   "summary": "米連邦取引委員会（FTC）は、Googleが保護者の同意なく13歳未満の子ども向けアカウントでGeminiや検索AI機能を初期設定で有効にした児童オンラインプライバシー保護法（COPPA）違反を巡り、過去最高額となる10億ドル（従来の最高はTikTokの4億ドル）の支払いで和解したと発表した。和解に伴い、Googleは小中高校（K-12）の管理者や保護者に対し、AI OverviewsやAI Modeを除外した通常のウェブ検索を選択できる機能とGeminiの無効化権限を提供する。",
+   "source": "FTC",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "e59d59013f5b",
+   "date": "2026-12-16",
+   "category": "ai",
+   "title": "OpenAI、2027年春にもIPOを検討か　早ければ2月下旬に申請書類を公開との報道",
+   "summary": "米報道によると、OpenAI経営陣は早ければ2027年2月下旬にも新規株式公開（IPO）の申請書類を公開し、今春の上場を目指す案を議論している。ライバルのAnthropicが11月に上場し公開価格比56%高と好調な推移を見せるなか、上場機運が高まっている。OpenAIは2026年売上高を350億ドルと見込む一方、計算基盤投資で2026年に450億ドル、2027年に400億ドルのキャッシュバーンを予測しており、1.25兆ドル評価での200億ドル調達も進めている。",
+   "source": "Investing.com",
+   "url": "https://ph.investing.com/news/stock-market-news/openai-reportedly-weighs-spring-ipo-after-anthropics-successful-debut-2756837",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "1f362dbaf314",
+   "date": "2026-12-16",
+   "category": "world",
+   "title": "スウェーデン、成人喫煙率4.6%で世界初の「スモークフリー国」を達成　EU目標を14年前倒し",
+   "summary": "スウェーデン公衆衛生庁が公表した最新統計で、成人の毎日喫煙率が4.6%（2024年は5.4%）となり、WHOが定める「スモークフリー（無煙）」基準の5%未満を世界で初めて達成した。EUが2040年までに掲げる目標を14年前倒しでの達成となり、たばこ関連疾患・死亡率もEU最低水準となっている。紙巻きたばこ規制・増税に加え、スヌースやニコチンパウチなど煙の出ない代替製品への移行を認めたハームリダクション政策が奏功したとされる。",
+   "source": "AFP",
+   "url": "https://www.afp.com/en/infos/smoke-free-sweden-sweden-goes-smoke-free-14-years-ahead-eu-deadline-europe-risks-missing-mark",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
+  {
+   "id": "50787cb8d75f",
+   "date": "2026-12-16",
+   "category": "economy",
+   "title": "アルゼンチン経済が正式にリセッション入り、7〜9月期GDPは前期比1.6%減　ミレイ政権に打撃",
+   "summary": "アルゼンチン国家統計局（INDEC）が公表した2026年7〜9月期のGDPは前期比1.6%減（前年同期比1.3%減）となり、4〜6月期のマイナス成長に続き2四半期連続の縮小で正式に景気後退（リセッション）入りした。製造業や小売業の低迷、設備投資の大幅減少が響き、貧困率も再び上昇している。来年10月の再選を目指すミレイ大統領にとって、緊縮財政・インフレ抑制の代償として景気悪化が深刻化していることが大きな痛手となる。",
+   "source": "BBC News",
+   "url": "https://www.bbc.com/mundo/articles/cmy49x9py384o",
+   "addedAt": "2026-12-17T21:07:33+00:00"
+  },
   {
    "id": "bbff8a6896d5",
    "date": "2026-12-16",
