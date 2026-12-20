@@ -1,6 +1,256 @@
 {
- "updatedAt": "2026-12-19T21:07:46+00:00",
+ "updatedAt": "2026-12-20T21:07:49+00:00",
  "items": [
+  {
+   "id": "3e7532f6a129",
+   "date": "2026-12-21",
+   "category": "world",
+   "title": "高市内閣の支持率が2ポイント低下の58%、食品の消費税減税「効果なし」が64%　日経世論調査",
+   "summary": "日本経済新聞とテレビ東京の最新世論調査で、高市早苗内閣の支持率は前回から2ポイント低下し58%となった。政府が検討する食品の消費税減税について、回答者の64%が物価高対策として「効果があるとは思わない」と答え、家計支援策の実効性に懐疑的な見方が広がっている。高支持率を維持しつつも、物価高対応や財政政策への厳しい目がうかがえる結果となった。",
+   "source": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/politics/takaichi-cabinet-approval-rating-falls-2-points-to-58-nikkei-poll",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "44bea2cc6df5",
+   "date": "2026-12-20",
+   "category": "ai",
+   "title": "OpenAI、ミレニアム懸賞問題「バーチ・スウィンナートン＝ダイアー予想」をAIで証明",
+   "summary": "OpenAIは19日夜、数論の未解決難問であるミレニアム懸賞問題の一つ「バーチ・スウィンナートン＝ダイアー（BSD）予想」の証明をGitHubで公開した。約1000ページの論文と形式証明言語Leanによる証明を併せて提示し、MITのアンドリュー・サザーランド教授が20日未明にLean証明の正しさを独立検証した。AIによるミレニアム懸賞問題の解決は9月以降で3例目となり、数学研究におけるAIの役割が歴史的転換点を迎えている。",
+   "source": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "99dfab37b9eb",
+   "date": "2026-12-20",
+   "category": "ai",
+   "title": "米上院、対中AI半導体輸出規制を強化する「輸出管理近代化法案」を全会一致で可決",
+   "summary": "米上院は20日未明、中国などへの先端AI半導体の流出を防ぐ「輸出管理近代化法案（S.6088）」を全会一致で可決した。法案にはAI Overwatch法、Chip Security法、MATCH法が盛り込まれ、議会による輸出監視の強化、先端製造装置の輸出制限、規制対象チップへの位置確認などの不正転用防止機能の義務付けを求める。法案は下院へ送付され、早ければ21日にも採決される見通し。",
+   "source": "The Hill",
+   "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "58dc13e8be4e",
+   "date": "2026-12-20",
+   "category": "ai",
+   "title": "AIによる大量の偽脆弱性報告がバグ報奨金制度を圧迫、ソフト保守担当者が危機感",
+   "summary": "生成AIの普及により、一見もっともらしいが実体のない脆弱性報告（スロップ報告）が急増し、企業のバグ報奨金制度やオープンソースソフトの保守担当者に深刻な負担がかかっているとガーディアン紙が報じた。AIがサイバー攻撃を容易にする一方で、低品質なバグ報告の選別に人手が奪われ、本当に重大なセキュリティ欠陥の見落としにつながる懸念が高まっている。セキュリティ業界ではAI時代の検証体制と報奨制度の再設計が急務となっている。",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "604066a005c1",
+   "date": "2026-12-20",
+   "category": "world",
+   "title": "ウクライナがクリミア大橋を200機のドローン・ミサイルで再攻撃、全通行停止　露軍攻撃で4人死亡",
+   "summary": "ウクライナ軍は20日、ロシア占領下のクリミア半島を結ぶクリミア大橋に対し、ドローンとミサイル計200発による大規模攻撃を実施した。この3日間で2度目の攻撃となり、残っていた橋の通行はすべて停止された一方、ウクライナ南東部ではロシア軍の攻撃により少なくとも4人が死亡した。米国仲介による捕虜交換やクリスマス期間の一時停戦案が協議されるなか、双方の長距離攻撃の応酬が続いている。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "3f118e8355fe",
+   "date": "2026-12-20",
+   "category": "world",
+   "title": "イラク・バスラ港で石油タンカー2隻にドローン攻撃、原油積み出し一時停止　ホルムズ海峡でも爆発",
+   "summary": "イラク南部バスラ港の沖合で20日、石油タンカー「SHT2」に所属不明のドローンが命中し、破片が近隣のタンカー「OPHELIA1」にも落下した。死傷者はなかったものの、バスラ石油会社は安全確保のため原油の積み出し作業を一時停止した。同日にはイラン革命防衛隊がホルムズ海峡で別のタンカー2隻の爆発・火災を報告するなど、ペルシャ湾の海上輸送リスクが一段と高まっている。",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "f03493db4586",
+   "date": "2026-12-20",
+   "category": "world",
+   "title": "サウジ主導連合軍、イエメン・ラスイサ港のフーシ派施設を攻撃・密輸船3隻に対処",
+   "summary": "サウジアラビア主導の連合軍は、イエメン西部で親イラン武装組織フーシ派が支配するラスイサ港の重要施設を標的に攻撃を行い、軍事作戦向けの密輸物資を運んでいた船舶3隻に対処したと発表した。連合軍はフーシ派が同港の貯蔵タンクや海上設備を軍事利用していると主張している。中東各地で海上・エネルギーインフラをめぐる軍事的緊張が連鎖的に広がっている。",
+   "source": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-20-2026/4164911",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "2e02bc54d542",
+   "date": "2026-12-20",
+   "category": "world",
+   "title": "ガザで生後38日の乳児が低体温症で死亡、今冬4人目　ヨルダンはテロ罪で9人の死刑執行",
+   "summary": "パレスチナ自治区ガザの保健当局は20日、生後38日の女児が低体温症で死亡し、今冬の寒さによる死者が4人になったと発表した。夜間気温が7度まで下がるなか、住民約200万人の大半が仮設避難生活を余儀なくされている。また同日、ヨルダン当局は教会襲撃事件の実行犯3人を含むテロ罪の死刑囚9人の刑を執行したほか、イスラエルのアイゼンコット首相はテルアビブの反政府デモでの暴力を非難した。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/mideast-jordan-church-attack-gaza-israel-eisenkot-december-20-2026-0efe534fcfd665b91bb13676cf8f85ee",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "86d34ced59a3",
+   "date": "2026-12-20",
+   "category": "world",
+   "title": "バングラデシュでハシナ前首相支持派と治安部隊が衝突、7人死亡・61人負傷",
+   "summary": "バングラデシュで19日、追放されたシェイク・ハシナ前首相の支持派と治安部隊が衝突し、少なくとも7人が死亡、61人が負傷した。ハシナ氏が11月に帰国の意向を示して以降、一連の衝突による死者は少なくとも17人に上っている。前首相の帰国観測をめぐり国内の政治対立と治安悪化が深刻化している。",
+   "source": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/politics/7-killed-as-bangladesh-security-forces-clash-with-hasina-s-supporters",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "6a318f460d8a",
+   "date": "2026-12-20",
+   "category": "world",
+   "title": "オーストラリア内務省がサイバー攻撃を受け一部オンラインサービスを停止、国内で攻撃相次ぐ",
+   "summary": "オーストラリア内務省は20日、サイバー攻撃（サイバーインシデント）を受けたことを明らかにし、予防措置として一部のオンライン申請フォームやポータルサイトを停止したと発表した。国のサイバーセキュリティ政策を所管する省庁自体が標的となった形だが、影響は「非中核的な一部サービスに限られる」としている。同国では直近数週間で大手小売のアルディなど企業・機関へのサイバー攻撃が相次いでおり、政府が犯罪組織との関連を調査している。",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "4c0b917c048d",
+   "date": "2026-12-20",
+   "category": "world",
+   "title": "シリアとネパール、ゴラン高原でのイスラエル軍砲撃による国連PKO隊員4人死亡で独立調査を要求",
+   "summary": "シリアとネパールは、イスラエル占領下のゴラン高原とシリアの緩衝地帯で16日にイスラエル軍の砲撃によりネパール人国連平和維持軍（UNDOF）隊員4人が死亡した事件について、国連主導の独立調査を求めた。UNDOFにとって過去数十年で最悪の人的被害となり、イスラエルに対しシリア南部での軍事作戦停止と緩衝地帯からの撤退を求める国際的な圧力が強まっている。イスラエル軍は「誤射」として独自調査と砲撃の一時停止を表明している。",
+   "source": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/politics/middle-east-crisis/nepal-pushes-for-un-probe-of-israeli-fire-that-killed-4-peacekeepers",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "276caab0b184",
+   "date": "2026-12-20",
+   "category": "tech",
+   "title": "SpaceX、スターシップ第16回飛行の発射を射点リークで中止　初の1・2段完全回収は持ち越し",
+   "summary": "米SpaceXは20日、テキサス州スターベースから予定していた大型ロケット「スターシップ」第16回試験飛行の打ち上げを発射台のリーク（漏れ）により中止した。同ミッションではStarlink V3衛星24機の投入に加え、1段目スーパーヘビーと2段目シップの双方を発射塔アームで回収する史上初の完全回収に挑む予定だった。2026年最後となるスターシップ打ち上げは天候や点検状況を踏まえ21日以降に仕切り直される見通し。",
+   "source": "Space.com",
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "30bef3c68557",
+   "date": "2026-12-20",
+   "category": "tech",
+   "title": "米プリンストン・プラズマ物理研所長、AI活用で核融合炉設計が約1年から数日に短縮　2030年代半ばの初発電に期待",
+   "summary": "米プリンストン・プラズマ物理研究所（PPPL）のスティーブン・カウリー所長は、核融合による初発電が2030年代半ばにも実現し得るとの見通しを示した。AIとシミュレーション技術の活用により、複雑な核融合炉の設計評価に要する期間が従来の約1年から数日へと劇的に短縮されており、装置の小型化と低コスト化が加速しているという。PPPLは日本の量子科学技術研究開発機構のJT-60SAや京都フュージョニアリングとの連携も進めている。",
+   "source": "Fusion Industry",
+   "url": "https://fusionindustry.jp/en/read/pppl-cowley-ai-fusion-power-mid-2030s-20261220",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "1542d11f4e0d",
+   "date": "2026-12-20",
+   "category": "tech",
+   "title": "2026年11月の世界平均気温が史上初めて月間で産業革命前比プラス2度突破、欧州で熱波超過死亡5万人",
+   "summary": "2026年11月の世界平均地上気温が観測史上初めて月間平均で産業革命前比プラス2度を超えたと、気候科学者の分析をArs Technicaが伝えた。強力なエルニーニョ現象と長期的な温暖化が重なり、米国では12月中旬までに被害額10億ドル超の気象災害が21件発生して総被害500億ドル超・死者200人超に上った。欧州でも夏の猛暑により都市部で推計5万人の超過死亡が生じ、経済損失は約1280億ドルに達したと見積もられている。",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "e4d8ffbd4338",
+   "date": "2026-12-20",
+   "category": "tech",
+   "title": "韓国LGグループ、中国家電勢の猛追受け「フィジカルAI」へ転換　家庭用ロボットと独自AIに注力",
+   "summary": "韓国のLGグループが、有機ELテレビや白物家電での中国メーカーの猛追を受け、人工知能を実世界の機器に統合する「フィジカルAI」への事業転換を急いでいるとNikkei Asiaが報じた。家事支援などを担う家庭用ロボット「CLOiD」や、その頭脳となる独自基盤モデル「EXAONE」を次期成長の柱に位置付けている。従来のハードウェア主導モデルからAIとロボティクスを軸とした構造改革が韓国製造業全体でも加速している。",
+   "source": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "1d167e501a1f",
+   "date": "2026-12-20",
+   "category": "tech",
+   "title": "中国XPeng傘下の空飛ぶクルマ開発Aridge、インドネシア国営航空と提携し早ければ2028年商用化へ",
+   "summary": "中国EV大手・小鵬汽車（XPeng）傘下の空飛ぶクルマ開発企業Aridgeが、インドネシアの国営航空会社と覚書を締結し、早ければ2028年の商用運航開始を目指すことが分かった。東南アジアの低空経済市場への進出第1弾となり、同社の分離式空飛ぶクルマ「Land Aircraft Carrier」を離島や遠隔地アクセスに活用する構想だ。中国勢による次世代エアモビリティの海外展開が具体化し始めている。",
+   "source": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/spotlight/caixin/xpeng-backed-flying-car-maker-eyes-indonesia-launch-as-early-as-2028",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "fc185133a6ce",
+   "date": "2026-12-20",
+   "category": "tech",
+   "title": "ジャガー「I-Pace」数千台でバッテリー発火懸念、ソフト更新で最大充電量を90%に制限",
+   "summary": "英ジャガー・ランドローバー（JLR）は、主力EV「I-Pace」の一部モデルについてバッテリーの熱過負荷による発火リスクがあるとして、最大充電容量を90%に制限するソフトウェア更新を数千人のオーナーに通知した。EVの高電圧バッテリーをめぐる安全性対応が長引く中、実用航続距離の制限はオーナーや中古市場への影響も懸念される。自動車各社にはバッテリー診断技術と品質管理のさらなる高度化が求められている。",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "53566b5980ed",
+   "date": "2026-12-20",
+   "category": "economy",
+   "title": "サウジとUAEがホルムズ海峡迂回パイプラインを急拡大、2028年末までに戦前輸出の8割カバー見通し",
+   "summary": "イランとの紛争に伴うホルムズ海峡の封鎖・攻撃で世界の原油供給の約2割が一時寸断されたことを受け、サウジアラビアとUAEが同海峡を迂回する原油パイプラインの拡張を急いでいるとCNBCが報じた。サウジの東西パイプラインなどが供給途絶の緩和に重要な役割を果たしており、2027年以降に輸送能力がさらに拡大する見込みだ。ゴールドマン・サックスは2028年末までに迂回パイプラインが湾岸諸国の戦前輸出量の80%を担えると試算するが、パイプライン自体への攻撃リスクは依然として残る。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "13954d7159e7",
+   "date": "2026-12-20",
+   "category": "economy",
+   "title": "英セラフィールド核廃棄物施設の廃炉費用が1年で400億ポンド急増し1907億ポンドに、完了も2145年へ延期",
+   "summary": "英国原子力廃止措置機関（NDA）の最新財務報告で、英北西部セラフィールドの核廃棄物処理施設の廃炉・除染費用の見通しが一挙に400億ポンド増え、総額1907億ポンド（約38兆円規模）に達したことが明らかになった。完了予定時期も従来の2120年から25年先送りされ、2145年へと大幅に遅延する見通しとなった。納税者負担のさらなる膨張は英財務省との緊張を高める要因となっている。",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "a0ee8337e831",
+   "date": "2026-12-20",
+   "category": "economy",
+   "title": "『アベンジャーズ』と『デューン3』同日公開で北米週末興収が4億6500万ドルの史上最高、世界計12億ドル迫る",
+   "summary": "ディズニーの『アベンジャーズ／ドゥームズデイ』と『デューン 砂の惑星 PART3』の同日公開（「Dunesday」）により、今週末の北米映画興行収入が全作品合計で4億6500万ドルに達し、史上最高記録を更新した。2作品のみで北米4億4300万ドルを売り上げ、世界興収は『アベンジャーズ』が9億7500万ドル、『デューン3』が1億8100万ドルの計約12億ドルに迫った。映画館興行の回復力と大型IPの集客力を改めて印象付ける結果となった。",
+   "source": "BBC News",
+   "url": "https://www.bbc.com/news/articles/cr3eejvq1z2jo",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "6029e339bd25",
+   "date": "2026-12-20",
+   "category": "economy",
+   "title": "東証の新興上場企業数が2013年のJPX発足後初の減少へ、大型IPO増もグロース市場の売買低迷続く",
+   "summary": "東京証券取引所に上場する新興企業数が、2013年の日本取引所グループ（JPX）発足以来初めて年間ベースで減少する見通しとなった。東証が量より質を重視する改革を進めるなかでIPOの大型化は進んだものの、東証グロース市場指数は2022年比で15%下落しており、プライム市場の90%上昇と対照的に売買の低迷が続いている。日本のスタートアップ市場の活性化と流動性確保が改めて課題となっている。",
+   "source": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/markets/ipo/number-of-emerging-firms-on-tokyo-bourse-to-fall-for-1st-time-in-jpx-era",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "793be4151b6b",
+   "date": "2026-12-20",
+   "category": "economy",
+   "title": "米市場は23日の11月PCEインフレ指標に注目、S&P500は1941年以来の4カ月連続下落回避へ年末ラリー期待",
+   "summary": "クリスマスで取引日数が短い今週の米国市場では、23日発表の11月個人消費支出（PCE）物価指数（コア前年比予想3.2%）と7〜9月期GDP確報値が最大の焦点となる。S&P500は年初来6.7%高を維持しつつも10月の最高値から6%超下落しており、このまま推移すれば1941年以来となる年末の4カ月連続下落となる見通しだ。FRBの利上げ再開や巨額AIインフラ投資の収益性への懸念がくすぶるなか、24日から始まる「サンタクロース・ラリー」への期待が試される。",
+   "source": "Reuters",
+   "url": "https://www.investing.com/news/economy-news/inflation-data-headlines-holidayshortened-week-as-investors-hope-for-santa-rally-5097086",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "46ed5a9b235f",
+   "date": "2026-12-20",
+   "category": "economy",
+   "title": "日銀利上げ後も円安圧力続く見通し、米FRBの1月利上げ観測が重し　年末年始海外旅行費は過去最高",
+   "summary": "日銀が18日に利上げを実施したものの、2027年1月に米FRBによる追加利上げが見込まれるなか、日銀の連続利上げ観測は乏しく当面は円売り圧力が続く見通しだと日本経済新聞が伝えた。一方、AI関連株の乱高下で調整した日経平均株価には「売られ過ぎ」との見方もあり、売りが一巡すれば上昇余地があるとの声もある。またJTB予測によると、年末年始の海外旅行者数は前年比2.5%増の81万人、1人あたり平均費用は10%増の35万5000円と2000年以降で過去最高となる見込み。",
+   "source": "日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQODL2009Z0Q6A221C2000000/",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "ba4d27d8c5b5",
+   "date": "2026-12-19",
+   "category": "ai",
+   "title": "Meta、AIエージェント「Muse」の会話から興味関心を抽出しFacebook・Instagram広告へ連携へ",
+   "summary": "Metaは同社のAIエージェント「Muse」との会話内容からユーザーの興味関心や購買意欲を要約し、FacebookやInstagramと共有する新機能「Interests」の導入を発表した。既存のMetaアカウントを持つ新規ユーザーでは初期設定で有効となり、広告のパーソナライズへの活用は2027年3月31日以降を予定している。政治信条など機微情報は除外するとしているが、AIとの対話データを主力広告事業に組み込む動きとしてプライバシー面の議論を呼びそうだ。",
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "854a0a1dc090",
+   "date": "2026-12-19",
+   "category": "ai",
+   "title": "OpenAI「Codex」やAnthropic「Claude Code」のGitHub Issueに偽の修正案、マルウェア攻撃が拡大",
+   "summary": "セキュリティメディアのBleepingComputerによると、OpenAIの「Codex」やAnthropicの「Claude Code」などのGitHubリポジトリで、バグ報告に対して偽の解決策を返信するマルウェア配布攻撃が確認された。攻撃者は36アカウントを使い45リポジトリに50件の悪性コメントを投稿し、各報告のエラー文言に合わせて難読化したPowerShellコマンドを実行させていた。AIコーディングツールの急速な普及を突いた開発者標的型のサプライチェーン攻撃として警戒が強まっている。",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
   {
    "id": "2ea17dad17a8",
    "date": "2026-12-19",
@@ -220,6 +470,36 @@
    "source": "Nikkei Asia",
    "url": "https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives",
    "addedAt": "2026-12-19T21:07:46+00:00"
+  },
+  {
+   "id": "3f6d47e6f2b9",
+   "date": "2026-12-18",
+   "category": "ai",
+   "title": "Anthropicの時価総額が初の2兆ドル突破、21日のNasdaq 100採用控え6日続伸",
+   "summary": "米AI大手のAnthropic株は18日に12%超急騰して6日続伸し、時価総額が初めて2兆ドルを上回って取引を終えた。11月の大型IPO直後はAIインフラ投資への懸念から軟調だったものの、エンタープライズ向け需要やサイバー防御分野での強みが評価され株価が急回復した。21日の市場開始前のNasdaq 100指数採用を控え、パッシブ資金の流入期待も相場を押し上げている。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "c77accbb695f",
+   "date": "2026-12-18",
+   "category": "ai",
+   "title": "OpenAI、未学習のAIチップ「Etched」向け推論カーネルを28時間で自律生成し理論限界の97%達成",
+   "summary": "OpenAIは専用AIチップ開発のEtchedと協業し、学習データに含まれない未知のハードウェア設計書のみから、OpenAIモデルが推論用カーネルを自律的に開発・最適化したと発表した。言語モデル「Kimi-K3」向けのGated MLAカーネルを28時間で生成し、理論上の性能上限（ルーフライン）の97%に到達したほか、既存の最適化済み実装でも処理速度を14.2%向上させた。AIが次世代ハードウェア向けソフト開発を数週間・数カ月単位から時間単位へ短縮できることを示した。",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/faster-inference-with-etched/",
+   "addedAt": "2026-12-20T21:07:49+00:00"
+  },
+  {
+   "id": "7937d54a3be5",
+   "date": "2026-12-18",
+   "category": "ai",
+   "title": "OpenAI社内調査、研究者がAIエージェント「Codex」の重要判断を把握できた割合は51%",
+   "summary": "OpenAIは自律型AIエージェント「Codex」を使った研究開発における人間の監視実態を調べた社内報告書を公表した。4月から11月にかけてCodexが行った研究設計上の判断件数はトラフィックの8倍増を上回る16倍に急増した一方、研究者が重要と評価した判断について事後テストで正確に答えられた割合は51%（当てずっぽうは33%）にとどまった。AIが研究の中核判断を担うなかで、人間の理解と統制をどう維持するかが業界全体の安全性課題として浮き彫りになった。",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "addedAt": "2026-12-20T21:07:49+00:00"
   },
   {
    "id": "1f345144a9e4",
