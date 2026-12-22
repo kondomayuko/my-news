@@ -1,6 +1,256 @@
 {
- "updatedAt": "2026-12-21T21:06:59+00:00",
+ "updatedAt": "2026-12-22T21:07:41+00:00",
  "items": [
+  {
+   "id": "d6f5a7393f5f",
+   "date": "2026-12-22",
+   "category": "ai",
+   "title": "トランプ政権のAIタスクフォース、新法制定ではなく既存連邦法の執行でAIリスクに対処する法的メモを公表",
+   "summary": "米トランプ政権のAI対策チーム「ホワイトハウス・スーパーインテリジェンス・フォース」は22日、新たな連邦AI規制法を制定するのではなく、既存の連邦法群を厳格に執行してAIの危険性に対処する方針を示した19ページの法的メモを公表した。AIによるサイバー攻撃や安全リスクへの懸念が高まるなか、過度な新規制による産業競争力低下を避ける狙い。来年の民主党による下院奪還を前に、規制のあり方をめぐる議会との綱引きが強まりそうだ。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/trump-ai-guardrails-nvidia-openai-6c095e3a3ca9e7fe69ff90e9dbfdde0c",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "5d63b3fe2066",
+   "date": "2026-12-22",
+   "category": "ai",
+   "title": "米大手AI各社、来年の民主党下院奪還を前に連邦AI規制案を相次ぎ提言　事前安全テスト義務化など",
+   "summary": "Microsoft、Anthropic、OpenAI、Meta、Googleの米大手5社が、2027年の民主党による議会主導権奪還を見据え、連邦レベルのAI規制ルール形成に向けた提案を相次いで打ち出している。Microsoftは最先端モデルの公開前安全テスト義務化を支持し、AnthropicのアモデイCEOは許容できないリスクがあるモデルの公開を政府が差し止められる権限の必要性に言及した。次期下院議長候補のジェフリーズ氏も独立機関による安全テスト義務化を支持しており、来年の議会審議の焦点となる。",
+   "source": "Reuters",
+   "url": "https://www.investing.com/news/stock-market-news/factboxai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress-5099917",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "6fd435539b5c",
+   "date": "2026-12-22",
+   "category": "ai",
+   "title": "独SAP、仏AI業務計画スタートアップPigmentを約30億ドルで買収へ独占交渉　2019年以来の大型案件",
+   "summary": "ドイツのソフトウェア大手SAPは22日、パリ拠点のAI業務計画プラットフォーム「Pigment」の買収に向けた独占交渉に入ったと発表した。関係者によると買収額は約30億ドル規模で、2019年のQualtrics買収（80億ドル）以来の大型案件となり、2027年上半期の完了を見込む。Pigmentは財務・営業データとClaudeやChatGPTなどのAIを連携させる製品で年商1億ドル超に急成長しており、SAPは既存ソフトのAI代替懸念を払拭したい考え。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "7aefd43177d2",
+   "date": "2026-12-22",
+   "category": "ai",
+   "title": "欧州委員会、NVIDIAによるHugging Face約130億ドル買収の独占禁止法審査入りを発表",
+   "summary": "欧州委員会は、NVIDIAによるAIモデル共有プラットフォーム大手Hugging Faceの約130億ドルでの買収計画について、EU合併規則に基づく審査を行うと発表した。通常のEU審査基準額を下回るものの、ドイツ・アイルランド・イタリアの3カ国での個別審査を避けるためNVIDIA側が一括審査を要請し、加盟国の異議がなかったため実現した。米国でもウォーレン上院議員が司法省に調査を求めており、AI基盤の寡占懸念をめぐる欧米当局の監視が強まっている。",
+   "source": "Techzine Global",
+   "url": "https://www.techzine.com/news/privacy-compliance/146749/u-s-and-eu-examine-nvidias-multi-billion-acquisition/",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "5ea2b5edf09c",
+   "date": "2026-12-22",
+   "category": "ai",
+   "title": "インド非営利団体、WhatsApp上でのMeta製AI「Muse」の独占展開差し止めを競争当局に申し立て",
+   "summary": "インドの非営利団体「Together We Fight Society」が、MetaによるWhatsApp上での自社AIアシスタント「Muse」の展開差し止めを求め、インド競争委員会（CCI）に独禁法違反を申し立てたことが明らかになった。Metaは5億人超のユーザーを抱えるインドで他社AIボットのWhatsAppビジネスAPI利用を遮断した直後にMuseを投入しており、優越的地位の乱用と批判されている。Metaの同様の制限をめぐってはEU、英国、ブラジルでも規制当局が是正命令や調査を進めている。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "dedc7618975c",
+   "date": "2026-12-22",
+   "category": "world",
+   "title": "イラン革命防衛隊、クウェート空軍基地の米パトリオット防空システムをミサイル攻撃と発表　クウェートが強く非難",
+   "summary": "イラン革命防衛隊（IRGC）は22日、イラン南部ジャスク周辺への米軍の攻撃未遂と領空侵犯への報復として、クウェートのアリ・アル・サレム空軍基地に配備された米軍のパトリオット防空システムを地対地ミサイルで攻撃したと発表した。クウェート軍はミサイル・ドローン攻撃を迎撃し国内全土で警報サイレンが鳴り響いたと確認、同国外務省は主権侵害と危険なエスカレーションだとしてイランを強く非難した。ホルムズ海峡周辺でもタンカー被害が相次いでおり、米イラン紛争の湾岸諸国への波及が深刻化している。",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "eff8bb8d0b97",
+   "date": "2026-12-22",
+   "category": "world",
+   "title": "EU、ウクライナ支援融資で新たに約100億ユーロを送金　防衛向け83.7億ユーロ・財政支援14.5億ユーロ",
+   "summary": "欧州委員会は22日、総額900億ユーロのウクライナ支援融資枠（UASL）から新たに約100億ユーロをウクライナへ送金したと発表した。内訳はドローンや弾薬、防空システム調達に充てる防衛支援が83.7億ユーロ、国家機能や公共サービスの維持に向けたマクロ財政支援が14.5億ユーロで、2026年予定分の450億ユーロのほぼ全額が実行されたことになる。フォンデアライエン委員長はクリスマス停戦への期待を示しつつも、ロシアのインフラ攻撃が続く中での継続的な防衛支援を強調した。",
+   "source": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2898",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "eaf2f85dcb16",
+   "date": "2026-12-22",
+   "category": "world",
+   "title": "イスラエル・リーベルマン国防相、ネタニヤフ前首相が政権交代直前に「明白に違法な」対イラン攻撃命令と非難",
+   "summary": "イスラエルのリーベルマン国防相は、ネタニヤフ前首相が新政権発足を阻止し延命を図る目的で、軍の反対を押し切って数千人の民間人と兵士の犠牲を招く「明白に違法な」対イラン攻撃命令を出したと非難し、関係当局による検証を予告した。これに先立ちネタニヤフ氏は、アイゼンコット新首相の就任前日（12月9日）に米国抜きでの単独攻撃を軍に指示したものの新政権が中止したと主張していた。新政権側および米ホワイトハウス関係者は攻撃中止の事実を否定しており、対イラン戦略をめぐるイスラエル国内の政治対立が激化している。",
+   "source": "The Times of Israel",
+   "url": "https://www.timesofisrael.com/after-netanyahu-claims-his-iran-attack-plan-was-nixed-liberman-says-ex-pm-gave-idf-illegal-order/",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "ebfc5f1c1700",
+   "date": "2026-12-22",
+   "category": "world",
+   "title": "EU、米国の対中半導体製造装置輸出規制強化への報復を当面見送り対話方針　ASMLへの波及懸念",
+   "summary": "欧州委員会は22日、オランダASMLなど欧州勢の対中半導体製造装置輸出に規制足並みを迫る米議会可決法案（MATCH法を含む）に対し、当面は報復措置を見送り米国との対話を優先する方針を示した。同委員会報道官は同盟国間の規制は域外適用で強制するのではなく協議で合意すべきだとしつつ、正当な利益を守る措置を取る権利は留保すると述べた。欧州議会からは反威圧措置（ACI）の発動を求める声も上がっており、年明けの米欧通商協議の火種となりそうだ。",
+   "source": "POLITICO",
+   "url": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation/",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "8872136278b0",
+   "date": "2026-12-22",
+   "category": "world",
+   "title": "防衛省、中国・ロシアの「キラー衛星」監視へ初の宇宙状況把握衛星を来年2月にH3ロケットで打ち上げ",
+   "summary": "防衛省は22日、他国の衛星を攻撃する「キラー衛星」などの脅威を宇宙空間から監視する日本初の宇宙状況把握（SSA）衛星を、2027年2月に鹿児島県の種子島宇宙センターから基幹ロケット「H3」で打ち上げると発表した。光学センサーを搭載し、地上レーダーでは捉えにくい中国やロシアなどの不審衛星の軌道変更や能力を直接撮像・分析する。航空自衛隊は2027年3月末までに「航空宇宙自衛隊」へ改編し、新たな宇宙作戦団で同衛星を運用する計画。",
+   "source": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/politics/defense/japan-to-launch-satellite-to-monitor-chinese-russian-killer-satellites",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "d2ac5731d6a2",
+   "date": "2026-12-22",
+   "category": "world",
+   "title": "日本の経済界代表団が北京で何立峰副首相と会談、日中関係の緊張緩和と経済対話継続を模索",
+   "summary": "関西経済連合会の松本正義会長ら日本の経済界代表団が北京を訪問し、中国の何立峰副首相と会談した。何副首相は「経済と政治は無関係ではない」と述べ、冷え込む両国関係がビジネス環境に影響を及ぼしているとの認識を示した。米国の対中半導体規制強化などでサプライチェーンの分断リスクが高まるなか、日本財界は民間チャネルを通じた緊張緩和と事業環境の安定化を模索している。",
+   "source": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/japan-business-leaders-meet-with-china-vice-premier-in-beijing",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "afe67899039c",
+   "date": "2026-12-22",
+   "category": "world",
+   "title": "ウクライナのゼレンスキー大統領、次期駐米大使にハブリシュ駐ノルウェー大使を指名　在外公館長を大幅刷新",
+   "summary": "ウクライナのゼレンスキー大統領は22日、今年8月から空席となっていた駐米大使にオレクシー・ハブリシュ駐ノルウェー大使を起用する意向を表明し、世界各国の駐在大使10人超を交代させる大幅な外交人事を発表した。ハブリシュ氏が就任すれば、2025年1月のトランプ政権発足以来3人目の駐米大使となる。年末年始の停戦交渉や来年の対米軍事・経済支援の行方が焦点となる中、ワシントンとの外交態勢立て直しを急ぐ狙いがある。",
+   "source": "Reuters",
+   "url": "https://www.devdiscourse.com/article/international/4024560-reuters-world-news-summary",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "4c0c12d087cc",
+   "date": "2026-12-22",
+   "category": "tech",
+   "title": "SpaceX、スターシップ第16回飛行で史上初の「1段・2段ロケット完全回収」に成功　人類初の快挙",
+   "summary": "SpaceXは22日、次世代大型ロケット「スターシップ」の第16回試験飛行で、1段目スーパーヘビー・ブースターに続き2段目宇宙船も発射塔の巨大アーム（チョップスティック）で空中キャッチすることに成功した。前日の打ち上げから約22時間後に2段目が帰還し、軌道到達クラスのロケット全段を1回のミッションで完全回収するという宇宙開発史上初の快挙を達成した。完全再使用による打ち上げコストの劇的な削減と月・火星探査の現実化に向けた決定的な節目となる。",
+   "source": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "4bd5d4a9cde9",
+   "date": "2026-12-22",
+   "category": "tech",
+   "title": "NASAのロマン宇宙望遠鏡コロナグラフ、恒星光を1000万分の1以下に遮断する重要目標を前倒し達成",
+   "summary": "NASAは22日、ナンシー・グレース・ロマン宇宙望遠鏡に搭載されたコロナグラフ装置が、恒星の強い光を1000万分の1以下に遮断するという技術実証の必須目標を運用初期段階で前倒し達成したと発表した。りゅうこつ座ベータ星に続き、こぐま座11番星の観測でも可変形鏡と制御ソフトで目標水準の遮光性能を実証した。これにより、木星規模の太陽系外惑星の直接撮像や大気組成の分析が可能となり、将来の地球型系外惑星探査に不可欠な中核技術が大きく前進した。",
+   "source": "NASA Science",
+   "url": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "075d2efeb637",
+   "date": "2026-12-22",
+   "category": "tech",
+   "title": "NASA探査機ボイジャー1号、1カ月以上の通信途絶を経て科学データの地球送信を再開",
+   "summary": "NASAは22日、地球から約259億キロ（光速で片道1日超）の星間空間を航行中の探査機「ボイジャー1号」が、1カ月以上ぶりに科学データの送信を再開したと発表した。11月14日にデータ送信が途絶えた後、45年前の類似障害の記録を手掛かりに飛行データサブシステムの設定を復旧し、12月19日に深宇宙ネットワークで科学データを受信した。2027年初頭には搭載コンピュータの時計同期やアンテナ姿勢の微調整を行う予定で、唯一無二の星間空間観測が継続される。",
+   "source": "NASA Science",
+   "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "8d3dc2d427e9",
+   "date": "2026-12-22",
+   "category": "tech",
+   "title": "肝細胞がんに対する「NID1」mRNA-LNPワクチンを開発、T細胞の腫瘍浸潤を促し肺転移を抑制",
+   "summary": "肝細胞がん（HCC）で過剰発現する抗原「Nidogen 1（NID1）」を標的とした脂質ナノ粒子（LNP）型mRNAワクチンが、マウス実験で強力な抗腫瘍免疫を誘導し生存期間の延長と肺転移の抑制に成功したとする論文がCell Reports Medicineに掲載された。同ワクチンは樹状細胞の成熟を促し、接着分子LFA-1を高発現する抗原特異的CD8陽性T細胞を増殖させることで、肝腫瘍内部への免疫細胞の浸潤効率を大幅に高める。治療選択肢が限られる肝細胞がんに対する新たな免疫療法・予防ワクチンとしての展開が期待される。",
+   "source": "Cell Reports Medicine",
+   "url": "https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(26)00654-3",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "6e401f6a346f",
+   "date": "2026-12-22",
+   "category": "tech",
+   "title": "加齢に伴う認知機能低下、脳内免疫細胞ミクログリアのテロメア短縮が主因の一つと解明",
+   "summary": "老化に伴う認知機能の低下において、脳内の免疫細胞であるミクログリアのテロメア短縮が直接的な引き金になっているとする研究成果が22日、科学誌Cell Reportsに発表された。テロメア短縮はこれまで主にがんリスクや細胞老化との関連で研究されてきたが、脳内の免疫応答異常や神経炎症を通じて記憶・学習機能の衰えを加速させる仕組みが明らかになった。アルツハイマー病など加齢性神経疾患の新たな治療標的につながる可能性がある。",
+   "source": "Cell Reports",
+   "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01559-7",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "ce242df25b72",
+   "date": "2026-12-22",
+   "category": "tech",
+   "title": "実用量子コンピュータ競争に新潮流、分子スピンをOLED製法でチップ化するなど新型量子ビット設計が相次ぎ登場",
+   "summary": "超伝導回路や冷却原子が先行してきた量子コンピュータ開発競争で、既存の枠組みを覆す新型量子ビット設計が相次いで提案されているとNew Scientistが報じた。12月の国際会議Q2B26では、量子技術企業NVisionが合成化学で設計した分子に情報を保持させ、有機ELテレビと同様の蒸着プロセスでチップ上に積層し光子で結合する方式を発表した。既存方式が抱える製造コストやスケーラビリティの壁を突破し、2020年代末の実用化競争を塗り替える可能性が注目されている。",
+   "source": "New Scientist",
+   "url": "https://www.newscientist.com/article/2605112-could-a-flurry-of-new-quantum-computer-designs-change-the-race-to-quantum-usefulness/",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "4cabfec91cc8",
+   "date": "2026-12-22",
+   "category": "economy",
+   "title": "S&Pグローバル、NVIDIAの長期信用格付けを「AA」から「AA-」に格下げ　内部統制の重大な欠陥を懸念",
+   "summary": "格付け大手S&Pグローバル・レーティングスは22日、NVIDIAの長期発行体信用格付けを「AA」から「AA-」へ1段階引き下げ、見通しを「ネガティブ」とした。対中輸出規制違反疑惑をめぐる当局調査や取締役会の独立調査が続く中、同社が開示した内部統制の重大な欠陥や経営陣の監督不備を問題視した。依然として最上位圏の投資適格級を維持しているものの、さらなる格下げとなればNVIDIA自身の調達コストだけでなく同社が資金面で支えるAIエコシステム全体へ波及する懸念がある。",
+   "source": "S&P Global Ratings",
+   "url": "https://spratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "abcc815b45f6",
+   "date": "2026-12-22",
+   "category": "economy",
+   "title": "米株式市場は反落し4日続伸ストップ、半導体株が5%急落　対中規制可決とNVIDIA格下げが直撃",
+   "summary": "22日の米国株式市場は主要3指数がそろって反落し、S&P500種株価指数は前日比0.5%安の7,312付近、ナスダック総合指数は1.2%安の24,711付近で終え4日続伸が止まった。米議会による対中AI半導体輸出規制法案の可決とS&PによるNVIDIA格下げを受けて半導体株に売りが集中し、フィラデルフィア半導体株指数（SOX）は約5%急落した。23日発表の11月PCE物価指数を控え、中東情勢緊迫による原油高と米10年債利回りの5%台推移も年末ラリーの重しとなっている。",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "c709657dcdcc",
+   "date": "2026-12-22",
+   "category": "economy",
+   "title": "原油価格が急伸、WTIは約4%高の85ドル迫りブレントは92ドル試す　ホルムズ海峡のタンカー被害で供給懸念",
+   "summary": "22日の国際原油市場で価格が急伸し、米国産WTI先物は一時約4%高の1バレル＝84.96ドル、欧州ブレント先物は92ドル付近まで上昇して12月初旬以来の高値圏に達した。イラン革命防衛隊がクウェートの米軍基地をミサイル攻撃したと発表したほか、ホルムズ海峡周辺やオマーン湾でタンカーへの機雷攻撃や海事事件が相次いだことで、中東からの原油供給途絶リスクが再燃した。原油高は世界的なインフレ再加速を通じてFRBの来年1月利上げ観測をさらに強める要因となっている。",
+   "source": "Investor's Business Daily",
+   "url": "https://www.investors.com/news/oil-prices-treasury-yields-stall-sp-500-santa-rally/",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "2ec180176313",
+   "date": "2026-12-22",
+   "category": "economy",
+   "title": "日銀の基調インフレ指標が11月に前年比3.8%上昇、約3年ぶり高水準で来年3月の追加利上げ観測強まる",
+   "summary": "日本銀行が22日発表した11月の基調的なインフレ率指標（生鮮食品と光熱費補助金などの特殊要因を除く消費者物価指数）は前年同月比3.8%上昇となり、2023年8月以来3年3カ月ぶりの高い伸びを記録した。政府の物価高対策で押し下げられた総務省の全国コアCPI（2.6%）を大きく上回り、2%目標を上振れするリスクを示唆した。先週に今年3回目となる利上げで政策金利を30年ぶり高水準に引き上げた日銀に対し、円安と原油高を背景に2027年3月の追加利上げを見込む市場観測が強まっている。",
+   "source": "Bloomberg",
+   "url": "https://www.theedgesingapore.com/news/japan/bojs-indicator-inflation-trend-hits-highest-three-years",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "2d3918efb4c7",
+   "date": "2026-12-22",
+   "category": "economy",
+   "title": "日経平均株価が425円安の6万1013円に反落、米対中半導体規制可決で半導体株に売り　TOPIXは小幅続伸",
+   "summary": "22日の東京株式市場で日経平均株価は反落し、前日比425円16銭（0.69%）安の6万1,013円60銭で取引を終えた。米議会が日本など同盟国にも半導体製造装置の対中輸出規制強化を迫る法案を可決したことを受け、値がさのAI・半導体関連株に売りが広がった。一方、円相場が1ドル＝161円台後半の円安水準で推移するなか自動車や不動産など内需・輸出株が買われ、東証株価指数（TOPIX）は11.82ポイント高の3,921.51と小幅続伸した。",
+   "source": "The Mainichi",
+   "url": "https://mainichi.jp/english/articles/20261222/p2g/00m/0bu/045000c",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "a4fa5e6682ce",
+   "date": "2026-12-22",
+   "category": "economy",
+   "title": "米12月消費者信頼感指数が10.2ポイント急落の92.2、2020年4月以来最大の落ち込み　物価高と金利上昇が重し",
+   "summary": "米調査会社コンファレンス・ボードが22日発表した12月の米消費者信頼感指数は前月比10.2ポイント低下の92.2となり、市場予想（101.6）を大きく下回り2020年4月以来最大の落ち込みを記録した。現況指数は11.4ポイント低下の119.9、期待指数は9.2ポイント低下の73.8といずれも悪化し、11月の急上昇分をほぼ帳消しにした。調査では物価高や生活費上昇への不満に加え、FRBの利上げ姿勢や雇用減速への懸念、地政学紛争への不安が消費者心理を冷やしたことが示された。",
+   "source": "The Conference Board",
+   "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "e6443df7e5a2",
+   "date": "2026-12-22",
+   "category": "economy",
+   "title": "高市首相、2027年春闘に向け「近年に見劣りしない水準の賃上げ」を経済界・労働組合に要請",
+   "summary": "高市早苗首相は首相官邸で開いた政労使会議で、本格化する2027年春闘に向けて「近年と比べて見劣りしない水準のさらなる賃上げ」を経済界と労働組合の代表に要請した。物価高と円安が長期化する中、実質賃金の安定的なプラス定着と消費の底上げが政権の最重要課題となっている。日銀の追加利上げ判断においても来春の賃上げモメンタムの持続性が最大の焦点として注視されている。",
+   "source": "The Japan Times",
+   "url": "https://www.japantimes.co.jp/business/2026/12/22/economy/japan-takaichi-wage-hike-call/",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
   {
    "id": "9b2e75d5b673",
    "date": "2026-12-22",
@@ -10,6 +260,26 @@
    "source": "Nikkei Asia",
    "url": "https://asia.nikkei.com/business/energy/japan-plans-rapid-renewable-buildup-to-power-ai-data-centers",
    "addedAt": "2026-12-21T21:06:59+00:00"
+  },
+  {
+   "id": "ce4dc9b0f5de",
+   "date": "2026-12-21",
+   "category": "ai",
+   "title": "米下院、対中AI半導体輸出規制パッケージを331対0で全会一致可決　トランプ大統領の署名待ちへ",
+   "summary": "米下院は12月21日、中国向けの先端AI半導体や製造装置の輸出規制を大幅に強化する超党派法案パッケージを331対0の全会一致で可決した。上院の可決に続くもので、トランプ大統領の署名を経て成立する見通し。法案には議会による輸出許可審査権の付与、半導体への位置追跡機能の義務化、日本やオランダなど同盟国への規制足並み要請が含まれており、NVIDIAの密輸疑惑を受けて議論が一気に加速した。",
+   "source": "AP News",
+   "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
+   "addedAt": "2026-12-22T21:07:41+00:00"
+  },
+  {
+   "id": "421a2bd1dba4",
+   "date": "2026-12-21",
+   "category": "ai",
+   "title": "Amazon、AIデータセンター向けに小型モジュール炉（SMR）12基・最大960MWの共同開発契約を締結",
+   "summary": "Amazon、米電力大手Vistra、次世代原子炉開発のX-energyの3社は、ペンシルベニア州ビーバーバレー原発敷地内に小型モジュール炉（SMR）「Xe-100」12基（最大出力960MW）を建設する共同開発契約を発表した。AmazonとX-energyが2039年までに5GW超の原子力電源を整備する計画の第3弾で、Amazonは同原発の既存炉（1,872MW）からの20年間電力購入契約も別途締結した。AIデータセンターの電力需要急増を受け、テック大手による原子力電源確保が一段と加速している。",
+   "source": "X-energy",
+   "url": "https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/",
+   "addedAt": "2026-12-22T21:07:41+00:00"
   },
   {
    "id": "945597f48594",
